@@ -1,0 +1,270 @@
+{
+  "entry": "4340fe5e5947a918fc3ec4219ba0f3cb8bf392ea09ca9f283727bf576b381922",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/repeat_library.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/repeat"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "started": "2026-12-28T09:14:54.333388+00:00",
+  "inputs": {
+    "P0/protocol.json": "ead0362df6cae2a00126073f429366252d47ac427f8a4dc336840227f5670b06",
+    "P0/input/connectivity_1024.csv": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "Warm/protocol.json": "ec6a76cba7e1ed33943d3eb0a557bf15db31e873038e6d6d9cd1eb128239ed2c",
+    "Warm/original.json.gz": "2c19d65a95e92d518e31e729441eb1de58373c4187213727a9187dc8124570b5",
+    "Warm/warmcheck.py": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+    "scripts/restore_snapshots.py": "f10093dafdec781bc220c5173326568ffd76dd2e081b8d50ce2f42c234ec3011",
+    "P0/code/direct_8204/board.py": "468b80832a45e4fa10a2f26932deb0e2a83b1e94561820dabd217b3d4963a4f5",
+    "P0/code/direct_8204/router.cpp": "27b66f3de2c9d41dd8daf7c2ab2d499975de82f5737896ff30498e7196816a74",
+    "P0/code/direct_8204/tangents.py": "a9304f49dd98295b53bdc562edbe85b2218a990c12e00e0b5e08b334cb670b4e",
+    "P0/code/elegant_3d_1024/spatial/audit.py": "07d4ba12d382e16e5da6775306f05e3e41aa0995aaab7380d96996479339054a",
+    "P0/code/elegant_3d_1024/spatial/skew.py": "ad6ba6708b53f4b3625d9ffba96683fca4c2782780008b5ac60815d5f422b415",
+    "P0/code/optimize_1024/chain.cpp": "ff5338cf53171afaa7a6a0fadb86e59a52f0f05c39a459314fddc8340b64e553",
+    "P0/code/optimize_1024/search.cpp": "f6a685b3930caed6e7734f4329e030ba6754b08b3cb23dc76e963354f92a3ac6",
+    "P0/code/optimize_1024/master/solve.py": "228b3012035753994016d4c142cf369258629e967ce40ac461d2de6551b6e333",
+    "P0/code/optimize_1024/proof/corner.py": "3677160d6150e8cb7864c0d61359a7feb46a8409d4c4d474b7bb89b65ffd50fc",
+    "P0/code/ten_ideas_1024/corridor/bands.cpp": "5991a751297c0a24647defd67cd53d42e33c017e1971083fc90374e1310077ff",
+    "P0/code/ten_ideas_1024/ramp/ramp.py": "b158db2e1d90ebf579f1edd61fd32ff1c5deb8f4d2e8bba0ad4c22ace3069511",
+    "P0/code/zero_crossing_1024/certify.py": "aeb29de14f8adf24925c67c492f2f25169dcce53251ed1bebc706f16669711b2",
+    "P0/code/zero_crossing_1024/paths.py": "8162923921c1f838810c6d90a5eea2daf6c826f0a0f59d5a5f4a6ad739b4c2ec",
+    "Library/archive.json": "eac8376204c44e9e11283b3629c752ce32029797c0f1e2617088863b1d9a20bb",
+    "Library/clique_protocol.json": "25c73d5034018e2f800ee21c9568b56a819716b4a2e66f64e48ff6ff617137da",
+    "Library/files.csv": "458bd5822f88c48aeff30d9092a9e652b8db6194454a4d3a1f42718de25e08cc",
+    "Library/inputs.zip": "c017fad340b78afb408ad9c4f88ecb8065eb4d09aae2b6a3c6a3c761d23a24a5",
+    "Library/local_proof.py": "250ecd717b3fc1ee66f26f5a6cd3b2d3cc924e0b38539ae7e788b772a83413c6",
+    "Library/protocol.json": "27915af47610278e64faa5c95360dec865dc5a8957a0ca6f0e907e134bdacd58",
+    "Library/replay.py": "4eaef335db623994195c980d0ffbcefbd94e740c57185ef3c405788ad9164457",
+    "Library/replay_protocol.json": "cee99ab23cc69de6c08482bf059769333ec7e02cddac0fb30ba142a098dcfe69",
+    "Library/verify.py": "2e3514cab9365e23699225e87e863606ee7d3987f0e80d1743b8174fe17f7168"
+  },
+  "processes": [
+    {
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p\\test\\root\\paper\\report\\08\\Library\\verify.py",
+        "--out",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p\\verify\\check"
+      ],
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p",
+      "rc": 0,
+      "seconds": 42.90600000007544
+    },
+    {
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p\\test\\root\\paper\\report\\08\\Library\\local_proof.py",
+        "--out",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p\\verify\\clique"
+      ],
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p",
+      "rc": 0,
+      "seconds": 1.4059999999590218
+    },
+    {
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p\\test\\root\\paper\\report\\08\\Library\\replay.py",
+        "--out",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p\\verify\\replay"
+      ],
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\library_isolated_b85x2a8p",
+      "rc": 0,
+      "seconds": 7.219000000040978
+    }
+  ],
+  "comparisons": [
+    {
+      "file": "check/result.json",
+      "uncompressed": false,
+      "reference": "96eade74e372f9e7bb0717584d2016ab6ccc74f7ffc4d7c183d1fb3f6c6dca11",
+      "replay": "96eade74e372f9e7bb0717584d2016ab6ccc74f7ffc4d7c183d1fb3f6c6dca11",
+      "same": true
+    },
+    {
+      "file": "check/selections.csv",
+      "uncompressed": false,
+      "reference": "b9b1646a002ee66354ee80a458665d77c45bbfd07c0dc59ff1d66bbe77ecbf2d",
+      "replay": "b9b1646a002ee66354ee80a458665d77c45bbfd07c0dc59ff1d66bbe77ecbf2d",
+      "same": true
+    },
+    {
+      "file": "check/witnesses.csv",
+      "uncompressed": false,
+      "reference": "8655458ba688d12a60ad8c7be43f781ae6ad4fc59e308cf95cffc850a3e5de98",
+      "replay": "8655458ba688d12a60ad8c7be43f781ae6ad4fc59e308cf95cffc850a3e5de98",
+      "same": true
+    },
+    {
+      "file": "check/candidate_membership.csv.gz",
+      "uncompressed": true,
+      "reference": "ff183406e8ba557f2216a112d6558e9b29d420385bc827a9015d96a4ad7a3231",
+      "replay": "ff183406e8ba557f2216a112d6558e9b29d420385bc827a9015d96a4ad7a3231",
+      "same": true
+    },
+    {
+      "file": "check/C/routes.json",
+      "uncompressed": false,
+      "reference": "76e2c3df813cedc7cfbbe1f23cabdbffc19e5c27f143b7a2bd92f73ff95b5712",
+      "replay": "76e2c3df813cedc7cfbbe1f23cabdbffc19e5c27f143b7a2bd92f73ff95b5712",
+      "same": true
+    },
+    {
+      "file": "check/C/validation.json",
+      "uncompressed": false,
+      "reference": "1fda0d3b729b83d1e016cb0a38965b28706349d31f254d31d1f8777978498066",
+      "replay": "1fda0d3b729b83d1e016cb0a38965b28706349d31f254d31d1f8777978498066",
+      "same": true
+    },
+    {
+      "file": "check/C/channel_metrics.csv",
+      "uncompressed": false,
+      "reference": "38ccd1d2beb570673866b96d30d47565cb81c83d089bff68bc483ba94d14f594",
+      "replay": "38ccd1d2beb570673866b96d30d47565cb81c83d089bff68bc483ba94d14f594",
+      "same": true
+    },
+    {
+      "file": "check/F/routes.json",
+      "uncompressed": false,
+      "reference": "07c1020e6a200dcce1725e961cae8d127163f1c1e67f34964a48b1a21205eee1",
+      "replay": "07c1020e6a200dcce1725e961cae8d127163f1c1e67f34964a48b1a21205eee1",
+      "same": true
+    },
+    {
+      "file": "check/F/validation.json",
+      "uncompressed": false,
+      "reference": "cfb762ed0613d6014bf94a2e54cfdb4129d057d0b5d37e1e03d6ff2145aa0455",
+      "replay": "cfb762ed0613d6014bf94a2e54cfdb4129d057d0b5d37e1e03d6ff2145aa0455",
+      "same": true
+    },
+    {
+      "file": "check/F/channel_metrics.csv",
+      "uncompressed": false,
+      "reference": "cde584d55ca302b4d110ba6cb85def9f558b721a309eb3345dac4fc08152027a",
+      "replay": "cde584d55ca302b4d110ba6cb85def9f558b721a309eb3345dac4fc08152027a",
+      "same": true
+    },
+    {
+      "file": "check/selected/routes.json",
+      "uncompressed": false,
+      "reference": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+      "replay": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+      "same": true
+    },
+    {
+      "file": "check/selected/validation.json",
+      "uncompressed": false,
+      "reference": "09d64d2455a5fb6b40ba871c6cc649bf0a07c6e01e394ac14ca0cf25d5e66ad0",
+      "replay": "09d64d2455a5fb6b40ba871c6cc649bf0a07c6e01e394ac14ca0cf25d5e66ad0",
+      "same": true
+    },
+    {
+      "file": "check/selected/channel_metrics.csv",
+      "uncompressed": false,
+      "reference": "dec477473aff20ae74594919391c5b47580cbd76bbeb4b079d59ed0e6c9c9cbf",
+      "replay": "dec477473aff20ae74594919391c5b47580cbd76bbeb4b079d59ed0e6c9c9cbf",
+      "same": true
+    },
+    {
+      "file": "clique/exclusions.csv",
+      "uncompressed": false,
+      "reference": "dade9a2794910c3b7629c72541c2f25ee3108bf0440b3671c3285a537eae241b",
+      "replay": "dade9a2794910c3b7629c72541c2f25ee3108bf0440b3671c3285a537eae241b",
+      "same": true
+    },
+    {
+      "file": "clique/local_options.json",
+      "uncompressed": false,
+      "reference": "244d58661e4fca00285eaf593a817b4f1d908ac55008154362c7126540fb075e",
+      "replay": "244d58661e4fca00285eaf593a817b4f1d908ac55008154362c7126540fb075e",
+      "same": true
+    },
+    {
+      "file": "clique/minima.csv",
+      "uncompressed": false,
+      "reference": "89e2d966ee8a5f679820c333355ddf6cb2875798731f03706ec3176b5e8df6b5",
+      "replay": "89e2d966ee8a5f679820c333355ddf6cb2875798731f03706ec3176b5e8df6b5",
+      "same": true
+    },
+    {
+      "file": "replay/chosen.csv",
+      "uncompressed": false,
+      "reference": "4f60794af2da55d66d4ddc6e1065f4b30a005c7b2e5410956b4d4f10e07e9512",
+      "replay": "4f60794af2da55d66d4ddc6e1065f4b30a005c7b2e5410956b4d4f10e07e9512",
+      "same": true
+    },
+    {
+      "file": "replay/variables.csv.gz",
+      "uncompressed": true,
+      "reference": "f0c7f777c9ed25b06a12a7bb62992530e0f89dd0f9186baec53339444d115e6b",
+      "replay": "f0c7f777c9ed25b06a12a7bb62992530e0f89dd0f9186baec53339444d115e6b",
+      "same": true
+    },
+    {
+      "file": "replay/C/primal.npy",
+      "uncompressed": false,
+      "reference": "5a9ef30e071b0fca0d82632a5a805adcd1e7419075d72b516c8fa53443c56bdb",
+      "replay": "5a9ef30e071b0fca0d82632a5a805adcd1e7419075d72b516c8fa53443c56bdb",
+      "same": true
+    },
+    {
+      "file": "replay/F/primal.npy",
+      "uncompressed": false,
+      "reference": "c5b254dbd0fe9e64e94c71e18acb156d8af7eb1efd9b01dee7b156533e030d40",
+      "replay": "c5b254dbd0fe9e64e94c71e18acb156d8af7eb1efd9b01dee7b156533e030d40",
+      "same": true
+    },
+    {
+      "file": "replay/C/routes.json",
+      "uncompressed": false,
+      "reference": "3581277f33ce659f837e2508ad024bf18ccf97199a1861c96eff4fb592cc5d96",
+      "replay": "3581277f33ce659f837e2508ad024bf18ccf97199a1861c96eff4fb592cc5d96",
+      "same": true
+    },
+    {
+      "file": "replay/C/validation.json",
+      "uncompressed": false,
+      "reference": "725edf9a116e643c7a5a195474be4b48be030b646fe7ea0536c1243aaf5ef96c",
+      "replay": "725edf9a116e643c7a5a195474be4b48be030b646fe7ea0536c1243aaf5ef96c",
+      "same": true
+    },
+    {
+      "file": "replay/C/channel_metrics.csv",
+      "uncompressed": false,
+      "reference": "61af9d4f852a97f594d0c80f182bc12e29199efedd48c06ce7422690d5ca353b",
+      "replay": "61af9d4f852a97f594d0c80f182bc12e29199efedd48c06ce7422690d5ca353b",
+      "same": true
+    },
+    {
+      "file": "replay/F/routes.json",
+      "uncompressed": false,
+      "reference": "8a994170ab681554b64cb6ca308948781fc897829315196787f36c1daf7d89a3",
+      "replay": "8a994170ab681554b64cb6ca308948781fc897829315196787f36c1daf7d89a3",
+      "same": true
+    },
+    {
+      "file": "replay/F/validation.json",
+      "uncompressed": false,
+      "reference": "1d2e2ecc1e289aeb6d8c79ce308cc904db7bd5408e964ab6aa433c07ae1efbba",
+      "replay": "1d2e2ecc1e289aeb6d8c79ce308cc904db7bd5408e964ab6aa433c07ae1efbba",
+      "same": true
+    },
+    {
+      "file": "replay/F/channel_metrics.csv",
+      "uncompressed": false,
+      "reference": "fb60e9b74bf9e6859350cb332e72387f817bf83db8421e611a18a3d3f83cf7b2",
+      "replay": "fb60e9b74bf9e6859350cb332e72387f817bf83db8421e611a18a3d3f83cf7b2",
+      "same": true
+    }
+  ],
+  "all_identical": true,
+  "solver_agrees": true
+}

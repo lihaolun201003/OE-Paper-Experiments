@@ -1,0 +1,10 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Rebuild/recover.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/recovery",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "input": "NEW/Warm/original.json.gz",
+  "protocol_sha": "feb08a0ce377afda6edc0ea2ff1ef271ce351841748a8906c4c4759f8c7fe795"
+}

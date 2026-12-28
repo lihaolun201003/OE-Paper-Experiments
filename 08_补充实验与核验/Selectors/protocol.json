@@ -1,0 +1,24 @@
+{
+  "id": "paired-v3",
+  "frozen_utc": "2026-12-28T07:18:56.382162+00:00",
+  "question": "Does minimizing actual event count also minimize the nominal v3 through-arm loss? Does a 45-degree requirement have a cost in these neighborhoods?",
+  "unit": "Deterministic comparison on four fixed starting geometries. Historical sampler seed 211. No sampling, polishing or solver runs for field propagation.",
+  "inputs": "Four frozen noninteracting binary move lists from 04_joint_geometry_optimization. Originals G4 and variable_radius, recount-repaired G6 and G7. No use of historical move cost. Input tables and all option hashes retained.",
+  "screen": "Mirror the historical all-enabled baseline rejection set excluding only fixed-R15 grammar errors on the variable bank. Remove modifications of 986/995, missing v3 terms, height violations, geometric endpoint failures and any <5 degree option. Lock both movers of any pair with a coplanar event between them under any of their four combinations. Freeze all other routes. Check every output independently. Never retry failed selectors for a nicer result.",
+  "arms": {
+    "N": "lexicographic (number of unique same-level geometric events, total v3 cost)",
+    "M": "lexicographic (total v3 cost, number of events)",
+    "H": "same as M, all geometric angles >=45 deg; report infeasible if an immutable event or both alternatives on a net violate"
+  },
+  "ties": "Use integer nanodB after summing all varying terms per alternative on both arms. Any exact tie leaves the route unchanged.",
+  "proof": "All choices have the same remaining budget. Price both states once per mutable net including both affected arms. Variable terms separate if all four versions of every pair of movable routes are event-free. Independent per-net optima lower bound constrained totals. A full validated choice attaining the bound certifies only that screened subset. Report infeasibility witnesses, never a topology impossibility.",
+  "verification": "Independent evaluation from the complete 1024 geometry, recheck price, incidence and endpoint identity. Use project XYZ and angle validators. For the variable-radius board only, replace exact-R15 arc equality with R>=15, keeping all other geometry gates, crosscheck count of waived arc errors. Require no other violations. No claims on infeasible or invalid endpoints.",
+  "metrics": [
+    "complete, legal",
+    "same-height events",
+    "events <45 deg",
+    "mean, P95 and peak predicted dB",
+    "delta and channels",
+    "failures"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "order_check",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "order_check.py"
+  ],
+  "sha256": "5ad2901c3eb14fa4bcc7b361960884cf5390499fe27fe6d42c4978d3c1cff532",
+  "started": "2026-12-28T06:59:46.433776+00:00",
+  "elapsed_s": 0.888,
+  "rc": 0
+}

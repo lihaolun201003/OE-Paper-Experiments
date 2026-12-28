@@ -1,0 +1,37 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Transfer\\router_v2\\run.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\real512_again",
+    "--zig",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "start_utc": "2026-12-28T07:27:08.310047+00:00",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "numpy": "2.2.6",
+  "shapely": "2.1.2",
+  "zig": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe",
+  "compiler_version": "0.13.0",
+  "sha_inputs": {
+    "input/connectivity_real512_mapped.csv": "b162f215081a095f12ca94b04dc4c7740144c705516f8de0b7075c1460a12339",
+    "code/direct_8204/router.cpp": "f197b9dc28cbc4a34c24eee4554f5888640484ddab5251d25a7f93b99980e4a7",
+    "code/optimize_1024/chain.cpp": "ff5338cf53171afaa7a6a0fadb86e59a52f0f05c39a459314fddc8340b64e553",
+    "code/optimize_1024/search.cpp": "f6a685b3930caed6e7734f4329e030ba6754b08b3cb23dc76e963354f92a3ac6",
+    "code/ten_ideas_1024/corridor/bands.cpp": "e04925d21112fe0e3689b08cbb9a4d3249ea9538ed80c07c86b3cecc90b1372b",
+    "code/direct_8204/board.py": "468b80832a45e4fa10a2f26932deb0e2a83b1e94561820dabd217b3d4963a4f5",
+    "code/direct_8204/tangents.py": "a9304f49dd98295b53bdc562edbe85b2218a990c12e00e0b5e08b334cb670b4e",
+    "code/elegant_3d_1024/spatial/audit.py": "07d4ba12d382e16e5da6775306f05e3e41aa0995aaab7380d96996479339054a",
+    "code/elegant_3d_1024/spatial/skew.py": "ad6ba6708b53f4b3625d9ffba96683fca4c2782780008b5ac60815d5f422b415",
+    "code/optimize_1024/master/solve.py": "228b3012035753994016d4c142cf369258629e967ce40ac461d2de6551b6e333",
+    "code/optimize_1024/proof/corner.py": "3677160d6150e8cb7864c0d61359a7feb46a8409d4c4d474b7bb89b65ffd50fc",
+    "code/ten_ideas_1024/ramp/ramp.py": "b158db2e1d90ebf579f1edd61fd32ff1c5deb8f4d2e8bba0ad4c22ace3069511",
+    "code/zero_crossing_1024/certify.py": "aeb29de14f8adf24925c67c492f2f25169dcce53251ed1bebc706f16669711b2",
+    "code/zero_crossing_1024/paths.py": "8162923921c1f838810c6d90a5eea2daf6c826f0a0f59d5a5f4a6ad739b4c2ec",
+    "check.py": "45550e56dc403b6f4d84868c04af8f17df97f1e50bf921f44ad2d8f7110428d7",
+    "raw.py": "dd23dc3e4e234a02b452639ed19e65be6b7d8898c9cf8ff7a5c7a41f17aa831d",
+    "run.py": "ed0ee7138ad1c83b65e02576d460554083ae124fb2319e7be42fd137c4a5a471",
+    "protocol.json": "5d0a23f2d0c6619e71bd9600539b05903454cba7bd53559a60ea27b3b0ae58e8"
+  }
+}

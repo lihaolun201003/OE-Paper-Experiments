@@ -1,0 +1,14 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-c",
+    "import sys;from pathlib import Path;from four_side_1024.fanout1024.coldstart20 import run_nonc4 as n;n.B.assert_20_height_profile('matched');z=n._validate_dir(n._nonc4(),Path(sys.argv[1]),print);sys.exit(int(not z['validation_pass']))",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Topology\\validation\\H20_E3_family_pure_sa_seed51"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\topo",
+  "rc": 0,
+  "start": "2026-12-28T07:21:42.194308+00:00",
+  "original": "ROOT/OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/04_initial_3d_and_e5_repair/nonc4_programme/E3_family_pure_sa_seed51/routes_l3d.json",
+  "input_sha": "aba83566d7dcad5596db6df8df2f9e2c91157fb9bf81226ef00bd31bd3830b6d"
+}

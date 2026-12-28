@@ -1,0 +1,39 @@
+{
+ "total": 1,
+ "failures": [
+  {
+   "route_id": 450,
+   "plane": "z1",
+   "target_layer": 8,
+   "target_plane_label": "L8",
+   "manual_group": "",
+   "reason": "layer2d_failed:obstacle_blocked",
+   "detail": {
+    "route_id": 450,
+    "reason": "obstacle_blocked",
+    "evaluated": 337,
+    "rejection_counts": {
+     "double_cross": 14,
+     "obstacle": 223,
+     "spacing": 98,
+     "tangent_touch": 2
+    },
+    "blockers": [
+     471,
+     474,
+     480,
+     492,
+     494,
+     495,
+     501,
+     503,
+     509,
+     693,
+     701,
+     709
+    ]
+   },
+   "target_plane": 8
+  }
+ ]
+}

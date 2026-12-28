@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Library\price_sources.py", line 113, in <module>
+    try:run(d,v.jobs)
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Library\price_sources.py", line 23, in run
+    with zipfile.ZipFile(here/name)as z:unpack(z,src)
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\scripts\restore_snapshots.py", line 31, in unpack
+    if base.exists() and any(base.iterdir()):raise FileExistsError('Choose a new empty directory: '+str(base))
+FileExistsError: Choose a new empty directory: C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\scratch\net_cost_zbgq8hne

@@ -1,0 +1,14 @@
+{
+  "start": "2026-12-28T09:01:23.921149+00:00",
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "check.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\optimize_1024\\master\\wide"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\optimize_1024\\master",
+  "sha256": "052863640d5088202f17def587b0eeb8ed61e07914c0bf01d3f6d23ea03ca86a",
+  "log": "NEW/checks/finite_libraries/wide.log",
+  "seconds": 31.263739500078373,
+  "rc": 0
+}

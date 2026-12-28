@@ -1,0 +1,65 @@
+{
+  "protocol": "cee99ab23cc69de6c08482bf059769333ec7e02cddac0fb30ba142a098dcfe69",
+  "script": "4eaef335db623994195c980d0ffbcefbd94e740c57185ef3c405788ad9164457",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/replay.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/replay"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "scipy": "1.15.3",
+  "numpy": "2.2.6",
+  "options": {
+    "mip_rel_gap": 0.0,
+    "time_limit": 18.0
+  },
+  "n": 9427,
+  "equalities": 1024,
+  "conflicts": 62871,
+  "blocked_C_column": 7059,
+  "first_block_of_rows": "exactly one per route ID",
+  "remaining_rows": "at most one per witnessed conflict",
+  "arms": {
+    "F": {
+      "start": "2026-12-28T09:08:57.040748+00:00",
+      "seconds": 0.5470000000204891,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "success": true,
+      "objective": 1778.0,
+      "dual": 1778.0,
+      "relative_gap": 0.0,
+      "nodes": 1,
+      "lifts": 1778,
+      "length_mm": 126377.09420962218,
+      "geometry_sha256": "8a994170ab681554b64cb6ca308948781fc897829315196787f36c1daf7d89a3",
+      "verified": true,
+      "route741": "fb45a43d0b77cd38314bcda11d81455d235d603f17f6d26a2bc7f17a64fb5b34",
+      "lifts741": 2,
+      "used_removed": true
+    },
+    "C": {
+      "start": "2026-12-28T09:08:59.118075+00:00",
+      "seconds": 0.5629999999655411,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "success": true,
+      "objective": 1779.0,
+      "dual": 1779.0,
+      "relative_gap": 0.0,
+      "nodes": 1,
+      "lifts": 1779,
+      "length_mm": 126366.70346950323,
+      "geometry_sha256": "3581277f33ce659f837e2508ad024bf18ccf97199a1861c96eff4fb592cc5d96",
+      "verified": true,
+      "route741": "6fb7f298333b6ada4db546466f234f62999bd7fe23448154aacdf96b4fd8e986",
+      "lifts741": 3,
+      "used_removed": false
+    }
+  },
+  "agrees_with_certificates": true,
+  "changed_between_solver_selections": 390
+}

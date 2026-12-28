@@ -1,0 +1,40 @@
+833a009b411c75e327088ee02056f670851d1664	2026-11-04	G4 实验归档：人工U动态重分组与大邻域XY+Z联合三维重布（1024）
+0e927d891b9dadb8193dc5c3d9e0d6d0c9fbb562	2026-11-04	Add 1024-channel near-zero-crossing experiments (C4-free, Native 3D Phase-1/2)
+2899485dea045fab6558926aae2d900b68679e01	2026-11-03	Add 21-routing-height rebalanced 1024 experiment (21 heights: 19 body + 2 interface-body; 1024/1024, 1848 transitions, 100 direct routes, 11890 crossings vs 18108 baseline, strict 0.05 mm world pass, 0 violations)
+6517cc2c333cdd382f48e383f4f3d604ad5d6ad3	2026-11-03	Add 21-routing-height rebalanced 1024 experiment (21 heights: 19 body + 2 interface-body; 1024/1024, 1848 transitions, 100 direct routes, 11890 crossings vs 18108 baseline, strict 0.05 mm world pass, 0 violations)
+3190dae322a37bf3d48b07703770c39f68be6aee	2026-11-03	Add 21-routing-height rebalanced 1024 experiment (21 heights: 19 body + 2 interface-body; 1024/1024, 1848 transitions, 100 direct routes, 11890 crossings vs 18108 baseline, strict 0.05 mm world pass, 0 violations)
+4451206a340008bc7d59c020eff7fdb5a6f1c085	2026-11-03	Add fanout-first Z2-manual-verified 1024 experiment
+a679ea09158ce37817c6329fec0410b3ab5ee154	2026-11-03	Add fanout-first Z2-manual-verified 1024 experiment
+7daf5a88d590ffe42c42e22489cdcfc41bf0ef54	2026-11-03	Add fanout-first Z2-manual-verified 1024 experiment
+3a4a6e489ef1a41a0e6efe5c7ed62c12bfd7282c	2026-11-03	Add round-2 bidirectional target-first 1024 experiment (A/B 12-layer invalid, C 801/1024 legal)
+95d167e8124f88b21b23b6773b852b8ba30d1dfa	2026-11-03	Add round-2 bidirectional target-first 1024 experiment (A/B 12-layer invalid, C 801/1024 legal)
+4f6a92f687d91fe395e683fcb785925ba0f8563f	2026-11-03	Add round-2 bidirectional target-first 1024 experiment (A/B 12-layer invalid, C 801/1024 legal)
+a4259d4cb2a028884ae7749e22ee9b884f57e102	2026-11-03	Add bidirectional 1 mm glass 1024-channel 3D routing experiment (735/1024, Z2 305/512, 0 violations)
+48449db5f86c79c1f7f4df7f3409ea9802a2953d	2026-11-03	Add adaptive U-depth/S-transition joint optimization experiment (baseline 12/48, A 20/48, B 20/48, 0 depth)
+dcc7319f2e23749a5e520d5fa4c94b541e77e02f	2026-11-03	Use detailed Z2 failure reasons in final artifacts
+55933dd04856be11402c74a37ad18faf6c082636	2026-11-03	Sync final stats after checkpoint reproduction
+affb1cd844001ea2dbc1d885a74e316371a0d189	2026-11-03	Add per-layer stats and final report/stat refresh
+8470eeba6ef30f33ded3af1e877aca9d3d5c25dd	2026-11-03	Finalize L1-L20 experiment: final 673/1024 artifacts, reports, checkpoints, 21-layer figures
+9d4b3be79d409d54b0d0a97b65cfb9cd8b927ed1	2026-11-03	Add final L1-L20 manual fixed-layer routing experiment (2026-11-03): 673/1024, 0 geometry violations, full reports/plots/checkpoints
+1c2794553467ffbefbadd25b5ad42fb5ddf61b55	2026-11-03	Add L1-L20 deterministic layer scheme: full assignment audit, fixed-layer 3D builder, partial execution status (honest)
+893c71dfe86df0962845c4db43cdc5d59d9f6658	2026-11-03	Fix experiments index duplication for manual-first full run
+e836e8116671ff39b07023d29043c18ee42ec332	2026-11-03	Add manual-first full 1024-channel run: manual 256 fixed, 768 re-routed, L5-L15 lift, frozen validation, honest crossing comparison
+b6ae3b3126a259213e4f5663e06c6217eb1631c8	2026-11-02	Fix manual U geometry: real deep/nested R15 U reconstruction (L1-L4) with phase-1 validation
+b926212b946124809c4aa46ee7b3d4c3a2821abf	2026-11-02	Add manual-grouping L1-L4 vs old 15L baseline comparison (full 1024 channels) with per-layer routing figures
+1abeb559e149dfa1249021a61599445c7661167c	2026-11-02	Docs: add revised-Z2 campaign (1000/1024) section to README with proper UTF-8
+ef06e2ec91e3f8a3f6683eb3daa10782c4aa7281	2026-11-02	Add revised-Z2 campaign: 2D 1000/1024, 15L 3D 1000/1024 (violations=0, Z2 strict C4 PASS), report and per-layer figures
+3539ce5b8da83995ce725c65b74bf7bc7d306a91	2026-11-01	Fix README encoding: restore proper UTF-8 sections for the two new campaigns
+f599a48f84a1a589b8e9ed5097e6e789f8742914	2026-11-01	Add Bundle-aware Native 3D routing study: automatic C4-orbit bundle grouping (48 bundles), bundle-level layer planning, rip-up & reroute attempts, native 3D A* prototype
+fc0a3a95f975168d0e237362230c2ba5b537d64a	2026-11-01	Add new manual CSV 1024-ch campaign: input audit, strict-C4 2D (992/1024), 5L-15L sweep, U/corner analysis
+001a524f99cd1031008b72b31165ad3052300c83	2026-11-01	Add new manual CSV 1024-ch campaign: input audit, strict-C4 2D (992/1024), 5L-15L sweep, U/corner analysis
+94031f6ba5880ff6e36ce00abcf1a3fd08629033	2026-10-31	Preserve CSV bytes exactly (CRLF) with .gitattributes for manual routing exports
+a9504208fe146e5a83de36bd2a2e53f5e3dbae98	2026-10-31	Add manual routing CSV exports (section 2): Z1 512 rows, Z2 128 rows
+c6109703a9b14f12f520a29f2cb2939227b28ad9	2026-10-31	Add F2 reworked: frozen-consistent incremental search, legal F2 (4960, violations=0, Z2 C4 PASS)
+b5a2a03319b149dc066132df34c6d231a8b3c841	2026-10-31	Add F1/F2/F3 layer-strategy experiments (Z1 asymmetric, Z2 strict C4): real runs, honest validation status
+726e3e67aa6e1967d52b22767eff46bcc7d7432a	2026-10-31	C4 figures: add real before/after baseline and fix summary label overlap
+a0006d657610090d8bdce9a36d1021fa1340ab91	2026-10-31	Add C4-SYMMETRIC experiment: strict 4-fold rotationally symmetric 7/9/11/13-layer 1024-channel routing
+81e01834b4f08c4d61be9ccc78633ba7684bbc44	2026-10-31	Add E1: Z1 priority + Z2 rerouting experiment (6,078 -> 3,594 unique crossings)
+25d3e1a1bf366089812a89289acfcd19d9cc097e	2026-10-30	Add Z1 technical reports to docs/reports
+cc2ecd04de861b377859d901cd32495df2cbe540	2026-10-30	Add 150um multilayer, Z1 edge optimisation and 7L topology experiments
+825c4d2e4f78ad47159181d1026d703d892b5b95	2026-10-30	Add auto U bundle/layer experiment data only (2026-10-30)
+680dccb474472d8eff522ba333cf0ccf939e1c5c	2026-10-28	11.9号第二次汇报：1024通道三维光波导自动布线系统调研（全部交付物与支撑材料）

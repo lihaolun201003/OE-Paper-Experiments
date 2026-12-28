@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-28T09:24:28.460172+00:00",
+  "script": "748d07992124091644213b64ea9004742bd101e1de90633015331bab4de77ae8",
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/check_selection.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/selection_check"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "verified_options": 9427,
+  "verified_boards": 29,
+  "largest_cost_error_db": 6.661338147750939e-16,
+  "nominal_peak_lower_bound_db": 1.3944207920416587,
+  "alternative_second_edits": 8393,
+  "count_permitted": 186,
+  "count_and_peak_permitted": 185,
+  "verified_blockers": 185,
+  "distinct_compensating_ids": 51,
+  "max_ratio_to_clearance_limit": 0.9869916870797846,
+  "minimum_changed_from_O1": 3,
+  "feasible_changed_ids": [
+    610,
+    614,
+    615
+  ],
+  "source12_to_O2_mean_saving_mdb": 12.592708999697333,
+  "scope": "Lower exclusion plus a separate feasible board prove the minimum distance. Original geometric primitive and clearance-checking functions are shared. This is not an independent optical simulation."
+}

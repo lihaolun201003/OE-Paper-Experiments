@@ -1,0 +1,13 @@
+{
+  "name": "comparisons",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "comparisons.py"
+  ],
+  "sha256": "04028aa87fd015e3249c174ac37523b52be04882d1bb4b3cdf0223a7e3d09835",
+  "started": "2026-12-28T06:59:42.906414+00:00",
+  "elapsed_s": 0.983,
+  "rc": 0
+}

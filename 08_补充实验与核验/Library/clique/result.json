@@ -1,0 +1,98 @@
+{
+  "protocol": "25c73d5034018e2f800ee21c9568b56a819716b4a2e66f64e48ff6ff617137da",
+  "script": "250ecd717b3fc1ee66f26f5a6cd3b2d3cc924e0b38539ae7e788b772a83413c6",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/local_proof.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/clique"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "timestamp": "2026-12-28T09:10:41.650896+00:00",
+  "indices": "All index columns zero based, original connection IDs 713 and 741 are one based.",
+  "A713": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "A741": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "forbidden741": 0,
+  "added_clique": [
+    [
+      712,
+      0
+    ],
+    [
+      712,
+      1
+    ],
+    [
+      712,
+      2
+    ],
+    [
+      712,
+      3
+    ],
+    [
+      712,
+      4
+    ],
+    [
+      712,
+      5
+    ],
+    [
+      712,
+      6
+    ],
+    [
+      740,
+      1
+    ],
+    [
+      740,
+      2
+    ],
+    [
+      740,
+      3
+    ],
+    [
+      740,
+      4
+    ]
+  ],
+  "added_price": 10000000,
+  "F": {
+    "priced": 77,
+    "conflicts": 1708,
+    "minima_sum": 18570000000,
+    "debit": 790000000,
+    "scale": 10000000,
+    "lower": 1778
+  },
+  "C": {
+    "priced": 78,
+    "conflicts": 1736,
+    "minima_sum": 18590000000,
+    "debit": 800000000,
+    "scale": 10000000,
+    "lower": 1779
+  },
+  "geometric_intersections": 28,
+  "total_exclusions": 28,
+  "largest_residual_mm": 7.105427357601002e-15,
+  "scope": "One intersection witness or centerline proximity per incompatible pair of alternatives, not events on any selected board. The 77 original cliques rely on the separately verified F certificate."
+}

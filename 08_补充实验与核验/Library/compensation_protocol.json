@@ -1,0 +1,20 @@
+{
+  "id": "SYS-09",
+  "type": "Post hoc mechanistic test of count compensation, with the question and stopping rules fixed before enumerating alternative compensations. No new propagation simulations or routing seeds.",
+  "known": "O1 and O2 change 12 routes, with opposing transition changes on routes 610 and 615. The only cheapest nominal fundamental choice on route 610 uses four transitions instead of three. The O1 to O2 conflict relations have been inspected. The source peak floor is known to be attainable.",
+  "time": "2026-12-28T09:21:05.620590+00:00",
+  "input_hash": {
+    "inputs.zip": "c017fad340b78afb408ad9c4f88ecb8065eb4d09aae2b6a3c6a3c761d23a24a5",
+    "pricing_inputs.zip": "b259f741e994a70bb5623cd79db23da4381138f2b7f31609c65a0353014b3b1f",
+    "pricing/O1/routes.json": "2f57b1852aca66d42d3a995fd4642e8cf32fc1ab93bdd70266720577bf61cc33",
+    "pricing/O2/routes.json": "225818a59f3a71c2a46e1f6e724be4587eb391b8a1c5570c416c1d06de4a6720",
+    "pricing/boards.csv": "d743fceb3b6f5c916048be1d99507678d972988868db5fe4b16fee046c011880",
+    "check/result.json": "96eade74e372f9e7bb0717584d2016ab6ccc74f7ffc4d7c183d1fb3f6c6dca11"
+  },
+  "controls": "20 levels. Fixed 9427 complete routes and their geometry exclusions. Same port map, 450 um maximum step, R>=15 mm. Reference O1. Receivers: nominal fundamental primary, guided descriptive. Require each accepted layout in full to meet 1024 routes and all clearance, curvature, position and height checks.",
+  "A": "Calculate max over connections of the cheapest route for each receiver. Report which alternatives on the nominal fundamental bottleneck attain its minimum. Replace only route 610 in O1, enumerate and export all 11 options including the starting one. Record conflicts or budget violations separately. Retain the 1779-transition case as a diagnostic, never count as feasible under 1778.",
+  "B": "At nominal peak no greater than the cheapest 610 cost and count exactly 1778, find the fewest changed route objects relative to O1, defined by ID and complete-object hash. No additional constraints on other connections. Exhaust k=1 then k=2 then k=3, stopping at first size with a geometrically verified feasible board. Verify witnessed binary conflicts from LIB-03 as necessary conditions. Check every candidate at that size passing count, ceiling and conflict checks until a feasible solution is found, tie-break by smaller integer mean cost (sum of mean_cost_ndb), then lexicographically sorted (route ID, variant). Report unresolved if k<=3 fails, no inference from a failure of solver convergence.",
+  "measurements": "Hamming distance, transition balance, route IDs, mean, P95, P99, maximum and threshold counts, paired per-route changes and per-receiver peak. A sparse witness need not optimize the conditional mean. O1 and O2 are references. Candidate identifiers zero based, route IDs one based.",
+  "threshold": "fund_db <= max_i min_r fund_db[i,r] under identical parsed library prices. Verify the same admissible set at the library integer precision. Resolve numerical ties within 1e-9 dB for reported changes only.",
+  "random_seed": null
+}

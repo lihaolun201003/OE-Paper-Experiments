@@ -1,0 +1,38 @@
+[
+  {
+    "name": "angle",
+    "args": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\topo\\four_side_1024\\fanout1024\\xyzrouter\\g5\\validate_g5_angle.py",
+      "--run-dir",
+      "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Selectors\\runs\\V_M",
+      "--out-dir",
+      "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Selectors\\runs\\V_M\\angle",
+      "--theta-min",
+      "5"
+    ],
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\topo",
+    "start": "2026-12-28T07:22:01.430981+00:00",
+    "rc": 0,
+    "elapsed_s": 0.8891056999564171,
+    "input_hash": "621ff4c09ce5e902dc08e86857eaa204ab35349972ce874c535b55e23bebe9b5"
+  },
+  {
+    "name": "xyz",
+    "args": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "-c",
+      "import sys\nfrom four_side_1024.fanout1024.coldstart20 import bootstrap as B\nB.assert_20_height_profile('g5')\nfrom four_side_1024.fanout1024.xyzrouter import validate_xyz as V\nsys.exit(V.main(['--run-dir',sys.argv[1],'--out-dir',sys.argv[2],'--baseline-dir',sys.argv[3],'--manual-policy','fully_optimizable']))",
+      "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Selectors\\runs\\V_M",
+      "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Selectors\\runs\\V_M\\xyz",
+      "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\topo\\experiments\\COLD_START_20_HEIGHT_1024\\07_g123\\run_xyz_joint_1024_20h\\baseline_authoritative"
+    ],
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\topo",
+    "start": "2026-12-28T07:22:02.325719+00:00",
+    "rc": 1,
+    "elapsed_s": 28.20237419998739,
+    "input_hash": "621ff4c09ce5e902dc08e86857eaa204ab35349972ce874c535b55e23bebe9b5"
+  }
+]

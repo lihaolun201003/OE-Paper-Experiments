@@ -1,0 +1,7 @@
+{
+  "purpose": "Return three archived angle strategies to a common 450 µm single-transition limit without changing the route family comparison",
+  "inputs": "R03 G5,G6,G7 exact input hashes + archived assignment and processor rules. G4 unmodified control. No random seed. No optical scores queried during selection.",
+  "fixed": "All 1024 port pairs and assignments, all unaffected curves, all U turn arcs, 20 heights, same main z, R15, 80/50 um, old crossing location, angles and multiplicity on both arms. Require 5 degrees on G5 and 45 on G6/G7. G5 retains its remaining <45 degree violations.",
+  "selection": "For each violating U, split each 700 um fanout into two R15 S transitions along the same leg by adding a straight plateau at a registered height. Try first 350+350, then 300+400, 400+300, 250+450, 450+250 um from interface inward. Plateau lengths 0.25, 0.5, 1, 2, 4, 6 mm. Same split and plateau at both ends. Select first geometrically valid setting with identical events across all three boards, independent of loss. If no common setting, use the same order per arm or record failure. No violating board may enter the primary legal comparison.",
+  "audit": "Frozen validator A and independent analytic angle validator B. Check all Δz from primitives. Compare per-event signatures. Recompute exact length and component costs from the same frozen v3 table, and flag unverified interaction of two closely spaced vertical S transitions."
+}

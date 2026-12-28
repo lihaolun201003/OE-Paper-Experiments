@@ -1,0 +1,13 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\runs\\20261116_ZF\\routes.json",
+    "20"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\runs\\20261116_ZF",
+  "returncode": 0,
+  "checker_sha": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+  "input_sha": "f5ba1ab5838df4ec2264fec7b9ec5ce70fbbafbac03760e4140dbcceaa79fa6b"
+}

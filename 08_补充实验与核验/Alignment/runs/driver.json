@@ -1,0 +1,12 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Alignment/run.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/alignment1",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Alignment/runs"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "utc": "2026-12-28T08:19:03.960658+00:00"
+}

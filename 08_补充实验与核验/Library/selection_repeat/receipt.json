@@ -1,0 +1,1060 @@
+{
+  "script": "2b672f9a4b773b104b19dd54d393844ac3dd9fdd1d48e7fcb412906226ab11eb",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/repeat_selection.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/selection_repeat"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "inputs": {
+    "P0/protocol.json": "ead0362df6cae2a00126073f429366252d47ac427f8a4dc336840227f5670b06",
+    "P0/input/connectivity_1024.csv": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "Warm/protocol.json": "ec6a76cba7e1ed33943d3eb0a557bf15db31e873038e6d6d9cd1eb128239ed2c",
+    "Warm/original.json.gz": "2c19d65a95e92d518e31e729441eb1de58373c4187213727a9187dc8124570b5",
+    "Warm/warmcheck.py": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+    "scripts/restore_snapshots.py": "f10093dafdec781bc220c5173326568ffd76dd2e081b8d50ce2f42c234ec3011",
+    "P0/code/direct_8204/board.py": "468b80832a45e4fa10a2f26932deb0e2a83b1e94561820dabd217b3d4963a4f5",
+    "P0/code/direct_8204/router.cpp": "27b66f3de2c9d41dd8daf7c2ab2d499975de82f5737896ff30498e7196816a74",
+    "P0/code/direct_8204/tangents.py": "a9304f49dd98295b53bdc562edbe85b2218a990c12e00e0b5e08b334cb670b4e",
+    "P0/code/elegant_3d_1024/spatial/audit.py": "07d4ba12d382e16e5da6775306f05e3e41aa0995aaab7380d96996479339054a",
+    "P0/code/elegant_3d_1024/spatial/skew.py": "ad6ba6708b53f4b3625d9ffba96683fca4c2782780008b5ac60815d5f422b415",
+    "P0/code/optimize_1024/chain.cpp": "ff5338cf53171afaa7a6a0fadb86e59a52f0f05c39a459314fddc8340b64e553",
+    "P0/code/optimize_1024/search.cpp": "f6a685b3930caed6e7734f4329e030ba6754b08b3cb23dc76e963354f92a3ac6",
+    "P0/code/optimize_1024/master/solve.py": "228b3012035753994016d4c142cf369258629e967ce40ac461d2de6551b6e333",
+    "P0/code/optimize_1024/proof/corner.py": "3677160d6150e8cb7864c0d61359a7feb46a8409d4c4d474b7bb89b65ffd50fc",
+    "P0/code/ten_ideas_1024/corridor/bands.cpp": "5991a751297c0a24647defd67cd53d42e33c017e1971083fc90374e1310077ff",
+    "P0/code/ten_ideas_1024/ramp/ramp.py": "b158db2e1d90ebf579f1edd61fd32ff1c5deb8f4d2e8bba0ad4c22ace3069511",
+    "P0/code/zero_crossing_1024/certify.py": "aeb29de14f8adf24925c67c492f2f25169dcce53251ed1bebc706f16669711b2",
+    "P0/code/zero_crossing_1024/paths.py": "8162923921c1f838810c6d90a5eea2daf6c826f0a0f59d5a5f4a6ad739b4c2ec",
+    "Library/archive.json": "eac8376204c44e9e11283b3629c752ce32029797c0f1e2617088863b1d9a20bb",
+    "Library/clique_protocol.json": "25c73d5034018e2f800ee21c9568b56a819716b4a2e66f64e48ff6ff617137da",
+    "Library/files.csv": "458bd5822f88c48aeff30d9092a9e652b8db6194454a4d3a1f42718de25e08cc",
+    "Library/inputs.zip": "c017fad340b78afb408ad9c4f88ecb8065eb4d09aae2b6a3c6a3c761d23a24a5",
+    "Library/local_proof.py": "250ecd717b3fc1ee66f26f5a6cd3b2d3cc924e0b38539ae7e788b772a83413c6",
+    "Library/protocol.json": "27915af47610278e64faa5c95360dec865dc5a8957a0ca6f0e907e134bdacd58",
+    "Library/replay.py": "4eaef335db623994195c980d0ffbcefbd94e740c57185ef3c405788ad9164457",
+    "Library/replay_protocol.json": "cee99ab23cc69de6c08482bf059769333ec7e02cddac0fb30ba142a098dcfe69",
+    "Library/verify.py": "2e3514cab9365e23699225e87e863606ee7d3987f0e80d1743b8174fe17f7168",
+    "Library/pricing_protocol.json": "8cdf43fd28fdd581d81faf6c2a63be74a12013ad89526bce1df6b957f38c59a8",
+    "Library/pricing_inputs.zip": "b259f741e994a70bb5623cd79db23da4381138f2b7f31609c65a0353014b3b1f",
+    "Library/devices.json": "63f7a7666d832688647fa373e9a0f730c572a8364710449ec7e04fc95dc070bb",
+    "Library/devices.zip": "3bbeccb3db1f5e47c8fdaefd48ded6ce224a65230be1f605bbf44324a007c3ca",
+    "Library/compensation_protocol.json": "1b4be5be6d417ba0489b831ad82423709058bc4bff1f94451cabb09ff55893a2",
+    "Library/price_sources.py": "2a1293048dba415f6a6f728b0fd183e982966f95d4e2515182abc87a4ee09f4c",
+    "Library/compensation.py": "a94786c475bcced5d4004ccf518d889df5f6d8caf62d4f3e71a65c5272a02dac",
+    "Library/check_selection.py": "748d07992124091644213b64ea9004742bd101e1de90633015331bab4de77ae8",
+    "Library/check/result.json": "96eade74e372f9e7bb0717584d2016ab6ccc74f7ffc4d7c183d1fb3f6c6dca11",
+    "Library/replay/C/routes.json": "3581277f33ce659f837e2508ad024bf18ccf97199a1861c96eff4fb592cc5d96",
+    "Library/replay/F/routes.json": "8a994170ab681554b64cb6ca308948781fc897829315196787f36c1daf7d89a3"
+  },
+  "stages": [
+    {
+      "script": "price_sources.py",
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk",
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk\\test\\standalone\\paper\\experiments\\08\\Library\\price_sources.py",
+        "--out",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk\\test\\standalone\\paper\\experiments\\08\\Library\\pricing",
+        "--jobs",
+        "2"
+      ],
+      "rc": 0,
+      "start": "2026-12-28T09:25:06.822039+00:00",
+      "seconds": 29.35999999998603
+    },
+    {
+      "script": "compensation.py",
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk",
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk\\test\\standalone\\paper\\experiments\\08\\Library\\compensation.py",
+        "--out",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk\\test\\standalone\\paper\\experiments\\08\\Library\\compensation",
+        "--jobs",
+        "2"
+      ],
+      "rc": 0,
+      "start": "2026-12-28T09:25:36.503696+00:00",
+      "seconds": 14.672000000020489
+    },
+    {
+      "script": "check_selection.py",
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk",
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk\\test\\standalone\\paper\\experiments\\08\\Library\\check_selection.py",
+        "--out",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_system_i5l56ipk\\test\\standalone\\paper\\experiments\\08\\Library\\selection_check"
+      ],
+      "rc": 0,
+      "start": "2026-12-28T09:25:52.602390+00:00",
+      "seconds": 6.280999999959022
+    }
+  ],
+  "checks": [
+    {
+      "file": "pricing/CountC/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "61af9d4f852a97f594d0c80f182bc12e29199efedd48c06ce7422690d5ca353b",
+      "repeat": "61af9d4f852a97f594d0c80f182bc12e29199efedd48c06ce7422690d5ca353b",
+      "identical": true
+    },
+    {
+      "file": "pricing/CountC/routes.json",
+      "unpacked": false,
+      "reference": "3581277f33ce659f837e2508ad024bf18ccf97199a1861c96eff4fb592cc5d96",
+      "repeat": "3581277f33ce659f837e2508ad024bf18ccf97199a1861c96eff4fb592cc5d96",
+      "identical": true
+    },
+    {
+      "file": "pricing/CountC/validation.json",
+      "unpacked": false,
+      "reference": "725edf9a116e643c7a5a195474be4b48be030b646fe7ea0536c1243aaf5ef96c",
+      "repeat": "725edf9a116e643c7a5a195474be4b48be030b646fe7ea0536c1243aaf5ef96c",
+      "identical": true
+    },
+    {
+      "file": "pricing/CountF/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "fb60e9b74bf9e6859350cb332e72387f817bf83db8421e611a18a3d3f83cf7b2",
+      "repeat": "fb60e9b74bf9e6859350cb332e72387f817bf83db8421e611a18a3d3f83cf7b2",
+      "identical": true
+    },
+    {
+      "file": "pricing/CountF/routes.json",
+      "unpacked": false,
+      "reference": "8a994170ab681554b64cb6ca308948781fc897829315196787f36c1daf7d89a3",
+      "repeat": "8a994170ab681554b64cb6ca308948781fc897829315196787f36c1daf7d89a3",
+      "identical": true
+    },
+    {
+      "file": "pricing/CountF/validation.json",
+      "unpacked": false,
+      "reference": "1d2e2ecc1e289aeb6d8c79ce308cc904db7bd5408e964ab6aa433c07ae1efbba",
+      "repeat": "1d2e2ecc1e289aeb6d8c79ce308cc904db7bd5408e964ab6aa433c07ae1efbba",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input00/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "cde584d55ca302b4d110ba6cb85def9f558b721a309eb3345dac4fc08152027a",
+      "repeat": "cde584d55ca302b4d110ba6cb85def9f558b721a309eb3345dac4fc08152027a",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input00/routes.json",
+      "unpacked": false,
+      "reference": "07c1020e6a200dcce1725e961cae8d127163f1c1e67f34964a48b1a21205eee1",
+      "repeat": "07c1020e6a200dcce1725e961cae8d127163f1c1e67f34964a48b1a21205eee1",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input00/validation.json",
+      "unpacked": false,
+      "reference": "cfb762ed0613d6014bf94a2e54cfdb4129d057d0b5d37e1e03d6ff2145aa0455",
+      "repeat": "cfb762ed0613d6014bf94a2e54cfdb4129d057d0b5d37e1e03d6ff2145aa0455",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input01/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "38ccd1d2beb570673866b96d30d47565cb81c83d089bff68bc483ba94d14f594",
+      "repeat": "38ccd1d2beb570673866b96d30d47565cb81c83d089bff68bc483ba94d14f594",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input01/routes.json",
+      "unpacked": false,
+      "reference": "76e2c3df813cedc7cfbbe1f23cabdbffc19e5c27f143b7a2bd92f73ff95b5712",
+      "repeat": "76e2c3df813cedc7cfbbe1f23cabdbffc19e5c27f143b7a2bd92f73ff95b5712",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input01/validation.json",
+      "unpacked": false,
+      "reference": "1fda0d3b729b83d1e016cb0a38965b28706349d31f254d31d1f8777978498066",
+      "repeat": "1fda0d3b729b83d1e016cb0a38965b28706349d31f254d31d1f8777978498066",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input02/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "c688f895e0c43e6ffb37a8b773162ab993cd94e21ad4ae7ef668ae9934de4460",
+      "repeat": "c688f895e0c43e6ffb37a8b773162ab993cd94e21ad4ae7ef668ae9934de4460",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input02/routes.json",
+      "unpacked": false,
+      "reference": "86e79b08a5324abec8dc283f5a8f37a9af292e3e7dff171fcc43b767bbcb1a67",
+      "repeat": "86e79b08a5324abec8dc283f5a8f37a9af292e3e7dff171fcc43b767bbcb1a67",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input02/validation.json",
+      "unpacked": false,
+      "reference": "25bf84036aa7b09424354147dd1c0b912b2aa0b166c0d1e381c9500bc92715a7",
+      "repeat": "25bf84036aa7b09424354147dd1c0b912b2aa0b166c0d1e381c9500bc92715a7",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input03/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "a31c8aa1d4214d16eb40d1f4aa0e10b6a729154a47c6d0444e05d3f9e14a5985",
+      "repeat": "a31c8aa1d4214d16eb40d1f4aa0e10b6a729154a47c6d0444e05d3f9e14a5985",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input03/routes.json",
+      "unpacked": false,
+      "reference": "1d92f79f473b445b8aa103c99981fb9475edf1da128cbb2563edc1074052143c",
+      "repeat": "1d92f79f473b445b8aa103c99981fb9475edf1da128cbb2563edc1074052143c",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input03/validation.json",
+      "unpacked": false,
+      "reference": "394bf7f280b7cd2c13f452a85d40e5f92a68354656b39a54bc63e2d2ada4ddd6",
+      "repeat": "394bf7f280b7cd2c13f452a85d40e5f92a68354656b39a54bc63e2d2ada4ddd6",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input04/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "115e3abc374c8a13ba466fd4faf3442d612f9a54b3f0c09eb4706285b9442edb",
+      "repeat": "115e3abc374c8a13ba466fd4faf3442d612f9a54b3f0c09eb4706285b9442edb",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input04/routes.json",
+      "unpacked": false,
+      "reference": "b6cb60a0b894f4c7ea907aeb585fc08477bdb0e2978f3cf88c96d5ebb33bae6e",
+      "repeat": "b6cb60a0b894f4c7ea907aeb585fc08477bdb0e2978f3cf88c96d5ebb33bae6e",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input04/validation.json",
+      "unpacked": false,
+      "reference": "256c2479d94275f1430f0dfc32a905fa90a24bdb1112b6e3a0880294ce1a094e",
+      "repeat": "256c2479d94275f1430f0dfc32a905fa90a24bdb1112b6e3a0880294ce1a094e",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input05/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "9835197279b3c4578f33c0542c51aa836d2aeb53e4eabf8c1aeace9075045237",
+      "repeat": "9835197279b3c4578f33c0542c51aa836d2aeb53e4eabf8c1aeace9075045237",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input05/routes.json",
+      "unpacked": false,
+      "reference": "1b10d681808c79dc95d6a5963b62a1d83149549814f5c5d2396984be610a3940",
+      "repeat": "1b10d681808c79dc95d6a5963b62a1d83149549814f5c5d2396984be610a3940",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input05/validation.json",
+      "unpacked": false,
+      "reference": "60e5c214809d6dc106e7c8a61db2b6be35f15ac795a5eb9600db6f9cb467cd0b",
+      "repeat": "60e5c214809d6dc106e7c8a61db2b6be35f15ac795a5eb9600db6f9cb467cd0b",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input06/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "f2983344e4da07d57381bf9bc7c883679cff0b97fdd627d06971243b4fcb1341",
+      "repeat": "f2983344e4da07d57381bf9bc7c883679cff0b97fdd627d06971243b4fcb1341",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input06/routes.json",
+      "unpacked": false,
+      "reference": "1456fb7b8a835c8c9a8939bf4af795b274ce5aabea76a20bea3ac22db4aa2027",
+      "repeat": "1456fb7b8a835c8c9a8939bf4af795b274ce5aabea76a20bea3ac22db4aa2027",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input06/validation.json",
+      "unpacked": false,
+      "reference": "e3678cd459e76d18b1c14d77abf3f37db9e083858afe842a20ce89c2035a6573",
+      "repeat": "e3678cd459e76d18b1c14d77abf3f37db9e083858afe842a20ce89c2035a6573",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input07/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "bffaab6ed6ae9d3fb874146eb8fcf1b611a2b5f59e93f5a27d649dba02a56607",
+      "repeat": "bffaab6ed6ae9d3fb874146eb8fcf1b611a2b5f59e93f5a27d649dba02a56607",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input07/routes.json",
+      "unpacked": false,
+      "reference": "b8f3af6a628d552490905b31453726ad1869ea3db5b36e9150a6a2916c1f776b",
+      "repeat": "b8f3af6a628d552490905b31453726ad1869ea3db5b36e9150a6a2916c1f776b",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input07/validation.json",
+      "unpacked": false,
+      "reference": "2fd64f1e20f81755e32838ffe2213aeae0a60d268b7df807f64c5cc923324227",
+      "repeat": "2fd64f1e20f81755e32838ffe2213aeae0a60d268b7df807f64c5cc923324227",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input08/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "71c5e9fe0eaff46e2a1e0901b56d4c6b7c30e8dcf188cfa225069197f1ac4699",
+      "repeat": "71c5e9fe0eaff46e2a1e0901b56d4c6b7c30e8dcf188cfa225069197f1ac4699",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input08/routes.json",
+      "unpacked": false,
+      "reference": "71b708b1cc6948fe870d77da1d5fe55b9da95d00a79fb17c9f49f1732eb94e28",
+      "repeat": "71b708b1cc6948fe870d77da1d5fe55b9da95d00a79fb17c9f49f1732eb94e28",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input08/validation.json",
+      "unpacked": false,
+      "reference": "9a03e543fad0f3d8809ff85728326fb6b4ca5c60fc01ba41044920770c0f8837",
+      "repeat": "9a03e543fad0f3d8809ff85728326fb6b4ca5c60fc01ba41044920770c0f8837",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input09/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "c3c8f228e8bddeb7813bb31829d5ef8743e80d6baab4c0cfa5a915b699a74a2d",
+      "repeat": "c3c8f228e8bddeb7813bb31829d5ef8743e80d6baab4c0cfa5a915b699a74a2d",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input09/routes.json",
+      "unpacked": false,
+      "reference": "3918f3e61da35ef129928fdd575945c27125e7e08cb99108e30f7aecfa4bead2",
+      "repeat": "3918f3e61da35ef129928fdd575945c27125e7e08cb99108e30f7aecfa4bead2",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input09/validation.json",
+      "unpacked": false,
+      "reference": "4dfd7c9c0146e940fa09a733543efcf0c0d0c2bf08442127d8dde468a1c25658",
+      "repeat": "4dfd7c9c0146e940fa09a733543efcf0c0d0c2bf08442127d8dde468a1c25658",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input10/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "3ff3f6c69925d6ab2e3ef439d951cd7a4dc74fcbe8a11873973c6ff8a590b5fb",
+      "repeat": "3ff3f6c69925d6ab2e3ef439d951cd7a4dc74fcbe8a11873973c6ff8a590b5fb",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input10/routes.json",
+      "unpacked": false,
+      "reference": "8495df9dbb4069e42ae3785b574cb904d8a10360b54f9a17d78ec4c09ef1b072",
+      "repeat": "8495df9dbb4069e42ae3785b574cb904d8a10360b54f9a17d78ec4c09ef1b072",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input10/validation.json",
+      "unpacked": false,
+      "reference": "5bd7a1aa8b35bd5cc862aec6af23b225a5361b39d26287c37a4189ff956957c0",
+      "repeat": "5bd7a1aa8b35bd5cc862aec6af23b225a5361b39d26287c37a4189ff956957c0",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input11/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "886b87eb26b761b6af9ef580d913fdc147803a7d56057240208732859f3e8b2e",
+      "repeat": "886b87eb26b761b6af9ef580d913fdc147803a7d56057240208732859f3e8b2e",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input11/routes.json",
+      "unpacked": false,
+      "reference": "5366631b696db7cd11c1fc6754c7130de17b5846e021e7af8e20725fc016058b",
+      "repeat": "5366631b696db7cd11c1fc6754c7130de17b5846e021e7af8e20725fc016058b",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input11/validation.json",
+      "unpacked": false,
+      "reference": "c15eef50a05589dfa501452c9ba9e99cd6393cc478d8c73780ba150cd128608c",
+      "repeat": "c15eef50a05589dfa501452c9ba9e99cd6393cc478d8c73780ba150cd128608c",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input12/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "3ce686906d755986a51e1e82761950fca4e179f882d6ab1a1c767ab5cacfcc5b",
+      "repeat": "3ce686906d755986a51e1e82761950fca4e179f882d6ab1a1c767ab5cacfcc5b",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input12/routes.json",
+      "unpacked": false,
+      "reference": "c02aa2aca78232c875feb200c9afdf9a821422f98e8be51fa323f2f2ccfabf1c",
+      "repeat": "c02aa2aca78232c875feb200c9afdf9a821422f98e8be51fa323f2f2ccfabf1c",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input12/validation.json",
+      "unpacked": false,
+      "reference": "80824959b0b9509831ffd2bc8673701359678a8ef37a2b97084d17291b37748d",
+      "repeat": "80824959b0b9509831ffd2bc8673701359678a8ef37a2b97084d17291b37748d",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input13/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "412603adb4025ffe85a9e947821b090b767c13936984475e76331c0097083c88",
+      "repeat": "412603adb4025ffe85a9e947821b090b767c13936984475e76331c0097083c88",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input13/routes.json",
+      "unpacked": false,
+      "reference": "47a8f503669dd34819329623bd3800c3b7d337ff370d5a8096df283820b9842e",
+      "repeat": "47a8f503669dd34819329623bd3800c3b7d337ff370d5a8096df283820b9842e",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input13/validation.json",
+      "unpacked": false,
+      "reference": "7e3aa4f609210a4183c06e51ea0f8cce67b487c01976070a75179a7ceb19ba82",
+      "repeat": "7e3aa4f609210a4183c06e51ea0f8cce67b487c01976070a75179a7ceb19ba82",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input14/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "db4463fe8e8cf5269abf4d3cf8f1b037164085715fc681f404f19d7a9ffd7375",
+      "repeat": "db4463fe8e8cf5269abf4d3cf8f1b037164085715fc681f404f19d7a9ffd7375",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input14/routes.json",
+      "unpacked": false,
+      "reference": "ef460f4afcfa6ff68c7d637837c4d4880cd4aa484df6b9c982627602abb82de7",
+      "repeat": "ef460f4afcfa6ff68c7d637837c4d4880cd4aa484df6b9c982627602abb82de7",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input14/validation.json",
+      "unpacked": false,
+      "reference": "4b264176ec564b2f815bcc376796f3c63c774f51eceace2753f1f2ed9259cf8e",
+      "repeat": "4b264176ec564b2f815bcc376796f3c63c774f51eceace2753f1f2ed9259cf8e",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input15/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "559c9c591ece44965b6d4c37ca62faffded75196abc539f7672f32c1c91af925",
+      "repeat": "559c9c591ece44965b6d4c37ca62faffded75196abc539f7672f32c1c91af925",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input15/routes.json",
+      "unpacked": false,
+      "reference": "e17aef6ee734eff3dabf7f79f15bed3d7055927b0b6a8ffbc861bf5d40e6f7d5",
+      "repeat": "e17aef6ee734eff3dabf7f79f15bed3d7055927b0b6a8ffbc861bf5d40e6f7d5",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input15/validation.json",
+      "unpacked": false,
+      "reference": "a9cb485bb3806c4dae89fc3de62dee0bc897837f5623a3a3ea43a0432eddea33",
+      "repeat": "a9cb485bb3806c4dae89fc3de62dee0bc897837f5623a3a3ea43a0432eddea33",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input16/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "5e192481978bc5fc21d6193d20a1cf5da3fcd45167f22b6889388a2f8fd95cb2",
+      "repeat": "5e192481978bc5fc21d6193d20a1cf5da3fcd45167f22b6889388a2f8fd95cb2",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input16/routes.json",
+      "unpacked": false,
+      "reference": "baa5f705de6881141a9c37c73d4a865903396613bf9cb0c633efad2e586a8f92",
+      "repeat": "baa5f705de6881141a9c37c73d4a865903396613bf9cb0c633efad2e586a8f92",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input16/validation.json",
+      "unpacked": false,
+      "reference": "ffafee9033eee291a9933f0f39cdaddc559c4a51d75c3e2043167929d7f79512",
+      "repeat": "ffafee9033eee291a9933f0f39cdaddc559c4a51d75c3e2043167929d7f79512",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input17/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "318731523127926c517a210ffde47e0e530fcdb782ff3b8738c6feae1e11770d",
+      "repeat": "318731523127926c517a210ffde47e0e530fcdb782ff3b8738c6feae1e11770d",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input17/routes.json",
+      "unpacked": false,
+      "reference": "12e3f946abd662f3700bc6d8c290aa8c9d7aa6bd1c225618c12e8a028021e4aa",
+      "repeat": "12e3f946abd662f3700bc6d8c290aa8c9d7aa6bd1c225618c12e8a028021e4aa",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input17/validation.json",
+      "unpacked": false,
+      "reference": "ff50ec98e783872a89ca103760a1395710221dc4aac877293c3196e9d77ad7c7",
+      "repeat": "ff50ec98e783872a89ca103760a1395710221dc4aac877293c3196e9d77ad7c7",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input18/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "02171ec20214108da9722fa4c447a575de6df27cd1082afa69cb7f8cc0c19925",
+      "repeat": "02171ec20214108da9722fa4c447a575de6df27cd1082afa69cb7f8cc0c19925",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input18/routes.json",
+      "unpacked": false,
+      "reference": "8e2e0f08988c88073b26c72d57ad37dc20aae19d45bdae87d3abd881bf3aab95",
+      "repeat": "8e2e0f08988c88073b26c72d57ad37dc20aae19d45bdae87d3abd881bf3aab95",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input18/validation.json",
+      "unpacked": false,
+      "reference": "27fb7a94eb05f616c6ef786531d86ae7fa03817f00f3c35dd8e78b1b643360cd",
+      "repeat": "27fb7a94eb05f616c6ef786531d86ae7fa03817f00f3c35dd8e78b1b643360cd",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input19/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "8bf4c5c643e75ee30759ffb03e03be524456f31449a286ea01ffd74a054dec10",
+      "repeat": "8bf4c5c643e75ee30759ffb03e03be524456f31449a286ea01ffd74a054dec10",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input19/routes.json",
+      "unpacked": false,
+      "reference": "cd73543bac95e885c6b81f3324ae8e2d9d09b5e63b047dd71ddf3a443313cb51",
+      "repeat": "cd73543bac95e885c6b81f3324ae8e2d9d09b5e63b047dd71ddf3a443313cb51",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input19/validation.json",
+      "unpacked": false,
+      "reference": "81e0c8d7bdb2c1a0470ea0f3e8b429233e0e8d5f4d40ee795978493d58535732",
+      "repeat": "81e0c8d7bdb2c1a0470ea0f3e8b429233e0e8d5f4d40ee795978493d58535732",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input20/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "3fd663c079c81b25965ac49b96061446f222b4098b26da7536ab653838f4a4a6",
+      "repeat": "3fd663c079c81b25965ac49b96061446f222b4098b26da7536ab653838f4a4a6",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input20/routes.json",
+      "unpacked": false,
+      "reference": "4cf6ddc819a2dd59468b600024df624ac244b6a634c693e937ef4a8e25fc5103",
+      "repeat": "4cf6ddc819a2dd59468b600024df624ac244b6a634c693e937ef4a8e25fc5103",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input20/validation.json",
+      "unpacked": false,
+      "reference": "c6522ac771870443ad8c69775b2a7f7d47c9d2e3a04209b5c4f3823a2b4fb35d",
+      "repeat": "c6522ac771870443ad8c69775b2a7f7d47c9d2e3a04209b5c4f3823a2b4fb35d",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input21/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "5534840bb3f5a18e41f75454c5737bde11d90abdda987ecf03959d1c80b24b27",
+      "repeat": "5534840bb3f5a18e41f75454c5737bde11d90abdda987ecf03959d1c80b24b27",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input21/routes.json",
+      "unpacked": false,
+      "reference": "33bb6edd20bb5517321d79db9cb815684bc3feaabb3a51ec8fb72eb7e5308d71",
+      "repeat": "33bb6edd20bb5517321d79db9cb815684bc3feaabb3a51ec8fb72eb7e5308d71",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input21/validation.json",
+      "unpacked": false,
+      "reference": "395c9852623e574994fd6ffa5e5837ba4d875c63434120b33792671e19b1af23",
+      "repeat": "395c9852623e574994fd6ffa5e5837ba4d875c63434120b33792671e19b1af23",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input22/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "4cb59dc3e44e0c518432281e8848de3ec29c175676808a8e14213b2907582cdf",
+      "repeat": "4cb59dc3e44e0c518432281e8848de3ec29c175676808a8e14213b2907582cdf",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input22/routes.json",
+      "unpacked": false,
+      "reference": "232c143513138bb9dd9674c88add81114cb995eb68959905111efc568be52de5",
+      "repeat": "232c143513138bb9dd9674c88add81114cb995eb68959905111efc568be52de5",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input22/validation.json",
+      "unpacked": false,
+      "reference": "ed25868604ad4f3e7ac2bdfb23f8731449be33607130c645674b99f97a57638b",
+      "repeat": "ed25868604ad4f3e7ac2bdfb23f8731449be33607130c645674b99f97a57638b",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input23/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "c1fc7650cca3ac52c02fa735c642ba3174cdd6bc6e98b58d6865426cbfe842fa",
+      "repeat": "c1fc7650cca3ac52c02fa735c642ba3174cdd6bc6e98b58d6865426cbfe842fa",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input23/routes.json",
+      "unpacked": false,
+      "reference": "a3f5f73bfa752aaad06f520c9651feeb81d4327a8801d82ba3fb923a42f7c274",
+      "repeat": "a3f5f73bfa752aaad06f520c9651feeb81d4327a8801d82ba3fb923a42f7c274",
+      "identical": true
+    },
+    {
+      "file": "pricing/Input23/validation.json",
+      "unpacked": false,
+      "reference": "2eab676557340ba0d31ad987a62f47e36925785e150c54d71404600100b39bbe",
+      "repeat": "2eab676557340ba0d31ad987a62f47e36925785e150c54d71404600100b39bbe",
+      "identical": true
+    },
+    {
+      "file": "pricing/O0/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "dec477473aff20ae74594919391c5b47580cbd76bbeb4b079d59ed0e6c9c9cbf",
+      "repeat": "dec477473aff20ae74594919391c5b47580cbd76bbeb4b079d59ed0e6c9c9cbf",
+      "identical": true
+    },
+    {
+      "file": "pricing/O0/routes.json",
+      "unpacked": false,
+      "reference": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+      "repeat": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+      "identical": true
+    },
+    {
+      "file": "pricing/O0/validation.json",
+      "unpacked": false,
+      "reference": "09d64d2455a5fb6b40ba871c6cc649bf0a07c6e01e394ac14ca0cf25d5e66ad0",
+      "repeat": "09d64d2455a5fb6b40ba871c6cc649bf0a07c6e01e394ac14ca0cf25d5e66ad0",
+      "identical": true
+    },
+    {
+      "file": "pricing/O1/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "0a5c943804df6da839cc0a6653c1c2a61e3b177b5bbecec314105902fd5829a5",
+      "repeat": "0a5c943804df6da839cc0a6653c1c2a61e3b177b5bbecec314105902fd5829a5",
+      "identical": true
+    },
+    {
+      "file": "pricing/O1/routes.json",
+      "unpacked": false,
+      "reference": "2f57b1852aca66d42d3a995fd4642e8cf32fc1ab93bdd70266720577bf61cc33",
+      "repeat": "2f57b1852aca66d42d3a995fd4642e8cf32fc1ab93bdd70266720577bf61cc33",
+      "identical": true
+    },
+    {
+      "file": "pricing/O1/validation.json",
+      "unpacked": false,
+      "reference": "1fa9c862458c4ca6ba1db7f7837117e5b0011aec38bccf02b5439bea868ad461",
+      "repeat": "1fa9c862458c4ca6ba1db7f7837117e5b0011aec38bccf02b5439bea868ad461",
+      "identical": true
+    },
+    {
+      "file": "pricing/O2/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "cdb0714cc58aca6666c1f4421402510bd6aa742d8950f37a48db5a1db855a851",
+      "repeat": "cdb0714cc58aca6666c1f4421402510bd6aa742d8950f37a48db5a1db855a851",
+      "identical": true
+    },
+    {
+      "file": "pricing/O2/routes.json",
+      "unpacked": false,
+      "reference": "225818a59f3a71c2a46e1f6e724be4587eb391b8a1c5570c416c1d06de4a6720",
+      "repeat": "225818a59f3a71c2a46e1f6e724be4587eb391b8a1c5570c416c1d06de4a6720",
+      "identical": true
+    },
+    {
+      "file": "pricing/O2/validation.json",
+      "unpacked": false,
+      "reference": "8770b3067e387225bf26191667a9b33d025b7ba3d6ae49d66df91654bf0107d0",
+      "repeat": "8770b3067e387225bf26191667a9b33d025b7ba3d6ae49d66df91654bf0107d0",
+      "identical": true
+    },
+    {
+      "file": "pricing/admission.csv",
+      "unpacked": false,
+      "reference": "6edb2b079d02a8c0a811909f7192e40a76e1f9f846cd642dfe625ff522e26822",
+      "repeat": "6edb2b079d02a8c0a811909f7192e40a76e1f9f846cd642dfe625ff522e26822",
+      "identical": true
+    },
+    {
+      "file": "pricing/boards.csv",
+      "unpacked": false,
+      "reference": "d743fceb3b6f5c916048be1d99507678d972988868db5fe4b16fee046c011880",
+      "repeat": "d743fceb3b6f5c916048be1d99507678d972988868db5fe4b16fee046c011880",
+      "identical": true
+    },
+    {
+      "file": "pricing/channels.csv.gz",
+      "unpacked": true,
+      "reference": "ce6fe5ad19a5febb1fd4bb8fed6790273c6078b119d5de98d7ff6a5c23c7ce97",
+      "repeat": "ce6fe5ad19a5febb1fd4bb8fed6790273c6078b119d5de98d7ff6a5c23c7ce97",
+      "identical": true
+    },
+    {
+      "file": "pricing/deltas.csv.gz",
+      "unpacked": true,
+      "reference": "a53297598cfd59cb8d3dc3749832882b5d1f51de5ae95efda51a209ddae9634f",
+      "repeat": "a53297598cfd59cb8d3dc3749832882b5d1f51de5ae95efda51a209ddae9634f",
+      "identical": true
+    },
+    {
+      "file": "pricing/paired.csv",
+      "unpacked": false,
+      "reference": "e5bc539e93423a9a00f4a014eb123f0366aa42b4778cb55773dc513b2d114f0d",
+      "repeat": "e5bc539e93423a9a00f4a014eb123f0366aa42b4778cb55773dc513b2d114f0d",
+      "identical": true
+    },
+    {
+      "file": "pricing/source_ranges.csv",
+      "unpacked": false,
+      "reference": "603ba81254fd423106ba20e27cf4640d7bc2ddd22f3c51ed767c4f8c095b9f6c",
+      "repeat": "603ba81254fd423106ba20e27cf4640d7bc2ddd22f3c51ed767c4f8c095b9f6c",
+      "identical": true
+    },
+    {
+      "file": "compensation/Edit3_000/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "cca6e3c375a3b4158b73ebe576b8968c33d4d7b4ca1ab29ab9c381bb1ff16bdd",
+      "repeat": "cca6e3c375a3b4158b73ebe576b8968c33d4d7b4ca1ab29ab9c381bb1ff16bdd",
+      "identical": true
+    },
+    {
+      "file": "compensation/Edit3_000/routes.json",
+      "unpacked": false,
+      "reference": "5bc64eac06bfcb7e1ef0263e855c9151da61eaad197fbbc19ae7e98ff8c35208",
+      "repeat": "5bc64eac06bfcb7e1ef0263e855c9151da61eaad197fbbc19ae7e98ff8c35208",
+      "identical": true
+    },
+    {
+      "file": "compensation/Edit3_000/validation.json",
+      "unpacked": false,
+      "reference": "fdab91e49bd206abdf8ddc62039d8c9e8c18d543953453bd08e7bc494877ef1d",
+      "repeat": "fdab91e49bd206abdf8ddc62039d8c9e8c18d543953453bd08e7bc494877ef1d",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local00/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "0a5c943804df6da839cc0a6653c1c2a61e3b177b5bbecec314105902fd5829a5",
+      "repeat": "0a5c943804df6da839cc0a6653c1c2a61e3b177b5bbecec314105902fd5829a5",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local00/routes.json",
+      "unpacked": false,
+      "reference": "2f57b1852aca66d42d3a995fd4642e8cf32fc1ab93bdd70266720577bf61cc33",
+      "repeat": "2f57b1852aca66d42d3a995fd4642e8cf32fc1ab93bdd70266720577bf61cc33",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local00/validation.json",
+      "unpacked": false,
+      "reference": "1fa9c862458c4ca6ba1db7f7837117e5b0011aec38bccf02b5439bea868ad461",
+      "repeat": "1fa9c862458c4ca6ba1db7f7837117e5b0011aec38bccf02b5439bea868ad461",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local01/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "6160748bb3694e67f8370f19a8a2da2e13b5dd9899aee7f7b9cde571e1ac7b94",
+      "repeat": "6160748bb3694e67f8370f19a8a2da2e13b5dd9899aee7f7b9cde571e1ac7b94",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local01/routes.json",
+      "unpacked": false,
+      "reference": "1999b915a11dcc4f1866c3626dca46fae33b93a21a82f4e2418c020344074c88",
+      "repeat": "1999b915a11dcc4f1866c3626dca46fae33b93a21a82f4e2418c020344074c88",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local01/validation.json",
+      "unpacked": false,
+      "reference": "81be2f049bb343a73b9b9078fe60e71a7d786fc4e548c293b43a8d9f106cba25",
+      "repeat": "81be2f049bb343a73b9b9078fe60e71a7d786fc4e548c293b43a8d9f106cba25",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local02/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "1bdaa8957aa82926e00ab5a626c0c627edd3693bb588d94ee1fb7395bfed6438",
+      "repeat": "1bdaa8957aa82926e00ab5a626c0c627edd3693bb588d94ee1fb7395bfed6438",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local02/routes.json",
+      "unpacked": false,
+      "reference": "226a454ed32b4f6af1f76bf50bf165b3ab1725a9cc6096a3b18aba8cd99148a1",
+      "repeat": "226a454ed32b4f6af1f76bf50bf165b3ab1725a9cc6096a3b18aba8cd99148a1",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local02/validation.json",
+      "unpacked": false,
+      "reference": "31a44b5416a91466bb25654ab3e152a2a4ec9e555d09f0dc82a2f7e7b84c0405",
+      "repeat": "31a44b5416a91466bb25654ab3e152a2a4ec9e555d09f0dc82a2f7e7b84c0405",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local03/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "2ca2e7b0b484334a90d34b752bc76603a2a5b32ec6c7fe0b06b626c2c3e8d4e4",
+      "repeat": "2ca2e7b0b484334a90d34b752bc76603a2a5b32ec6c7fe0b06b626c2c3e8d4e4",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local03/routes.json",
+      "unpacked": false,
+      "reference": "df1740cce19128970389af5c8bc5a16105fd2e585527cee9255a4ec0a0f53a58",
+      "repeat": "df1740cce19128970389af5c8bc5a16105fd2e585527cee9255a4ec0a0f53a58",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local03/validation.json",
+      "unpacked": false,
+      "reference": "3758b59c3f6e4dc5d4dc2ea9af143423959536d5803ab06de45296073c86e906",
+      "repeat": "3758b59c3f6e4dc5d4dc2ea9af143423959536d5803ab06de45296073c86e906",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local04/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "8771de28b2c2c1940b917198d676575c3d3ae57673657ba935f636ab5e50c55b",
+      "repeat": "8771de28b2c2c1940b917198d676575c3d3ae57673657ba935f636ab5e50c55b",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local04/routes.json",
+      "unpacked": false,
+      "reference": "969b85d35b5cf98a34d788532cb8dbe71eefb373dcf96cfcc1d4f457e28e0664",
+      "repeat": "969b85d35b5cf98a34d788532cb8dbe71eefb373dcf96cfcc1d4f457e28e0664",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local04/validation.json",
+      "unpacked": false,
+      "reference": "f479703736b8aa2b9e2608ace9431c976c8e03a6907d6f86df943c088e7bc490",
+      "repeat": "f479703736b8aa2b9e2608ace9431c976c8e03a6907d6f86df943c088e7bc490",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local05/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "a8e715160962c44efb6be21b104885b5b1c67ffad2eaf27c341dd126c03242c3",
+      "repeat": "a8e715160962c44efb6be21b104885b5b1c67ffad2eaf27c341dd126c03242c3",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local05/routes.json",
+      "unpacked": false,
+      "reference": "1673c2b5270e4734c0b071ed0699a7ac333d973044e05e7b68b4ca016da57299",
+      "repeat": "1673c2b5270e4734c0b071ed0699a7ac333d973044e05e7b68b4ca016da57299",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local05/validation.json",
+      "unpacked": false,
+      "reference": "ed5ada601183b43fd3f0b9a8df147b37033f2848500938d73c142268e3b89035",
+      "repeat": "ed5ada601183b43fd3f0b9a8df147b37033f2848500938d73c142268e3b89035",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local06/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "f4033e27e58e7ab135ff60a1496b194bd02397cc9d2e85c09f69ed2e527188ea",
+      "repeat": "f4033e27e58e7ab135ff60a1496b194bd02397cc9d2e85c09f69ed2e527188ea",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local06/routes.json",
+      "unpacked": false,
+      "reference": "213c0d286d6a8ced81f76f18af3865025064012364a7c230649e9a3eb10c60ff",
+      "repeat": "213c0d286d6a8ced81f76f18af3865025064012364a7c230649e9a3eb10c60ff",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local06/validation.json",
+      "unpacked": false,
+      "reference": "d34d12d0a6c524eb3d916d85283d92f3b2904bcc973f31ec7fe1202a612ce04f",
+      "repeat": "d34d12d0a6c524eb3d916d85283d92f3b2904bcc973f31ec7fe1202a612ce04f",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local07/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "4da6662caea4a4fcf0cdd33678500872588b72c8270e370cfca46680a499fad1",
+      "repeat": "4da6662caea4a4fcf0cdd33678500872588b72c8270e370cfca46680a499fad1",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local07/routes.json",
+      "unpacked": false,
+      "reference": "a0330641ac4ade9e34d6b37209fe61c17336d190e400f56de14fb6d6dfb1929c",
+      "repeat": "a0330641ac4ade9e34d6b37209fe61c17336d190e400f56de14fb6d6dfb1929c",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local07/validation.json",
+      "unpacked": false,
+      "reference": "7ed815648f2122006d10924452ddb9849393061c674f72caf5042c1de9882b55",
+      "repeat": "7ed815648f2122006d10924452ddb9849393061c674f72caf5042c1de9882b55",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local08/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "de36da07fde81407c689934a42fa09336000c3ac2a89433841c8c8be5650a965",
+      "repeat": "de36da07fde81407c689934a42fa09336000c3ac2a89433841c8c8be5650a965",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local08/routes.json",
+      "unpacked": false,
+      "reference": "e042545c28202d1a205398998eef9381266a9e046cee57f4f194d1b9f8e578c3",
+      "repeat": "e042545c28202d1a205398998eef9381266a9e046cee57f4f194d1b9f8e578c3",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local08/validation.json",
+      "unpacked": false,
+      "reference": "f399d270038c681214ca2df652fd0992c6d73339c0e9142f55fa3148d39079c7",
+      "repeat": "f399d270038c681214ca2df652fd0992c6d73339c0e9142f55fa3148d39079c7",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local09/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "7354b5d533909349739d97968cecd17a9b6bdbf5e6c65a0ccd1b0baa68f06908",
+      "repeat": "7354b5d533909349739d97968cecd17a9b6bdbf5e6c65a0ccd1b0baa68f06908",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local09/routes.json",
+      "unpacked": false,
+      "reference": "ce64289bff974546513959c254a269d2453d6f27e7eec5e7b997540f46c2b5ec",
+      "repeat": "ce64289bff974546513959c254a269d2453d6f27e7eec5e7b997540f46c2b5ec",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local09/validation.json",
+      "unpacked": false,
+      "reference": "2867b062ed79807cb73bc5b1b3834d3bcbd60ff5618419bf013712738ca178e6",
+      "repeat": "2867b062ed79807cb73bc5b1b3834d3bcbd60ff5618419bf013712738ca178e6",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local10/channel_metrics.csv",
+      "unpacked": false,
+      "reference": "02c82e21fcbc58dbfa977705c4290249f4547b92ff07621c29e43a90697b0208",
+      "repeat": "02c82e21fcbc58dbfa977705c4290249f4547b92ff07621c29e43a90697b0208",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local10/routes.json",
+      "unpacked": false,
+      "reference": "e7b7a31479a4860b44e7178730ab3acac6790509c3f53613b00c6a89316a62cb",
+      "repeat": "e7b7a31479a4860b44e7178730ab3acac6790509c3f53613b00c6a89316a62cb",
+      "identical": true
+    },
+    {
+      "file": "compensation/Local10/validation.json",
+      "unpacked": false,
+      "reference": "2678321d3b28af0abf6cf9b44ebe0621c999c2ec30cb5bab8f30f5901e0d9ac8",
+      "repeat": "2678321d3b28af0abf6cf9b44ebe0621c999c2ec30cb5bab8f30f5901e0d9ac8",
+      "identical": true
+    },
+    {
+      "file": "compensation/all_two_edit_trials.csv.gz",
+      "unpacked": true,
+      "reference": "197b33df4e8a3e175ba0784672a08bcc56f584469b2fd56663f0786c25d5cff0",
+      "repeat": "197b33df4e8a3e175ba0784672a08bcc56f584469b2fd56663f0786c25d5cff0",
+      "identical": true
+    },
+    {
+      "file": "compensation/changed_routes.csv",
+      "unpacked": false,
+      "reference": "1b02e0d2d859a33e5fe3fa6ebe2f0360ef410bf16cb2128d7373c13ae6a40592",
+      "repeat": "1b02e0d2d859a33e5fe3fa6ebe2f0360ef410bf16cb2128d7373c13ae6a40592",
+      "identical": true
+    },
+    {
+      "file": "compensation/floor.csv",
+      "unpacked": false,
+      "reference": "6fd7b90e0635d27a54771c97dacf42d817047b0be7de58a53492cfcb5252b82a",
+      "repeat": "6fd7b90e0635d27a54771c97dacf42d817047b0be7de58a53492cfcb5252b82a",
+      "identical": true
+    },
+    {
+      "file": "compensation/results.csv",
+      "unpacked": false,
+      "reference": "7025f5b07d9df599bd23c881c360e55f324252ce5ca3737e9e1af136a9945720",
+      "repeat": "7025f5b07d9df599bd23c881c360e55f324252ce5ca3737e9e1af136a9945720",
+      "identical": true
+    },
+    {
+      "file": "compensation/surviving_3.csv.gz",
+      "unpacked": true,
+      "reference": "882016af6feafa452ac8e4e4b74599b88f43d8d6164403d7ba6cc4bd2d921cea",
+      "repeat": "882016af6feafa452ac8e4e4b74599b88f43d8d6164403d7ba6cc4bd2d921cea",
+      "identical": true
+    },
+    {
+      "file": "selection_check/component_check.csv.gz",
+      "unpacked": true,
+      "reference": "7f479468c0d8bdf3dcdc8ce8f191e44e425ffa1c6991c9011723005518b2839e",
+      "repeat": "7f479468c0d8bdf3dcdc8ce8f191e44e425ffa1c6991c9011723005518b2839e",
+      "identical": true
+    },
+    {
+      "file": "selection_check/exclusions185.csv",
+      "unpacked": false,
+      "reference": "f978d5abf262c00f2cdbd6adee59690d9a43ce9db3ec84b1fcf4ac8db47b599d",
+      "repeat": "f978d5abf262c00f2cdbd6adee59690d9a43ce9db3ec84b1fcf4ac8db47b599d",
+      "identical": true
+    }
+  ],
+  "identical": true
+}

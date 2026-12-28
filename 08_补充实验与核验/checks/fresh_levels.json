@@ -1,0 +1,123 @@
+{
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/check_curves.py",
+    "--jobs",
+    "3",
+    "--group",
+    "levels",
+    "--report",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/checks/fresh_levels.json"
+  ],
+  "start": "2026-12-28T09:38:11.725728+00:00",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "rows": [
+    {
+      "input": "Levels/runs/H16_s1144/routes.json",
+      "script": "Levels/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Levels\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_tt7y5081\\routes.json",
+        "16"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 3840,
+      "elapsed_s": 2.0267248153686523
+    },
+    {
+      "input": "Levels/runs/H16_s261/routes.json",
+      "script": "Levels/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Levels\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_mipax7f8\\routes.json",
+        "16"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 3643,
+      "elapsed_s": 2.044633388519287
+    },
+    {
+      "input": "Levels/runs/H18_s1144/routes.json",
+      "script": "Levels/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Levels\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_3p6dn3cq\\routes.json",
+        "18"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 3185,
+      "elapsed_s": 1.881946325302124
+    },
+    {
+      "input": "Levels/runs/H18_s261/routes.json",
+      "script": "Levels/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Levels\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_gl8s1d4r\\routes.json",
+        "18"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 3141,
+      "elapsed_s": 1.6992559432983398
+    }
+  ],
+  "ok": 4
+}

@@ -1,0 +1,30 @@
+﻿panel,case,metric,value,unit,key,path,sha256
+3b-c,initial,alternating end pairs,4,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3b-c,initial,same-level pairs,6,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3b-c,initial,same-level events,8,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3b-c,initial,board events,12338,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3b-c,reassigned,alternating end pairs,4,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3b-c,reassigned,same-level pairs,0,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3b-c,reassigned,same-level events,0,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3b-c,reassigned,board events,3275,count,quartetFile,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/quartet/quartet.json,79eaf5c0678da3f2c81007ffee955ed3bab12916ce1b08a8fcf8b66d77860d3c
+3d,742,selected cost,1.006,score,dp742,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/dp/dp742.json,b124000ab92c8909c98e785fad9eca9ab3ddd70cf5859d9c3369644da69ffb93
+3d,742,alternative cost,2.006,score,dp742,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/dp/dp742.json,b124000ab92c8909c98e785fad9eca9ab3ddd70cf5859d9c3369644da69ffb93
+3d,977,rejected vertical gap,32.20630780705136,um,dp742,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/dp/dp742.json,b124000ab92c8909c98e785fad9eca9ab3ddd70cf5859d9c3369644da69ffb93
+3d,733,rejected vertical gap,24.511832409293902,um,dp742,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/dp/dp742.json,b124000ab92c8909c98e785fad9eca9ab3ddd70cf5859d9c3369644da69ffb93
+3e-f,741,other routes unchanged,1023,routes,mergedBoard,ROOT/experiments/optimize_1024/merge/slim/routes_ramp.json,07c1020e6a200dcce1725e961cae8d127163f1c1e67f34964a48b1a21205eee1
+3e-f,741,peak lateral difference at equal u,49.89447891313947,um,case741,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/joint/case.json,2a57c638671e3289b17afd5ef8957a82c86792cb6e4c68280b4b2931798ab124
+3e,741,post hoc high profile events,8,events,case741,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/joint/case.json,2a57c638671e3289b17afd5ef8957a82c86792cb6e4c68280b4b2931798ab124
+3e,741,post hoc low profile witness,713,ID,case741,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig02_三维波导自动布线原理/joint/case.json,2a57c638671e3289b17afd5ef8957a82c86792cb6e4c68280b4b2931798ab124
+4a,ON,path length,152.33896456593965,mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4a,OFF,path length,199.92630256632128,mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4b,G4,path length,208.35557879160504,mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4b,V,path length,204.063542059554,mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4c-e,O0,path length,162.2406983159349,mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4c-e,Parent,path length,162.27803183243867,mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4a,128,span,21.176342932621772,mm,noteGeom,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/provenance.json,f4e02b58c6f5043bb16b4fd26b7c5ecca868794ef7c297909200db6adc103ac2
+4b,741,length change,-4.292036732051034,mm,noteGeom,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/provenance.json,f4e02b58c6f5043bb16b4fd26b7c5ecca868794ef7c297909200db6adc103ac2
+4c-e,741,inclined_drop_um,40.75057146463712,um,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4c-e,741,device_drop_um,149.99999999972235,um,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4c-e,741,inclined_arc_mm,16.46225919063411,mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4c-e,741,sweep,61.647871778256565,deg,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8
+4c-e,741,curvature,0.06535909360423718,1/mm,fig4routes,ROOT/OE_Paper/00_当前论文/03_逐图数据与核验/Fig03_切向连续路径几何/routes.json,5df2ecef1e3af35976c607c879eb10993d095dffc4f3c2f61cba15228ddf50b8

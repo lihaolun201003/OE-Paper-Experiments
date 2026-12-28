@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-28T09:19:11.988723+00:00",
+  "args": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/price_sources.py",
+    "--jobs",
+    "2",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/pricing"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "protocol": "8cdf43fd28fdd581d81faf6c2a63be74a12013ad89526bce1df6b957f38c59a8",
+  "script": "2a1293048dba415f6a6f728b0fd183e982966f95d4e2515182abc87a4ee09f4c",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "workers": 2,
+  "completed": 29,
+  "pairs": 20,
+  "all_sources": 24,
+  "receivers": [
+    "fund",
+    "guided"
+  ]
+}

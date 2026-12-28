@@ -1,0 +1,12 @@
+test_49_micron_layer_pitch_is_rejected (__main__.AcceptanceControls) ... ok
+test_bad_port_and_transition_pose_are_rejected (__main__.AcceptanceControls) ... ok
+test_d56_rejects_overlap_and_accepts_genuine_crossing (__main__.AcceptanceControls) ... ok
+test_frozen_mapping_coverage_and_profile (__main__.AcceptanceControls) ... ok
+test_minimum_radius_and_retained_transition_rule (__main__.AcceptanceControls) ... ok
+test_projection_cross_height_is_separate (__main__.AcceptanceControls) ... ok
+test_strict_d56_rejects_79_micron_parallel_gap (__main__.AcceptanceControls) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.030s
+
+OK

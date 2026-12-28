@@ -1,0 +1,5 @@
+﻿seed,n,common_movable,shuffled_proxy,intact_proxy,shuffled_eligible,intact_eligible,shuffled_events,intact_events,difference,reduction,shuffled_movable_events,intact_movable_events
+11,1023,655,3781,2273,False,True,4294,3275,-1019,0.23730787144853283,4294,3275
+23,1022,654,3828,2273,True,False,4384,3353,-1031,0.23517335766423353,4384,3353
+37,1021,653,3830,2273,False,False,4344,3329,-1015,0.2336556169429097,4344,3329
+51,1024,656,3796,2273,True,True,4254,3500,-754,0.17724494593323925,4254,3500

@@ -1,0 +1,64 @@
+﻿slot,figure,zh,en,ids,content,sources
+1a,1,无源光互连,Passive optical shuffle,NET-01,"保留应用示意，明确是场景画法。引出 1,024 条固定连接，不引用示意图作工程测量。",fig1
+1b,1,固定端口与板边,Fixed port map,NET-01,"板长宽各 150 mm，厚 1 mm。用端口对颜色表示连接，两端共 2,048 个端点。附主表短摘要。",netCheck
+1c,1,可用高度与接口,Levels and interfaces,NET-01,20 个可用中心高度，−325 至 625 µm、间隔 50 µm，接口 25/525 µm。画出高度零点和写入边界。,stack
+1d,1,曲率与净距,Curvature and clearance,NET-01 BND-03,最小三维半径 15 mm、单次净高差 ≤450 µm。区分满足交叉规则的同层事件和其他同层 80 µm、异层三维 50 µm 净距。书写顺序另见 S4。,ports orderRun
+2a,2,完整布线与独立起点,Complete layouts,ROU-03 ROU-06 SYS-01 LIB-02,"变半径参考 1,266 次交叉。继承投影零交叉 8,204 次升降。库内最少升降 1,778 次。另用独立框报告原表首解 2,781 次，三种子全通。不连收敛箭头。",modelBoards coldValid
+2b,2,沿路径的投影交点,Projected encounters,NET-02,在 741 号的同一选定直段上以弧长为横轴、高度为纵轴。端部净余量大于 1 mm 后为 367 个，原始 374 个。,proj741 raw741
+2c,2,固定邻线时的级间通行,Blocked levels,NET-02,"保留三维局部图，旁列最长直段的 19 个替代高度均被阻挡的路线数 551/1,024。两端缩进 5 mm 后为 469/1,024。",levels lines
+2d,2,升降分布与库内证明,Transition counts and certificate,LIB-02 BND-01,"0/2/3/4 次的线路数 209/675/132/8。以同一刻度标出可行值与库内证书均为 1,778，刻度注明单位为次。",geomIndex reduced fullReplay
+2e,2,一般下界与未闭合差距,Geometric lower bound,BND-01 BND-02,"端点交替和角点互斥给出 1,616→1,618。以区间表示一般最优值仍在 [1,618, 1,778] 内。160 分为 12 与 148。条件界 6,416 移至 S2。",theorem boundsRun
+2f,2,第二套连接拓扑,Two-sided transfer,TRF-01 TRF-02,"原图 5d 上移。标双侧 512 对、端口映射和独立冷启动三点，升降 1,442/1,441/1,449，交叉均为 0。旧 316 次结论另列。",cadMap transCases
+3a,3,从端口生成投影,Port-derived projections,NET-01 ROU-03,保留固定连接。标明从 CSV 生成切向、候选槽及自动识别 208 条回折，旁示继承投影分支来源。,coldGen coldCsv
+3b,3,弦冲突图,Alternating endpoints,TOP-01 ROU-03,741–744 号在边界次序上构成四条交替边。表示拓扑冲突，不用事件数给图边命名。,chords orbit
+3c,3,真实曲线与高度分配,Actual crossings and level assignment,TOP-01 TOP-04 ROU-03,"四路的六对实际相交、八次事件。示范 575 µm 同高与 125/425/575/625 µm 分配下的组内差别，标整板仍有 3,275 次。",orbitEvents top
+3d,3,沿程高度动态规划,Level-sequence planning,NET-02 ROU-02 ROU-03 ROU-06 ROU-08 ROU-09 ROU-10,742 号 21 个区间 × 20 个高度。把通过和拒绝的边分开，标搜索代价 2.006 与 1.006，注明不是 dB。历史高度序列语法移 S2。,dp742 dpProj dpCode
+3e,3,单线局部换层,Single-route replanning,ROU-01 ROU-03 ROU-05 ROU-08 ROU-10,保留 741 号局部换层示意，标明哪些邻线固定、何处需要两段下降。图上给出受阻的间距见证，不以局部片段代替整板统计。,case741 parentBoard
+3f,3,单路 XY–Z 联合设计,Coupled single-route design,ROU-03 ROU-05 ROU-08 ROU-10 LIB-03,"其他 1,023 路不变，最大横移 49.8945 µm。高低剖面是事后对照。与 4e 的穿弯段逐段一致。多线净收益只取 5f。",case741 mergedBoard witnesses dropChoices
+3g,3,从整路候选到选择,Whole-route selection,LIB-01 LIB-02 LIB-03,将当前流程框拆为候选生成、冲突检测、每连接选一条、独立验收和证书五步。画出光学代价在候选计价后进入目标的位置。标出只删除一个整路选项的验证分支。,libSrc libCost cert dropMembers
+4a,4,紧凑反曲双弧,Short S-bend,GEO-01,标 R=15 mm、侧移 8.75 mm、轴向跨度 21.18 mm。当前图 128 号在三对种子上均缩短 47.587 mm，旧 10 号仅一对，不能替代整板均值。,fig4routes traces4
+4b,4,转向半径与长度,Radius and length,GEO-01 GEO-05 OPT-03,同端点保留直角示意，R15→R25 缩短 4.292 mm，标长度收益需要两侧有足够直段空间。器件响应另见 6b。,vSpec vCode planeRad
+4c,4,普通升降与转弯耦合,Separate and turning transitions,TURN-01 TURN-02 TURN-03 OPT-04 ROU-10,画普通双弧升降、倾斜双弧和穿弯坡道，统一端姿、半径、净高差符号。说明转弯不能穿过禁止区。,turnCode turnWindows
+4d,4,倾斜圆弧所在平面,Inclined bend plane,TURN-02 ROU-10,以局部坐标表示真实圆弧，平面转向角和三维圆心角分开。741 号示例 R≈15.30 mm，转角约 61.65°。,fig4routes witnesses
+4e,4,坡度与曲率,Slope and curvature,TURN-02 OPT-06 ROU-10 LIB-03,沿真实弧长标坡度、高度和曲率。净下降 150 µm，倾斜弧承担约 40.75 µm。同一走法的库内必要性见 5k。器件损耗另见 6f。,inclined matched11 fig4routes dropChoices
+5a,5,拓扑代理与几何事件,Proxy vs actual events,TOP-01 TOP-02 TOP-03,"横轴为非回折间弦冲突分，纵轴为实际事件数。空心点表示缺线，并写明分子和 1,024 的分母。21 高度只给 S1 索引。",top topPairs
+5b,5,等负载置乱对照,Matched-load permutation,TOP-02 TOP-04,每种子一条连线，显示双方共同布通线路上的事件，旁列完整性和失败编号。每族各高度负载固定。不得按最优种子制图。,alignPairs alignTable
+5c,5,共同评价上限,Fixed evaluation cap,GEO-02 GEO-04,"三个种子分别连线，事件按最后不越 24,000 次的完整事务统计，另列全长。主标 −47.55% / −4.65%，脚注原批末 −47.68% / −4.69%。",cutPairs arcMean
+5d,5,共同时间上限,Fixed time cap,GEO-03 GEO-04,独立的三对 900 s 运行，交叉 −35.92%，全长 −3.80%。两种预算分列，21 高度置 S1。,cutTable arcPairs
+5e,5,覆盖与完整首解,Coverage and feasibility,ROU-02 ROU-03 ROU-04 TRF-02,"首轮 3,200 次评价，标每种子 677/672/694 与 984/977/980 路。独立栏目写允许重试后三次 1,024/1,024。高度与迁移指向 S3。",fpResult p0res
+5f,5,投影与联合让路,Projection × cooperation,ROU-05,"2×2 交互图，纵轴相对同一起点节省的升降数。每臂 4,800 次动态规划。先展示三个配对点，再标中位数。角度邻域仅在 S7。",factor p1res
+5g,5,回折自由度,Return release,ROU-07,"另一母版，2,048 次调用槽。固定投影时解冻再省 699/692/691 次。标注屏蔽项和可采用数。避免与 5f 共用零点。",warmEffects warmRes
+5h,5,重建与普通窗口,Reconstruction and conventional refinement,TURN-01 TURN-02,"同一主设置依次为 8,204、2,817、2,200、2,188。阶段核算采用浅灰色。另以分叉标达标结果 2,177。",rbResults controlA turnAll
+5i,5,弯中升降开关,Turning-transition ablation,TURN-02,"同一批窗口按仅常规、双弧、穿弯、双开分列 2,188 / 2,183 / 2,171 / 2,170。其他设置另报 17/22/20 次差额。",turnAll turnAbl
+5j,5,生成、选路与证明,"Generation, selection and proof",LIB-01 LIB-02 BND-01,"画 16 个不同候选集合的同库配对差值，12 个降低，4 个不变。突出原五例及末例 1,778→1,778。总长缩短 16.235 mm，未证明长度最优。一般下界仅引用图 2e。",libAll libSteps libSrc reduced
+5k,5,单条候选的必要性,Single-option removal,LIB-03,"保留与禁用第 741 路特定候选时，库内最少为 1,778 与 1,779。用 7×4 方格标明第 713 与 741 路其余两次升降走法全部互斥，标注为事后证明。",dropResult hits28 local78 repLib
+6a,6,入射与接收,Launch and collection,OPT-01 OPT-02,"保留 1,310 nm 模场，对齐基模入射、基模接收和三导模功率和。相同直导去嵌与数值状态用小图例说明。",modes oldMode optState
+6b,6,平面圆弧与接头,Planar bends and junctions,OPT-03,在固定转角、半径与接头定义下画单弧。单列纯辐射上包络、直弯失配和连弯的区别，不把三种量相减当作精确分量。,planeRad planeMismatch p5C
+6c,6,步高与模式再耦合,Step height and recoupling,OPT-04,画 50–450 µm 的普通 R15 升降两种接收读数。标出 450 µm 未收敛，禁用单调拟合。,vert deviceLib
+6d,6,交叉角与插损,Crossing angle and excess loss,OPT-05,画 5° 到 90° 的一致计价曲线和节点。5°、45°、90° 基模约 0.5360、0.0205、0.0106 dB。低于工艺角的专项数据放 S5。,crossNodes angleCurve
+6e,6,跨求解器差值,Cross-solver residuals,OPT-05,40°、60°、90° 对应 0.12 µm 网格下 FullWAVE 减 v3 的 +3.146、+3.530、+2.721 mdB。网格残差用空心误差线，不能称实验误差。,crossDiff crossFDTD
+6f,6,等位姿转弯升降,Matched turning transitions,OPT-06 OPT-07,11 个局部对照画配对差，8 降 3 升。双通过子集 6/8 降。等姿双弧与五弧坡道 33 对单列，禁止把局部胜率外推到所有结构。,matchedCalc efSweep efPose
+6g,6,级联残差,Cascade residuals,OPT-08 OPT-09 VAL-01,标相邻交叉与同向双升降的“整体减单件和”。2、4.75 mm 对应 −21.658、−29.000 mdB。整路交叉核查细节移 8g。,joint699 meshDiff wholeSum
+6h,6,方向与层间耦合,Directional and interlayer coupling,XT-01 XT-02 XT-03,"仅展示有接收模式、重叠长度和间距限定的局部读数。未分辨值放专门一列，绝对全板覆盖 0/11,523,072。",xtLocal xtCounts xtCover
+7a,7,少量小角的代价,Small-angle burden,ANG-01 ANG-03 OPT-05 OPT-08,"计数参考的 1,283 次中有 109 次小于 20°，贡献 54.147% 的交叉项。用同一横轴并列事件占比、损耗占比。",angleSum modelBoards
+7b,7,合规策略与交叉分布,Step-compliant angle profiles,ANG-01 ANG-02 ANG-03 ANG-04 ANG-05 GEO-05 OPT-09,分列计数、局部角度、联合角度、固定高度计数、变半径参考。中间三板加星，标 350 + 350 µm 修复，串接误差见 6g。超幅原板只在 S7。,repairSel repairValid modelBoards meshDiff
+7c,7,每臂代价与事件数,Loss per arm vs event count,ANG-03 ANG-04,横轴事件数，纵轴每臂预测附加 mdB。用等平均交叉损耗曲线连接同乘积位置。计数参考与联合角度策略从 34.509 到 12.004 mdB。,modelBoards angleSum
+7d,7,整板均值分解,Change in mean board loss,ANG-03 ANG-04,相对计数参考按传播、平面、升降与交叉画发散条。标注 1.070815→1.092660 dB。再示冻结高度时的交叉与平面弯反向变化。,modelBoards leaveTwo
+7e,7,同库目标对换,Objective swap,OBJ-01 OBJ-02,四个新配对组按相同候选集用两幅并列小图画事件与损耗，不在一轴混用单位。历史同预算 3 对和 2 对放 S7。,selDelta objGroups
+7f,7,硬角度下限,Hard angle floor,OBJ-02 OBJ-03,两组可行时均值相对无门槛的均值臂上升 4.237 和 1.501 mdB。另两组用文字报不可行和固定冲突数 186/165。,selRes selWit
+8a,8,系统预测损耗构成,Predicted system loss,GEO-05 ROU-06 SYS-01 SYS-02 SYS-03 SYS-08,"五种布局按几何参考、零交叉几何和固定升降的光学选路分组。全长传播、平面连弯、普通升降、空间件与交叉分别堆叠。角标说明输入板在 1,817 次已达到相同峰值，完整 24 板见 S8。",modelBoards account sourceMeans
+8b,8,分布与高损耗尾部,Loss distribution and tail,SYS-01 SYS-02 SYS-03 SYS-04,五板的经验生存曲线，标 P95、P99 与峰值。给 ≥1.4 dB 路数。局部放大时保留分母和最高值。,ecdf thresholds
+8c,8,同通道增减,Paired channel changes,SYS-02 SYS-03 SYS-04,按固定连接 ID 配对，峰值板减库内几何板。标 336 改善、579 持平、109 恶化。几何改变 452 条另标。,pairs pairSum
+8d,8,均值、峰值与改线数,"Mean, peak and route changes",SYS-02 SYS-03 SYS-04 SYS-09,"固定 1,778 次，均值板与峰值板的峰值差 −28.382 mdB、均值差 +0.0605 mdB。用三路见证标明最低峰值至少需改三路，原解十二路差异含均值择优。P99 另列。",lib74 pairSum compProof compRoutes
+8e,8,升降额度与缺细档排除,Transition cap and guarded options,SYS-05 SYS-06 SYS-07,横轴升降上限，纵轴为最优预测均值。去除 276 条缺细档候选的点单列。其他峰值上限和压力目标移 S8。,pareto grid3 exclude
+8f,8,模型参数压力,Model sensitivity,SYS-06 SYS-07,按情景并列几何板与峰值板的均值差及峰值差，零线居中。22 个情景的平均值全部降低，峰值 11 降 11 升。32 情景另外标出候选集。,sensEx robustCmp
+8g,8,整路传播残差,Full-route residuals,VAL-01 VAL-02,显示 22 条记录、15 种几何及最细档子集。基模 MAE 为 0.032823 dB。标记 610 号，不把所有网格点计作独立路径。,wholeObs wholeSum r610
+8h,8,接收口径与适用边界,Receiver dependence,VAL-02 XT-03,610 号细档下基模差 −0.042034 dB，三导模差 +0.004547 dB。峰值板相对几何板的方向随接收权重改变。标注无整板绝对串扰结论。,r610 roots610 xtCover
+S1,S,分层栈复核,Separate level stacks,TOP-03 GEO-04,21 高度与 20 高度各列初态、层表、所有可用种子、失败及两类短弯预算，明确没有混算。,top arcMean stack
+S2,S,解剖历史搜索,Search diagnostics,ROU-01 ROU-07 ROU-08 ROU-09 TURN-03 BND-02 LIB-03,列单线、冻结和解冻、原生阶段、锚点语法、局部排除与条件界。保留 21 高度报告误填更正，另列删项库超集证书、解析交点和两次独立选路。,nativeRecount histReroute warmEffects boundsRun local78 dropResult repLib
+S3,S,可用高度与迁移,Levels and second topology,TRF-01 TRF-02 ROU-03 ROU-04,按原表相同种子连接 20、18、16 高度的首解升降数与垂向行程，标清配对补测。另列双侧 512 既有五种子、保留板和三次独立构造及缺价情况。,levelResults levelPrice transSeeds transCases p0res coverage
+S4,S,书写顺序可行性,Writing-order feasibility,BND-03,按先后有向图列出两板的三个二元环及 80、78 个不相交三元环见证。,orderRun orderWitness
+S5,S,器件与网格矩阵,Device and mesh matrix,OPT-01 OPT-02 OPT-03 OPT-04 OPT-05 OPT-06 OPT-07 OPT-08 OPT-09,列仿真器、物理模型、网格、模态口径、数值门槛、未收敛与失败。拆开名义计价和独立数值检查。,optState optHash meshTable matchedCalc
+S6,S,串扰证据覆盖,Crosstalk coverage,XT-01 XT-02 XT-03,收录方向与互易控制、绝对归一化、层间距及重叠长度，分别报告局部条件值与缺口。,xtCounts xtStress xtCover
+S7,S,角度策略的有效样本,Angle-policy eligibility,ANG-01 ANG-02 ANG-03 ANG-04 ANG-05 OBJ-01 OBJ-02 OBJ-03,原几何、修复事件变动、剔除两通道、旧目标筛查、邻域消融、未通过的角度门槛全部保留。,policySeeds objScreen repairEvents leaveTwo
+S8,S,前沿与鲁棒性,Frontier and robustness,SYS-02 SYS-03 SYS-04 SYS-05 SYS-06 SYS-07 SYS-08 SYS-09 VAL-01 VAL-02,列 24 张输入、74 项选解、两种接收口径、离散前沿和逐情景极差。附 610 路全部替换、双路排除、三路解与整路证据。,lib74 libMap sensEx robustCmp wholeSum sourceMeans compBoard compExclude

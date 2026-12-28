@@ -1,0 +1,13 @@
+[arm] start C:\Users\lihao\Desktop\Graduation Project\work\1130-report-materials\experiments\20H_G4_MULTI_ARC_ABLATION_FINAL_1024\runs\on\c1_on_20261116\checkpoints\step_00137 sha256=c1ec71b8803ff5c18f853521dd2574fd069ab16db4f753214f02482f7c4b085b crossings=recount-pending
+[arm] start fingerprint OK (verified G3 legal optimum)
+[arm] loaded state routes=1024 crossings=2261 (1.69s)
+[graph] 4.11s events=2261 edges=1964 nodes=791 components=30 max_degree=27 sizes=[70, 36, 39, 45, 34, 34, 28, 30]
+pins {737: (7, -0.075), 124: (16, 0.475)}
+[world] rebuilt true-3D world (0.74s)
+recovered 138 2111 expect 2111 {'accepted': True, 'transaction_id': 0, 'routes': [5, 8, 11, 12, 15, 25, 29, 32, 34, 38, 40, 107, 120, 124, 134, 142, 143, 146, 148, 164, 165, 201, 219, 221, 226, 229, 232, 421, 424, 425, 442, 454, 455, 456, 457, 460, 46
+[graph] 4.18s events=2111 edges=1895 nodes=786 components=32 max_degree=27 sizes=[39, 36, 45, 34, 34, 28, 30, 33]
+recovered 139 2109 expect 2109 {'accepted': True, 'transaction_id': 1, 'routes': [438], 'placed': 1, 'old_total': 2111, 'total': 2109, 'delta': -2, 'gain': 2, 'per_plane': {'-0.275': {'old': 59, 'new': 62}, '0.025': {'old': 49, 'new': 44}}, 'reasons':
+[graph] 4.09s events=2109 edges=1894 nodes=786 components=32 max_degree=27 sizes=[39, 36, 45, 34, 34, 28, 30, 33]
+pins {124: (16, 0.475), 477: (20, -0.025)}
+recovered 140 2093 expect 2093 {'accepted': True, 'transaction_id': 2, 'routes': [3, 4, 5, 8, 12, 15, 28, 29, 32, 33, 38, 40, 97, 102, 107, 115, 120, 124, 129, 134, 140, 143, 147, 148, 150, 153, 156, 159, 164, 165, 209, 212, 215, 218, 221, 229, 232, 2
+terminal equal 1024 parts 1024

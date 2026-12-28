@@ -1,0 +1,108 @@
+@SYS-01|允许交叉到零交叉的几何代价|Geometric cost of crossing-free routing|几何参考|Geometric references|B|主文|2a, 8a–b|modelBoards repriced repriceCode geoLog deviceLib recipes crossNodes subsets pairSum warmRes coverage
+消除全部同层交叉本身能否保证系统损耗低？|Does eliminating every coplanar crossing ensure low board loss?
+固定同一加性预算，重算真实长度、平面弧、升降、空间件和交叉。|Recompute true length, planar blocks, elevation bends, spatial devices and crossings with one additive budget.
+变半径复合几何参考|Multi-radius composite-geometry reference
+早期零交叉与库内最少升降零交叉板|Legacy crossing-free and minimum-transition library boards
+布局选择及结构代价|Layout and structural costs
+相同 1,024 对端口、v3 参数、基模主读出|Same 1,024 pairs, v3 parameters and fundamental readout
+每板 1,024 路，核查两种接收和全事件|All 1,024 routes per board, both receivers and all events
+平均值、峰值、分量、经验分布和配对差|Mean, peak, components, empirical distribution and paired changes
+三板平均 1.039970/1.320832/0.804113 dB，峰值 2.340355/3.041338/1.427206 dB。|Means are 1.039970/1.320832/0.804113 dB. Peaks are 2.340355/3.041338/1.427206 dB.
+零交叉仍可能较差。缩短路径与减少升降共同降低预测预算。|Crossing-free routing can still be costly. Shorter paths and fewer transitions jointly lower the predicted budget.
+跨布局比较，不能视作同一路径的逐步因果分解。冷启动缺价，不填系统均值。|Layouts are contrasted, not a causal trajectory. Cold starts lack full price coverage.
+@SYS-02|固定升降次数的平均损耗最小化|Minimum mean predicted loss at a fixed transition count|平均损耗最优|Minimum mean|A|主文|8a–d, S8|milpRules lib74 libMap o1sol selReplay certAll verifiedSel modelBoards
+保留最少升降和零交叉，重新选路还有多大收益？|How much loss can be saved without adding transitions or crossings?
+在同一整数可行集以基模预测 dB 总和取代几何次目标。|Minimize summed predicted fundamental dB over the same integer feasible set.
+库内最少升降几何板|Geometric library minimum
+1,778 次约束下平均损耗最小的布局|Mean-minimized design at 1,778 transitions
+选路目标|Route selection objective
+同库、同互斥、同 1,778 次和 v3|Same pool, exclusions, 1,778 transitions and v3 prices
+9,427 个选择，逐路径按 10⁻⁹ dB 整数化，核对上下界|9,427 options rounded per path to 10⁻⁹ dB with bound verification
+通道 dB 算术均值、峰值与配对差|Arithmetic mean in dB, peak and paired differences
+均值 0.804113→0.795461 dB，峰值 1.427206→1.422803 dB，335 路改善、110 路变差。|Mean 0.804113→0.795461 dB, peak 1.427206→1.422803 dB. 335 paths improve and 110 worsen.
+在同一最少升降集合中仍存在光学选择空间。|The minimum-transition set leaves room for optical selection.
+库内名义目标最优，41 路使用保守缺细网格计价。|Optimal only for the nominal library objective. Forty-one routes use guarded estimates.
+@SYS-03|固定升降次数的峰值优先选路|Peak-first predicted loss minimization at fixed transition count|峰值优先|Peak first|A|主文|8a–d, S8|milpRules lib74 o2geo o2sol selReplay certAll verifiedSel modelBoards pairSum
+压低最差通道需要牺牲多少平均值？|How much mean loss is sacrificed to reduce the worst channel?
+先最小化单路最大值，再于该峰值约束下最小化均值。|Minimize the maximum per-path loss, then minimize the mean under that ceiling.
+固定次数的平均最优板及几何板|Fixed-count mean optimum and geometric reference
+固定次数的峰值优先板|Fixed-count peak-first design
+峰值与均值的优先次序|Priority of peak versus mean
+相同零交叉库、1,778 次升降、相同光学参数|Same crossing-free pool, 1,778 transitions and optical parameters
+同一 9,427 候选，峰值及条件均值两份整数界|Same 9,427 candidates with peak and conditional sum bounds
+基模峰值、均值、最差通道及变化数量|Fundamental peak, mean, worst ID and count of changes
+峰值 1.394421 dB，均值 0.795522 dB。较均值板峰值降 28.382 mdB，均值升 0.0605 mdB，12 条几何不同。|Peak 1.394421 dB, mean 0.795522 dB. Versus minimum mean the peak drops 28.382 mdB and mean rises 0.0605 mdB. Twelve geometries differ.
+在名义基模预算下可用很小均值代价压低第 610 路。|The nominal fundamental model lowers route 610 at a small mean cost.
+非所有分位数或接收器都改善，不能直接推断实际器件排序。|Gains do not hold for every quantile or receiver and need not determine physical ranking.
+@SYS-04|通道配对变化、损耗尾部与超阈计数|Paired channel changes, tails and exceedance counts|通道分布|Channel distributions|B|主文|8b–d, S8|modelBoards pairSum pairs thresholds ecdf repriced sysCode
+平均和最大值同时改善是否意味着所有通道受益？|Do lower mean and peak guarantee improvement for every route?
+按连接编号逐通道配对，区分几何哈希变化与损耗变化。|Pair by connection ID and separate changed geometry from changed loss.
+库内最少升降几何板|Geometric library minimum
+均值和峰值优化板，另报两份参考板|Mean and peak designs plus both reference layouts
+同一通道在不同布局的结构|Geometry of the same net across layouts
+固定接收定义、线性插值分位数，差值容差 10⁻⁹ dB|Fixed receiver, linearly interpolated quantiles and 10⁻⁹ dB tie tolerance
+每板 1,024 路，四个阈值，20 组比较×两口径|1,024 channels per board, four thresholds and 20 contrasts at two receivers
+P95、P99、≥1/1.4/1.5/2 dB、改善/持平/变差|P95, P99, counts ≥1/1.4/1.5/2 dB and lower/tied/higher
+峰值板相对几何板 336/579/109 路。P95 1.182587→1.177897，P99 1.272807→1.285766 dB，≥1.4 dB 从 1 路到 0。|Peak versus geometric board has 336/579/109 lower/tied/higher. P95 1.182587→1.177897, P99 1.272807→1.285766 dB and ≥1.4 dB count 1→0.
+最差值下降与第 99 百分位上升可以同时发生。|A lower maximum can coexist with a higher 99th percentile.
+阈值为描述性统计，通道并非独立重复试验。|Thresholds are descriptive and channels are not independent replicate boards.
+@SYS-05|升降预算与预测损耗的多目标前沿|Trade-offs between transition caps and predicted loss|升降预算前沿|Transition frontier|B|补充|8e, S8|milpRules pareto grid3 lib74 libMap fullCert fullReplay
+放宽升降上限后均值还能降低多少？|What further mean reduction is available by relaxing the transition cap?
+为不同升降和峰值上限求整数最小均值。|Minimize mean loss for each transition and peak cap.
+固定 1,778 次的均值板|Mean-minimized board at 1,778 transitions
+逐级放宽至 1,815，另评估峰值、加权和及压力目标|Caps through 1,815 and additional peak, weighted and stress objectives
+升降上限、峰值上限或优化目标|Transition cap, peak ceiling or objective
+相同候选库与 v3 参数，受限子库单列|Same library and v3 parameters with restricted pools shown separately
+38 个升降上限、114 个组合单元、合计复核 74 份解|38 transition limits, 114 cap combinations and 74 selections checked overall
+均值、峰值、升降及非支配点|Mean, peak, transitions and nondominated points
+不锁定升降的均值解为 1,815 次、0.793116/1.394421 dB。多 37 次，平均再降约 2.345 mdB。|The uncapped mean optimum uses 1,815 transitions at 0.793116/1.394421 dB, 37 extra transitions for about 2.345 mdB less mean.
+最少升降与最小名义均值是不同设计选择。|Minimum transitions and minimum nominal mean give distinct designs.
+共享路径库，多个最优目标值相同的解可能采用不同路径。|The pool is shared and equal objective triples may select different paths.
+@SYS-06|参数情景下的平均与峰值敏感性|Scenario sensitivity of mean and peak predictions|情景敏感性|Scenario sensitivity|B|主文|8e–f, S8|sens sensEx sensModel ceiling0 sysCode
+名义改善对网格和物理参数改变是否稳定？|Do nominal gains persist under numerical and material perturbations?
+固定路径，只改变已登记的传播、网格、芯宽、折射率反差、尺度与波长情景。|Hold geometry fixed across propagation, mesh, width, contrast, scale and wavelength scenarios.
+各情景下重算的几何板|Geometric reference repriced in each scenario
+同情景下均值、峰值及约束板|Mean, peak and constrained designs in the same scenarios
+模型和参数情景|Model and parameter scenario
+相同配对线路和情景内一致的定价|Same matched routes and consistent within-scenario pricing
+22 个情景含名义项，6 板共 132 行|22 scenarios including nominal, six boards and 132 rows
+相对几何板的平均、P95、P99 和峰值变化|Changes in mean, P95, P99 and maximum versus geometric reference
+峰值优先板平均 22/22 较低，变化 −10.126 至 −5.223 mdB。最大值 11 降 11 升，变化 −58.264 至 +63.263 mdB。|The peak-first board lowers mean in 22/22 by 5.223–10.126 mdB. Peaks fall in 11 and rise in 11, ranging −58.264 to +63.263 mdB.
+所测情景中均值方向比峰值稳定。|The direction of the mean effect is more stable than that of the maximum.
+情景不独立，不是良率、置信区间或发生概率。|Scenarios are dependent and give no yield, confidence interval or probability.
+@SYS-07|缺细网格候选排除与情景约束选路|Excluding guarded candidates and selecting under scenario ceilings|稳健选路|Scenario-constrained selection|B|补充|8e–f, S8|exclude robust32 robustCmp ceiling0 robustSpec lib74 fullCert
+去掉需保守估价的路径或加入多情景峰值约束是否仍能改善？|Can improvements survive exclusion of guarded paths or scenario peak constraints?
+先筛选可计价候选，再比较名义均值和最坏情景相对收益。|Screen candidate eligibility, then compare nominal mean with worst-scenario relative gain.
+全库峰值优先板，另以共同子库的名义最优板为对照|Full-pool peak optimum and the common-subset nominal optimum
+排除 276 项、22 情景峰值约束及 32 情景最坏收益最大化|Exclude 276 options, enforce 22 peak ceilings or maximize worst gain over 32 scenarios
+缺细档处理、情景集合、稳健目标|Guarded-cost handling, scenario set and robust objective
+1,778 次与零交叉。32 情景内配对的两解同用 8,318 项|1,778 transitions and no crossings. Both 32-scenario comparisons use 8,318 options
+9,151 项排除库与各自约束子库，逐项核对证书|9,151 after exclusion with distinct constrained subsets and certificate checks
+名义均值、峰值、最小情景收益|Nominal mean, maximum and minimum scenario gain
+排除后峰值仍 1.394421 dB，均值 0.796841。22 情景约束解均达到参考峰值。32 情景最小平均收益约 0.074→2.554 mdB。|After exclusion the peak stays 1.394421 dB and mean is 0.796841. The 22-profile constrained design matches reference peaks. Worst mean savings on 32 profiles rise from 0.074 to 2.554 mdB.
+稳健目标能在共同候选和已指定情景内换取较好的最差收益。|A robust objective improves the worst gain over the specified common set.
+不能将 22 和 32 情景当作一套样本，未包含的扰动仍未知。|The 22 and 32 profiles are distinct experiments. Unlisted perturbations remain unknown.
+@VAL-01|加性损耗模型与连续整路传播核查|Additive loss predictions against continuous route propagation|整路核查|Full-path checks|B|主文|6g, 8g, S8|wholeRaw wholeObs wholeSum wholeScript oldContinuous gpuReport
+局部器件相加与整条波导连续传播相差多大？|How far does a sum of device losses depart from continuous propagation?
+逐几何匹配整路场与同长直参考，重加相同传播项。|Match continuous fields by path geometry, normalize to a straight and add the same propagation term.
+v3 逐段名义加和|Nominal v3 component sum
+完整通道的 BeamPROP 连续传播|Continuous BeamPROP propagation of complete routes
+几何、网格、版本和接收口径|Geometry, mesh, release and receiver
+同一几何摘要，同一参考和定义，重复网格单独报告|Matched geometry hash and reference with repeated meshes separated
+22 条基模观测涉及 15 种几何，每几何另取最细档|22 fundamental observations on 15 geometries plus one finest record per geometry
+偏差、MAE、RMSE、最大偏差、压力区间覆盖|Bias, MAE, RMSE, maximum residual and pressure-range coverage
+基模 MAE 0.032823 dB，最大绝对差 0.107687 dB，仅 9/22 在原压力范围内。每几何最细档 MAE 0.035615。|Fundamental MAE 0.032823 dB, largest absolute error 0.107687 dB and 9/22 within the original pressure range. Finest-per-geometry MAE 0.035615.
+可校核部分通道，模型尚有局部残差与网格敏感性。|Selected paths permit checks and reveal remaining model and mesh sensitivity.
+非随机样本，均属部分验证，不能把 MAE 当作整板误差上限。|A selected, partially validated sample cannot bound error across the board.
+@VAL-02|瓶颈通道的接收模式反转|Receiver-dependent sign reversal on the bottleneck route|第 610 路|Route 610|B|主文|8g–h, S8|r610 native610 roots610 recv610 route610Log
+峰值优化的优势能否跨接收口径保持？|Does the peak-first advantage persist across receiver definitions?
+在同一路径末端改变两个高阶奇模的共同接收权重。|Vary the common collection weight of the two odd higher-order modes at the output.
+几何板第 610 路|Route 610 on the geometric board
+峰值板第 610 路，均值板仅有 M 档|Route 610 on the peak board with the mean board at M only
+接收权重 η 与网格|Collection weight η and mesh
+相同编号、直参考归一及传播率|Matched route ID, straight-reference normalization and propagation rate
+M/F 两档配对，连续权重求交|Paired M/F tiers and continuous receiver crossover
+峰值板减几何板的整路 dB 差及过零权重|Peak-minus-geometric route difference and equal-loss weight
+F 档基模 −0.042034 dB，三模 +0.004547 dB。M 档 −0.043472/+0.003079。两档等损耗权重约 0.902/0.933。|F tier −0.042034 dB fundamental and +0.004547 dB three-mode. M gives −0.043472/+0.003079. Crossovers are about 0.902/0.933.
+基模优势在两档同向，扩大接收模式集合后符号翻转。|The fundamental gain persists on both meshes but reverses with broader modal collection.
+接收权重为假设，三模反向差小，仅针对该通道仿真。|The receiver weight is hypothetical. The reversed difference is small and specific to this simulated path.

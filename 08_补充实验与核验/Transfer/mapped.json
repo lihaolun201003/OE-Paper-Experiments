@@ -1,0 +1,15 @@
+{
+  "import_commit": "7d146574c213435b68bccb15a53fcf41578f54dc",
+  "git_blob": "experiments/real_engineering_512_import/real_512_connections.csv",
+  "source_sha": "9708ed6ccd83350ce1e70e81a3382b42fcf64aa18fe191892ffafccf1b23e5b2",
+  "mapped_sha": "b162f215081a095f12ca94b04dc4c7740144c705516f8de0b7075c1460a12339",
+  "port_mapping_sha": "eec2ec8c3dece91c1cd7b6da051deb14464a9ea2aef6fc3c34438e60a3d668a0",
+  "pairs": 512,
+  "distinct": 1024,
+  "source_planes": {
+    "1": 256,
+    "2": 256
+  },
+  "route_id_and_direction": true,
+  "rank_preserved": true
+}

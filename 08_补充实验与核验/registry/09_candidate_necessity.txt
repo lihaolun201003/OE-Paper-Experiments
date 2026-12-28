@@ -1,0 +1,12 @@
+@LIB-03|一次升降差距的单条候选必要性检验|Necessity of one route option for the library minimum|删除一条候选|Single-option removal|B|主文|3f–g, 4e, 5k, S2|dropResult local78 hits28 repLib dropRule dropMembers dropChoices dropWitness dropWLog dropFLog dropC dropCV dropF dropFV dropSel dropSV dropCmd dropInputs dropList dropArchive dropCode pack741 wideProof fullProof libAll masterCheck parentBoard mergedBoard fig4routes witnesses repRule repCode repVars repMat repSel repC repCV repF repFV localRule localProof pricedMin raw25
+删去第 741 路的特定两次升降走法后，能否通过重选其他线路仍达到 1,778 次？|Can the other routes be reselected to retain 1,778 transitions after one two-transition option for route 741 is removed?
+取两个库的交集作为删项库。超集提供下界，交集内的完整布板给出相等上界。|Intersect two libraries to remove exactly one option. Transfer the superset lower bound and match it with a feasible board in the intersection.
+完整库 F，9,427 项，第 741 路 12 项|Full library F with 9,427 options, including 12 for route 741
+交集 C，9,426 项，第 741 路余 11 项。其余线路允许重选|Intersection C with 9,426 options, 11 for route 741. All other routes may be reselected
+是否保留该完整曲线，标识 fb45a43d…|Availability of the whole route with digest fb45a43d…
+其余 9,426 项、连接、20 高度、几何互斥及升降目标|Remaining 9,426 options, connections, 20 levels, exclusions and transition objective
+两库证书加独立 MILP 复算，各限 18 s，目标间隙 0，不给初解。复算 28 对交点，验证五张整板|Two certificates plus independent MILP solves, 18 s per arm with zero target gap and no initial solution. Check 28 intersections and five boards
+最少升降数及上下界，交集成员，整板几何与变更线路数|Minimum count and bounds, membership, board geometry and number of changed routes
+F 为 1,778，C 为 1,779。删项后 741 与 713 的两次升降候选有 4×7 对互斥。加一个互斥团、超集证书及两臂复算给出相同结论。|F requires 1,778 and C requires 1,779. After removal all 4×7 pairs of two-transition options for routes 741 and 713 conflict. A new clique, a superset certificate and both solves agree.
+F 中所有 1,778 次解都必须采用这条候选。其他线路可不同。|Every 1,778-transition solution in F must use this option. Other choices can vary.
+事后选取该差异。未证明整板唯一、某类弯形普遍必要或连续空间最优。|The difference was selected post hoc. It implies neither a unique board nor necessity of an entire bend class or continuous optimality.

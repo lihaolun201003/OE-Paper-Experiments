@@ -1,0 +1,119 @@
+{
+  "driver": "4168b02d8fd97886efccc637c7aba6256cef20f41e2c7bc9257ccb589a3f133d",
+  "invocation": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/repeat_levels.py",
+    "--zig",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/layers_copy"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "inputs": {
+    "run.py": "a11895c53f36c55fed95f9f5c9774646e072d018c5d9fc6bd26bad6e88328d6f",
+    "raw.py": "26548723af80abf41ff71c2491700d2040ea322f21de0d46581da327ae0db950",
+    "check.py": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+    "protocol.json": "e63dd4fae3635d7aa09c6c3ea79dd982ca7b5f7a71f4b1403933e5bd90ab52e2",
+    "input/connectivity_1024.csv": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "code/direct_8204/board.py": "468b80832a45e4fa10a2f26932deb0e2a83b1e94561820dabd217b3d4963a4f5",
+    "code/direct_8204/router.cpp": "27b66f3de2c9d41dd8daf7c2ab2d499975de82f5737896ff30498e7196816a74",
+    "code/direct_8204/tangents.py": "a9304f49dd98295b53bdc562edbe85b2218a990c12e00e0b5e08b334cb670b4e",
+    "code/elegant_3d_1024/spatial/audit.py": "07d4ba12d382e16e5da6775306f05e3e41aa0995aaab7380d96996479339054a",
+    "code/elegant_3d_1024/spatial/skew.py": "ad6ba6708b53f4b3625d9ffba96683fca4c2782780008b5ac60815d5f422b415",
+    "code/optimize_1024/chain.cpp": "ff5338cf53171afaa7a6a0fadb86e59a52f0f05c39a459314fddc8340b64e553",
+    "code/optimize_1024/search.cpp": "f6a685b3930caed6e7734f4329e030ba6754b08b3cb23dc76e963354f92a3ac6",
+    "code/optimize_1024/master/solve.py": "228b3012035753994016d4c142cf369258629e967ce40ac461d2de6551b6e333",
+    "code/optimize_1024/proof/corner.py": "3677160d6150e8cb7864c0d61359a7feb46a8409d4c4d474b7bb89b65ffd50fc",
+    "code/ten_ideas_1024/corridor/bands.cpp": "5991a751297c0a24647defd67cd53d42e33c017e1971083fc90374e1310077ff",
+    "code/ten_ideas_1024/ramp/ramp.py": "b158db2e1d90ebf579f1edd61fd32ff1c5deb8f4d2e8bba0ad4c22ace3069511",
+    "code/zero_crossing_1024/certify.py": "aeb29de14f8adf24925c67c492f2f25169dcce53251ed1bebc706f16669711b2",
+    "code/zero_crossing_1024/paths.py": "8162923921c1f838810c6d90a5eea2daf6c826f0a0f59d5a5f4a6ad739b4c2ec"
+  },
+  "started": "2026-12-28T09:31:54.748247+00:00",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\layers_copy\\src\\run.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\layers_copy\\data",
+    "--zig",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\cc\\ziglang\\zig.exe"
+  ],
+  "returncode": 0,
+  "end": "2026-12-28T09:32:53.036190+00:00",
+  "outputs": [
+    {
+      "file": "H18_s1144/moves.txt",
+      "sha256": "4e7304fadc6d2400e79945eccd1e1fb58287566cfbdd1a84627f06b031321772"
+    },
+    {
+      "file": "H18_s1144/routes.json",
+      "sha256": "cb1ea920f70a05ead80a1b8ac2071582959ca7761e0e97bc9ea738add2e3faa9"
+    },
+    {
+      "file": "H18_s1144/validation.json",
+      "sha256": "34b85daed8a4c8765a9e4ca894f30758bef2c4e41f19e56ece874143d1ab30f0"
+    },
+    {
+      "file": "H18_s1144/channel_metrics.csv",
+      "sha256": "09c5bffd82829c830cb932184f16a2a8617d5735322b068e103467d0f6d2ffa3"
+    },
+    {
+      "file": "H16_s1144/moves.txt",
+      "sha256": "af2f291f7157f1e8c3e39f813f79ca02c81208b7f62d80a9830a1820788bb1b2"
+    },
+    {
+      "file": "H16_s1144/routes.json",
+      "sha256": "9c9f42e3cfe1da58338ce79df6d470d8acee8d8f1ce4638c96b31b146baebec5"
+    },
+    {
+      "file": "H16_s1144/validation.json",
+      "sha256": "42db467a63447d4ac3816f903773b81e0f0a1b3b10a7ebfe93fe1bc84031f5d9"
+    },
+    {
+      "file": "H16_s1144/channel_metrics.csv",
+      "sha256": "9598efff38602e8f7f914d6a01b1231974be9ead2b687890f3ae5430e7405522"
+    },
+    {
+      "file": "H18_s261/moves.txt",
+      "sha256": "7393b703a9fdbaa21733e14cb1b5fb589d79cc49693c867cf62fe9ef66fd417c"
+    },
+    {
+      "file": "H18_s261/routes.json",
+      "sha256": "fb287544a1eb4acc6b1b6ccace4b558e476658a9276f956fc65e70b7c68db121"
+    },
+    {
+      "file": "H18_s261/validation.json",
+      "sha256": "c22a8936ee204a3c3e6e987c782be7feefa654b37cf259cf9f9b7031b99259c4"
+    },
+    {
+      "file": "H18_s261/channel_metrics.csv",
+      "sha256": "6d19e45210c228dc76930f6071634465653331940e6deedfe36ac4c173f312a2"
+    },
+    {
+      "file": "H16_s261/moves.txt",
+      "sha256": "ccbcf63f36add4705399c3abb895dbc32402a27f7f5af9f4b0c2ff4bd95aebf2"
+    },
+    {
+      "file": "H16_s261/routes.json",
+      "sha256": "1f497fe3d2a194bfcdf5369d15c400871ed9d45ddbd924769b91641ea41eb554"
+    },
+    {
+      "file": "H16_s261/validation.json",
+      "sha256": "026f5017e9c9cabac4eb710b64817fa851a8094f4dda55cd0264dc7997063406"
+    },
+    {
+      "file": "H16_s261/channel_metrics.csv",
+      "sha256": "fed4e0f9f42ea43815ab454c93ac53995ea7bc43cfc6e4f873a9c312e53b1334"
+    }
+  ],
+  "generation": {
+    "board.in": "5e8760d5fa9f418b4b06aadd8bd0320bcc235cfbfedf81d8efb6df270658c84e",
+    "locks.in": "52e2a8cef15139effd7570b71adbd53fcd6f8554f32843bfe0748220cdc3e311"
+  },
+  "matched": 16
+}

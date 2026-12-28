@@ -1,0 +1,14 @@
+{
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Library\\compensation\\Local00\\routes.json",
+    "20"
+  ],
+  "rc": 0,
+  "script": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+  "start": "2026-12-28T09:22:00.272832+00:00",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\compensate_9i21wtgl",
+  "elapsed": 1.6099999999860302
+}

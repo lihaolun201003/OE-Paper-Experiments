@@ -1,0 +1,8 @@
+ref: refs/heads/main	HEAD
+3f4c4e452def017de3a3838ef64b0483bc7527fc	HEAD
+a126185ffbc610d494368a7a914739bc673230d7	refs/heads/codex/rsoft-crossing-angle-convergence
+db049187d471e78d94a993780cc4e890180a6260	refs/heads/codex/rsoft-crossing-angle-convergence-p2
+27a1c011858c0da46501a6cb1b1f9445b00f1a91	refs/heads/codex/rsoft-phase5-optical-validation
+7d146574c213435b68bccb15a53fcf41578f54dc	refs/heads/experiment/real-engineering-512-import
+64ad2e87641dd8160ef9b24ac520ebca159e862a	refs/heads/experiment/real512-topology-migration-20h-r15
+3f4c4e452def017de3a3838ef64b0483bc7527fc	refs/heads/main

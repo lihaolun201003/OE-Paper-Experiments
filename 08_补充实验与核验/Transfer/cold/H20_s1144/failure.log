@@ -1,0 +1,4 @@
+Traceback (most recent call last):
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router\run.py", line 46, in main
+    if m['returncode'] not in (0,2):raise RuntimeError(m)
+RuntimeError: {'start': '2026-12-28T07:26:42.293710+00:00', 'cwd': 'C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\real512_new', 'argv': ['C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\real512_new\\router.exe', 'H20_s1144', '1144', '0.286', '0', '35', '0.003', '0.008', '0.016', '0', '0'], 'stdin': 'C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\real512_new\\work\\board.in', 'log': 'C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\real512_new\\H20_s1144\\routing.log', 'elapsed_s': 3.3379806999582797, 'returncode': 3221226505}

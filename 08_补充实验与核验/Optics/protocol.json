@@ -1,0 +1,129 @@
+{
+  "id": "field_pair",
+  "preset": "2026-12-28T07:29:23.837834+00:00",
+  "cases": [
+    [
+      "C",
+      15,
+      350,
+      0
+    ],
+    [
+      "C",
+      15,
+      350,
+      2
+    ],
+    [
+      "C",
+      15,
+      350,
+      4.75
+    ],
+    [
+      "M",
+      15,
+      350,
+      0
+    ],
+    [
+      "M",
+      15,
+      350,
+      2
+    ],
+    [
+      "M",
+      15,
+      350,
+      4.75
+    ],
+    [
+      "F",
+      15,
+      350,
+      0
+    ],
+    [
+      "F",
+      15,
+      350,
+      2
+    ],
+    [
+      "F",
+      15,
+      350,
+      4.75
+    ],
+    [
+      "C",
+      15,
+      450,
+      0
+    ],
+    [
+      "M",
+      15,
+      450,
+      0
+    ],
+    [
+      "F",
+      15,
+      450,
+      0
+    ],
+    [
+      "M",
+      20,
+      350,
+      0
+    ],
+    [
+      "M",
+      25,
+      350,
+      0
+    ],
+    [
+      "F",
+      20,
+      350,
+      0
+    ],
+    [
+      "F",
+      25,
+      350,
+      0
+    ],
+    [
+      "M",
+      15,
+      -350,
+      2
+    ]
+  ],
+  "source": {
+    "field.py": {
+      "path": "GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/scripts/field.py",
+      "sha256": "cc8ca26c447a76bcb0984b171e9bd741a63f13d5a31d6d33201c30d80dc1f8c1"
+    },
+    "common.py": {
+      "path": "GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/scripts/common.py",
+      "sha256": "6741f41f6e2cdc7b8102ba2e8dda5c15eb0cbb4e097f50fcb2e68ecde2e76418"
+    }
+  },
+  "fields": [
+    "grid level",
+    "radius_mm",
+    "step_um",
+    "intermediate plateau length_mm, 0 denotes single S"
+  ],
+  "question": "For the actual repaired geometry, is the continuously propagated excess of two elevation S bends equal to the sum of isolated losses? How sensitive are isolated S bends to radius and extremal step?",
+  "design": "The paired test has two consecutive co-directional R15 350 um S bends and the actual 2.000 or 4.750 mm plateau. Compare against twice a single S at the same grid. Secondary controls: single S with R 20,25 at 350; 450 at R15; mirror of the 2 mm geometry at M. Exactly 17 devices, each with an equal-length straight blank. No full-board price adjustment. No case selection based on outcome.",
+  "model": "Archived scalar symmetric Fourier split-step in transported frame, 7 um square, 1.5065/1.5000, 1310 nm. Lead/trailer 100 um. Launch fundamental, power with fundamental and 3 guided scalar modes. Embedded deterministic eigensolver seeds 711 and 712. Settings from frozen C/M/F field.LEVELS.",
+  "primary": "Delta in fundamental excess dB at F and change in Delta between M and F. Secondary three-mode and isolated results. 0.005 dB used as a descriptive last-step screen, not a convergence proof. If larger, report grid-sensitive. No extraction of absolute board crosstalk or empirical confirmation.",
+  "checks": "Retain final complex fields and traces of both sample and straight. Reproject saved fields by a separate reader. Check exact length, mode overlaps, launch normalization, mesh and mirror discrepancies, SHA256. Reject invalid power or geometry; retain every failure. Independent from RSoft software, reuses the project scalar propagation implementation."
+}

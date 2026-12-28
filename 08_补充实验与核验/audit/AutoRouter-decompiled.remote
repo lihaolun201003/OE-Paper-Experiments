@@ -1,0 +1,6 @@
+ref: refs/heads/main	HEAD
+49350c352c45c6577690dd7815184cfcc8661283	HEAD
+e320024db0fb2ff9536f965048e1e38c717afafe	refs/heads/cleanup/deduplicate-legacy-autorouter-20261020
+49350c352c45c6577690dd7815184cfcc8661283	refs/heads/main
+df84a1ae34ef0094644b0538c70fb1b7c5c9fd8e	refs/tags/v1.0-legacy-exact
+c1da72ba334a81eff9a610529fa331335ae044f8	refs/tags/v1.0-legacy-exact^{}

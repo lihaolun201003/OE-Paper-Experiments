@@ -1,0 +1,60 @@
+{
+  "W": 11049,
+  "F": 9427,
+  "common": 9426,
+  "only_W": 1623,
+  "only_F": 1,
+  "removed_id": 741,
+  "removed_route_sha": "fb45a43d0b77cd38314bcda11d81455d235d603f17f6d26a2bc7f17a64fb5b34",
+  "removed_parts_sha": "a06595cb26368395b14a8ffb946eb8251c3ce118f30cd37f5e4c96ecfdf368e5",
+  "removed_lifts": 2,
+  "route741_options_before": 12,
+  "route741_options_after": 11,
+  "changed": [
+    741
+  ],
+  "F_count": 1778,
+  "C_lower_from_superset": 1779,
+  "C_upper_from_witness": 1779,
+  "increase": 1,
+  "source_zero_based": [
+    0
+  ],
+  "witnesses": {
+    "C": {
+      "source": "master/slim",
+      "sha256": "76e2c3df813cedc7cfbbe1f23cabdbffc19e5c27f143b7a2bd92f73ff95b5712",
+      "lifts": 1779,
+      "length_mm": 126072.90959142301,
+      "route741": "20e9062716c87c633d784525e9764afe8680ece2f18f2d33f6df49f0dd88f7bf",
+      "max_step_um": 450.0,
+      "minimum_3d_radius_mm": 15.0,
+      "crossings": 0,
+      "verified": true
+    },
+    "F": {
+      "source": "merge/slim",
+      "sha256": "07c1020e6a200dcce1725e961cae8d127163f1c1e67f34964a48b1a21205eee1",
+      "lifts": 1778,
+      "length_mm": 126072.8722579065,
+      "route741": "fb45a43d0b77cd38314bcda11d81455d235d603f17f6d26a2bc7f17a64fb5b34",
+      "max_step_um": 450.0,
+      "minimum_3d_radius_mm": 15.0,
+      "crossings": 0,
+      "verified": true
+    },
+    "selected": {
+      "source": "result",
+      "sha256": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+      "lifts": 1778,
+      "length_mm": 126056.63700799717,
+      "route741": "fb45a43d0b77cd38314bcda11d81455d235d603f17f6d26a2bc7f17a64fb5b34",
+      "max_step_um": 450.0,
+      "minimum_3d_radius_mm": 15.0,
+      "crossings": 0,
+      "verified": true
+    }
+  },
+  "proof": "C is a subset of W. Every C assignment is in W, with unchanged incompatibilities and cost. The verified W lower bound applies to C. A feasible input attains it in C. The full F certificate has a lower optimum. Every optimum in F must therefore use the excluded route.",
+  "scope": "Post hoc exact necessity in this library for the transition-count minimum. No uniqueness of the board and no necessity outside F."
+}

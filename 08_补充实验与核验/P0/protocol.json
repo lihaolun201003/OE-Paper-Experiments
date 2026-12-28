@@ -1,0 +1,50 @@
+{
+  "protocol": "Raw connectivity only / 原表冷启动，20 高度主试验，18/16 高度探索",
+  "source": "OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/inputs/connectivity_1024.csv",
+  "sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "geometry": "150 x 150 mm. 5.625 mm first slot, 9 mm connector pitch, 0.25 mm column pitch, interface heights 25/525 um, inward/outward normals. R>=15 mm, dz<=450 um, coplanar 80 um, other 50 um. The 20 heights are -325:50:625 um. Nested subsets remove one/two levels at each end (interfaces retained).",
+  "inputs": "Only the exact CSV and declared rules. No prior layout, height assignment, group table, optical costs or solution library.",
+  "generator": "Interval DP for nonalternating same-side returns. 93 slots including common tangents, offsets and neutral generated fallback. Zero previous spans. Search ends at first complete feasible packing, no post-sweeps. Missing routes at the cap are failures. Do not compare partial costs.",
+  "primary": "H20_s8854",
+  "runs": [
+    [
+      20,
+      8854
+    ],
+    [
+      20,
+      1144
+    ],
+    [
+      20,
+      261
+    ],
+    [
+      18,
+      8854
+    ],
+    [
+      16,
+      8854
+    ]
+  ],
+  "step_mm": 0.286,
+  "sweeps": 0,
+  "attempts": 35,
+  "feeZ": 0.003,
+  "feeLength": 0.008,
+  "temperature": 0.016,
+  "threshold": 0,
+  "slots": 93,
+  "metrics": [
+    "complete and independently valid",
+    "crossings",
+    "lifts",
+    "length_mm",
+    "violations",
+    "unresolved",
+    "time_s",
+    "missing"
+  ],
+  "failure": "Retain logs and partial checkpoint if any. No change of definitions or replacement seeds."
+}

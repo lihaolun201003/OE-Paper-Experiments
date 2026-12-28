@@ -1,0 +1,71 @@
+{
+ "total": 2,
+ "failures": [
+  {
+   "route_id": 222,
+   "plane": "z1",
+   "target_layer": 8,
+   "target_plane_label": "L8",
+   "manual_group": "",
+   "reason": "layer2d_failed:obstacle_blocked",
+   "detail": {
+    "route_id": 222,
+    "reason": "obstacle_blocked",
+    "evaluated": 151,
+    "rejection_counts": {
+     "crossing_window_overlap": 4,
+     "double_cross": 2,
+     "obstacle": 87,
+     "spacing": 53,
+     "tangent_touch": 5
+    },
+    "blockers": [
+     212,
+     239,
+     417,
+     428,
+     486,
+     513,
+     537
+    ]
+   },
+   "target_plane": 8
+  },
+  {
+   "route_id": 483,
+   "plane": "z1",
+   "target_layer": 8,
+   "target_plane_label": "L8",
+   "manual_group": "",
+   "reason": "layer2d_failed:candidate_budget_exhausted",
+   "detail": {
+    "route_id": 483,
+    "reason": "candidate_budget_exhausted",
+    "evaluated": 441,
+    "rejection_counts": {
+     "double_cross": 34,
+     "obstacle": 92,
+     "spacing": 74,
+     "tangent_touch": 241
+    },
+    "blockers": [
+     153,
+     156,
+     159,
+     212,
+     215,
+     218,
+     236,
+     417,
+     428,
+     435,
+     462,
+     465,
+     486,
+     725
+    ]
+   },
+   "target_plane": 8
+  }
+ ]
+}

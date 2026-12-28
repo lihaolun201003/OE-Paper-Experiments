@@ -1,0 +1,13 @@
+{
+  "name": "library_complete",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\optimize_1024",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "verify.py"
+  ],
+  "sha256": "cab5d12427c9adb86b7b25a31d3eb71c6f16e1264ed6e520cc5ff9a2f22cde4b",
+  "started": "2026-12-28T06:59:42.906414+00:00",
+  "elapsed_s": 28.312,
+  "rc": 0
+}

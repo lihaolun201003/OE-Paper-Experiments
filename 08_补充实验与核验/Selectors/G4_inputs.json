@@ -1,0 +1,13 @@
+{
+  "spec": "91a961835a58668bb7384f2d19e398acf4277b2ea3a128e496b28de3e40eb3c1",
+  "seed": 211,
+  "files": {
+    "ROOT/LOSS_AWARE_NATIVE_3D_ROUTING_1024/04_joint_geometry_optimization/G4_bank.json": "147a72cf5136a6773d7433c26151b8734e1ea9d0db57af10de4e40f3a52e8c19",
+    "ROOT/LOSS_AWARE_NATIVE_3D_ROUTING_1024/07_final_validation/all_options_G4/engineering/validation.json": "05672c2543bf5f53d5b92f911f4774847e4bed5097daaab093a4880394eed74d",
+    "NEW/Angle/runs/G4/routes_l3d.json": "35d7ebed00339bee21fe0ca47075c9b34008120522a47933a099efacf0b90753",
+    "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/connections.csv": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+    "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/device_library.csv.gz": "584c1418954d756842a944e827a8e3da24f4f9d88a1b0a54b0ddcb6b9004176f",
+    "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/crossing_nodes.csv": "f06192cceca0638b200c89513e14584e7d160d1921c240de14f97c6a78948215",
+    "GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/01_geometry_extraction/planar_domains.csv": "5897422a16c78edc9da0f43423ce58d7dc9649a7b64a87bdd79651f0c2e79e9a"
+  }
+}

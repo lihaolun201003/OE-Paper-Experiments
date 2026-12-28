@@ -1,0 +1,44 @@
+{
+  "protocol": "Real CAD topology migrated to 20 levels. Cold construction. Allow zero locking entries for a purely opposite-side netlist. Original configuration and seeds. Previous run failed in input validation before any search.",
+  "source": "GH1217/REAL512_TOPOLOGY_MIGRATION_20H_R15/00_inputs/connectivity_real512_mapped.csv",
+  "sha256": "b162f215081a095f12ca94b04dc4c7740144c705516f8de0b7075c1460a12339",
+  "geometry": "150 x 150 mm. 5.625 mm first slot, 9 mm connector pitch, 0.25 mm column pitch, interface heights 25/525 um, inward/outward normals. R>=15 mm, dz<=450 um, coplanar 80 um, other 50 um. The 20 heights are -325:50:625 um. Nested subsets remove one/two levels at each end (interfaces retained).",
+  "inputs": "512 mapped ordered pairs, east/west. No U or prior geometry. Same interface coordinates, 20 levels, clearance, seed order, fees, 35 attempts, no postprocessing as on 1024.",
+  "generator": "Interval DP for nonalternating same-side returns. 93 slots including common tangents, offsets and neutral generated fallback. Zero previous spans. Search ends at first complete feasible packing, no post-sweeps. Missing routes at the cap are failures. Do not compare partial costs.",
+  "primary": "H20_s8854",
+  "runs": [
+    [
+      20,
+      8854
+    ],
+    [
+      20,
+      1144
+    ],
+    [
+      20,
+      261
+    ]
+  ],
+  "step_mm": 0.286,
+  "sweeps": 0,
+  "attempts": 35,
+  "feeZ": 0.003,
+  "feeLength": 0.008,
+  "temperature": 0.016,
+  "threshold": 0,
+  "slots": 93,
+  "metrics": [
+    "complete and independently valid",
+    "crossings",
+    "lifts",
+    "length_mm",
+    "violations",
+    "unresolved",
+    "time_s",
+    "missing"
+  ],
+  "failure": "Retain logs and partial checkpoint if any. No change of definitions or replacement seeds.",
+  "ran_at": "2026-12-28T07:27:07.988486+00:00",
+  "unit": "One topology repeated three times, not three independent designs. No cross-topology cost comparison. Not a test on the physical CAD substrate."
+}

@@ -1,0 +1,8 @@
+{
+  "id": "T2",
+  "type": "Separate follow-up, defined after failure of the event-preservation test. No optical co-optimization.",
+  "constraints": "Same raw archived inputs and held geometry as invariant. Both S transitions <=450 um, positive horizontal plateau, 20 original heights, R >=15 mm and original geometry checks. Recount all events with the independent validator, G5 threshold 5 deg, G6/G7 threshold 45 deg. Event set free to change.",
+  "order": "In ascending route ID process two violating returns. Outer drop priority 350,300,400,250,450 um. Other drop =700-first. Plateau length in mm 0.25,0.5,1,2,4,6, then remaining multiples of .25 from .75 to 12. Same on both legs. Choose first geometrically feasible option common across the three boards. Otherwise first per-board subject to disclosure. No ranking on event count or dB.",
+  "validation": "Use original full XYZ and independent analytic event code, Δz checks and full identity. Report invalid outcomes. No change to source data. Not evidence for the magnitude of the historical intervention.",
+  "loss": "Use the 75-node v3 through-arm interpolation for all new crossing events on both arms. Charge each R15 S by absolute height. Keep original planar costs only after verifying identical arc shapes. Per-board geometry changes include exposure of both arms. Linear propagation in 0.005 dB/mm outside spatial devices."
+}

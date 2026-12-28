@@ -1,0 +1,38 @@
+Chord graph (656 non-return nets, upper triangle, strict intersections) {'edges': 114180, 'initial': 8084, 'sa': 2273}
+Heights 20 Initial 12338 10133 1848
+Heights 20 Reassignment 3275 2774 1866
+Heights 20 Local 3D I 3103 2733 1998
+Heights 20 Local 3D II 3061 2705 2022
+Heights 20 Joint XYZ 1395 1325 1952
+Heights 20 Joint repair 1283 1221 1950
+Heights 21 Initial 11890 9797 1848
+Heights 21 Reassignment 2606 2067 1852
+Heights 21 Local 3D I 2440 2036 1970
+Heights 21 Local 3D II 2409 2010 1990
+Heights 21 Joint XYZ 1322 1253 1926
+Heights 21 Joint repair 1185 1124 1924
+Ablation primary 20261104 on 2115 156749.928601
+Ablation primary 20261116 on 2093 157128.213782
+Ablation primary 20261130 on 2171 157656.152297
+Ablation primary 20261104 off 4072 164880.487828
+Ablation primary 20261116 off 4068 164930.864486
+Ablation primary 20261130 off 4052 164935.883249
+Ablation auxiliary 20261104 on 2807 159287.60519
+Ablation auxiliary 20261116 on 2580 158347.054549
+Ablation auxiliary 20261130 on 2543 158408.853098
+Ablation auxiliary 20261104 off 4216 164991.758279
+Ablation auxiliary 20261116 off 4092 164923.992043
+Ablation auxiliary 20261130 off 4067 164928.965434
+Compound use in all three ON designs: 128
+Repeatable fixed-transition examples: 24
+primary off 4064 on 2126.3333333333335 reduction % 47.67880577427821
+primary off_m 164.91574518766666 on_m 157.17809822666666 reduction % 4.691878845282426
+auxiliary off 4125 on 2643.3333333333335 reduction % 35.91919191919192
+auxiliary off_m 164.94823858533334 on_m 158.68117094566668 reduction % 3.799414709375326
+Transfer E1 2 30266 0
+Transfer E2 20 977 888
+Transfer E3 20 317 1784
+Transfer E4 20 316 1784
+Transfer E4-A 20 317 1784
+Transfer E4-B 20 316 1784
+Geometry post-processing complete.

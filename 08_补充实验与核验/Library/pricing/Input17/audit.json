@@ -1,0 +1,14 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Library\\pricing\\Input17\\routes.json",
+    "20"
+  ],
+  "rc": 0,
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\net_cost_a7u5g7ql",
+  "start": "2026-12-28T09:19:26.718381+00:00",
+  "seconds": 1.5929999999934807,
+  "script_sha256": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998"
+}

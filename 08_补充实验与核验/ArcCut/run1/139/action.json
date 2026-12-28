@@ -1,0 +1,76 @@
+{
+  "step": 139,
+  "record": 284,
+  "budget_after": 21862,
+  "crossings": 2109,
+  "expected": 2109,
+  "order_equal": true,
+  "route_set": [
+    438
+  ],
+  "recorded": {
+    "stage": 3,
+    "operator": "lift_direct",
+    "accepted": true,
+    "gain": 2,
+    "delta": -2,
+    "routes": [
+      438
+    ],
+    "order": [
+      438
+    ],
+    "strategy": "clean_commit",
+    "reason": "",
+    "seconds": 0.7,
+    "wall": 1782.52,
+    "total": 2109,
+    "d56": 21862,
+    "r3d": 3262,
+    "xy": 2827,
+    "best_total": 2111
+  },
+  "returned": {
+    "accepted": true,
+    "transaction_id": 1,
+    "routes": [
+      438
+    ],
+    "placed": 1,
+    "old_total": 2111,
+    "total": 2109,
+    "delta": -2,
+    "gain": 2,
+    "per_plane": {
+      "-0.275": {
+        "old": 59,
+        "new": 62
+      },
+      "0.025": {
+        "old": 49,
+        "new": 44
+      }
+    },
+    "reasons": {},
+    "note": "migrate_clean",
+    "seconds": 0.413,
+    "rids": [
+      438
+    ],
+    "strategy": "clean_commit",
+    "order": [
+      438
+    ],
+    "operator": "migrate",
+    "probe_delta": -2,
+    "tried_heights": 1,
+    "height": {
+      "layer": 3,
+      "z": -0.275,
+      "z_key": -0.275,
+      "events": 59,
+      "pairs": 43,
+      "load": 68
+    }
+  }
+}

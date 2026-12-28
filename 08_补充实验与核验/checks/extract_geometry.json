@@ -1,0 +1,17 @@
+{
+  "name": "extract_geometry",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\Revision_03\\02_Figures\\code",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "extract_geometry.py",
+    "--root",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project",
+    "--output",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\readback\\data"
+  ],
+  "sha256": "270ef9cafc006fc183476b6956a014004fb6f0c8a78f0612c07b48674d5e770c",
+  "started": "2026-12-28T07:17:12.202300+00:00",
+  "elapsed_s": 9.453,
+  "rc": 0
+}

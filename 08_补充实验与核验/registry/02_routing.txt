@@ -1,0 +1,108 @@
+@GEO-05|固定高度的多半径候选搜索|Multi-radius candidate search at fixed heights|变半径参考|Variable-radius reference|B|主文|4b, 7b, 8a|vSpec vCode vComparison vFinal vGeom vCheck modelBoards
+变半径解为何适合作为允许交叉的几何参考？|What makes the multi-radius layout a useful crossing-permitted reference?
+以交叉为主，联合角度缺额、长度、转角、曲率与空间代价排序。|Rank mainly by events with penalties for angle deficit, length, turning, curvature and occupancy.
+固定 R15 单半径搜索|Fixed 15 mm search
+15、17.5、20、22.5、25、30、40、50 mm 的候选联合排序|Joint selection among 15, 17.5, 20, 22.5, 25, 30, 40 and 50 mm
+半径候选集|Available radii
+同一高度结构、端口、R 下限与主几何规则|Same height structure, ports, minimum radius and geometric rules
+种子 0、1、2，实际评价不同，按 comparison.csv 分臂记录|Seeds 0, 1 and 2 with unequal realized evaluations retained per arm
+交叉、全路长度、升降、合法性|Crossings, full length, transitions and validity
+固定为 1,280/1,278/1,278，变半径为 1,273/1,266/1,266。选中种子 1 的全长 155.054 m，1,950 次升降。|Fixed counts 1,280/1,278/1,278 and multi-radius counts 1,273/1,266/1,266. The selected seed 1 spans 155.054 m with 1,950 transitions.
+获得满足统一约束的低交叉参考板。|This yields an admissible low-crossing reference.
+复合几何目标，未最小化预测损耗。主体长度不可替代全长。|The composite objective does not minimize loss. Body length omits leads and transitions.
+@ROU-01|平面重布与局部换层的历史分解|Historical decomposition of planar and vertical rerouting|重布轨迹|Rerouting trace|C|补充|3e, S2|stages xytrace histReroute h21matrix h21spec h21abc h21def hist20
+历史布线的交叉下降可否单独归于联合让路？|Can earlier crossing reductions be attributed to cooperative rerouting alone?
+整理单线、成组让路、局部换层、回折解冻与大邻域搜索。|Track individual, cooperative, vertical, return-release and large-neighborhood moves.
+各层栈自己的单线参考|Single-route reference on each stack
+按组重建、动态重组、固定或解冻回折的联合事务、全板邻域|Group rebuilds, regrouping, joint transactions with fixed or free returns and board-wide neighborhoods
+策略、可变线路及起点|Policy, mutable routes and initialization
+分开报告 20 与 21 高度，独立臂与串联过程分开|Stratify by 20/21 levels and separate independent arms from chains
+20 高度冻结/解冻为 24,006/24,175 次候选评价、3,347/3,327 次三维检查|20-level fixed/free arms use 24,006/24,175 evaluations and 3,347/3,327 3D checks
+真实交叉、改变回折数、评价次数|Events, changed returns and evaluation counts
+20 高度由 1,395 到 1,338/1,322，解冻后仅 1 条回折改变。21 高度从 1,322 到 1,222/1,189。|From 1,395 events the 20-level arms reach 1,338/1,322 with one return changed when free. At 21 levels, 1,322 becomes 1,222/1,189.
+旧记录显示可行改动，净效应由独立配对实验检验。|Archived runs show feasible moves. Matched tests assess incremental effects.
+终止规则和消耗不等，旧单线候选数缺失，不能归为单因素消融。|Unequal stops, effort and missing legacy evaluation counts preclude single-factor attribution.
+@ROU-02|沿程多次换层对首次布通率的影响|First-pass coverage with multiple level changes|首次布通|First-pass coverage|D|主文|3d, 5e|fpRule fpCode fpRun fpResult fpCalls dpCode
+只有一次离开接口并返回，是否足以保持首次布通率？|Does a single excursion preserve first-pass coverage?
+在相同沿程高度动态规划结果上，仅改变允许的换层次数。|Apply different transition caps to proposals from the same longitudinal level DP.
+每路最多 2 次升降|At most two transitions per route
+每路最多 12 次升降|At most twelve transitions per route
+准入次数上限|Transition cap
+相同空板与 208 条自动回折，20 高度，固定次序和投影槽序列，禁止驱逐或重试|Same empty start and 208 automatic returns, 20 levels and matched route/slot order without ejection or retry
+种子 8854、1144、261，每臂各 3,200 次有效投影的硬约束 DP|Seeds 8854, 1144 and 261 with 3,200 hard-constraint DPs per arm on nonempty projections
+首轮布通数、缺线编号、局部几何及事件|First-pass count, missing IDs, partial geometry and events
+677/672/694→984/977/980 路，增加 307/305/286 路。已布通部分全部零交叉。|677/672/694→984/977/980 routes, gains of 307/305/286. All routed subsets have zero crossings.
+多次换层扩大这组固定机会下的首轮覆盖。|Multiple level changes increase first-pass coverage under the stated opportunities.
+6 次均未完整，障碍随接受动作分化。不能宣称单次试排能布通全板或换层次数的必要下界。|All six are partial. Obstacles diverge after acceptance. This neither routes a full board in one pass nor bounds necessary transitions.
+@ROU-03|从原始端口配对构造零同层交叉布局|Crossing-free construction from bare port pairs|原表冷启动|Netlist-only start|D|主文|2a, 3a–f, 5e, S3|p0rule p0run p0code rawCode dpCode checkCode p0res coldGeo coldValid double repeat isolated
+不给任何旧投影、分组或高度解，能否自动生成完整合法布局？|Can the router solve the board without inherited projections, grouping or levels?
+从端口生成投影，以区间动态规划锁定回折，沿程搜索并驱逐阻挡线后重试。|Generate projections, select returns by interval DP and reschedule blocked routes by ejection and retry.
+原始 1,024 对连接及几何准入门槛，另作隔离重放|The 1,024-pair input and geometric acceptance gate with isolated replay
+只读原表生成的三次 20 高度运行|Three netlist-only 20-level runs
+布线种子|Routing seed
+固定规则与 93 个候选槽，旧路径跨度为零，自动锁定 208 条回折|Fixed rules and 93 option slots, zero inherited spans and 208 automatically pinned returns
+种子 8854 为主，另 1144、261。最多 35 轮，步长 0.286 mm，首次完整即停|Primary seed 8854 plus 1144 and 261. At most 35 passes with 0.286 mm steps, stop at first complete packing
+覆盖、交叉、违规、未决、升降、长度、端口匹配|Coverage, events, violations, unresolved checks, transitions, length and matched ports
+3/3 全通，均零交叉、零违规、零未决。分别 2,781/2,792/2,834 次升降，主运行 127.792 m。|3/3 complete with no events, violations or unresolved checks. Counts are 2,781/2,792/2,834 and primary length 127.792 m.
+从连接表可独立得到满足几何规则的零交叉板。|The netlist alone suffices to construct a valid crossing-free board on this instance.
+未从空板直接复现 1,778。搜索时间不含编译、生成与验收。|The cold run does not produce 1,778 directly. Search timing excludes compilation, generation and verification.
+@ROU-04|可用高度数的嵌套子集检验|Nested subsets of available routing levels|可用高度数|Available levels|D|补充|5e, S3|levelResults p0rule p0res double p0run repeat levelRule levelDriver levelRun levelCmd levelRepeat levelZip levelCode levelReplay levelPrice
+减少外侧可用层面后是否仍能布通？|Does routing remain feasible after removing outer levels?
+固定接口，从两侧等量移除高度。|Keep interfaces fixed and remove levels symmetrically.
+20 高度|20 levels
+18 和 16 高度|18 and 16 levels
+可用高度集合及随之缩小的垂向范围|Available levels and associated vertical extent
+相同 1,024 对连接、50 µm 间距、接口、投影库及首次完整停止规则|Same 1,024 pairs, 50 µm pitch, interfaces, projection bank and first-completion rule
+每组 8854、1144、261，最多 35 轮。8854 为原探索，另两种子补齐缺少的四次|Three seeds per stack, 8854, 1144 and 261, at most 35 passes. The last two extend the exploratory seed 8854 by four runs
+布通、交叉、升降与累计垂向行程|Completion, crossings, transitions and accumulated vertical travel
+九次全通且零交叉。20/18/16 高度平均升降 2,802.33/3,160.67/3,721.00，平均垂向行程 449.17/494.27/598.60 mm。|All nine layouts are complete and crossing-free. Means at 20/18/16 levels are 2,802.33/3,160.67/3,721.00 transitions and 449.17/494.27/598.60 mm of vertical travel.
+每个种子在减少可用高度后仍布通，首次完整解的换层次数均增加。|Each seed remained feasible as levels were removed and the first complete solution used more transitions.
+一个拓扑、三种子，不证明最少层数或普遍单调性。高度数和可用厚度一起变化。|One netlist and three seeds cannot establish the minimum level count or universal monotonicity. Usable depth varies with level count.
+@ROU-05|固定与可变投影下的邻线联合重布|Cooperative rerouting with fixed and variable projections|联合重布|Cooperative rerouting|D|主文|3e–f, 5f|p1rule p1code p1run p1res factor double repeat
+给定相同零交叉起点，投影更新和邻线联合让路还能减少多少升降？|How much do XY updates and cooperative rerouting save from matched feasible starts?
+沿程高度 DP 与允许软阻挡试探、整组提交或回滚的邻线修复。|Level DP with soft-obstacle proposals and all-or-nothing neighbor repairs.
+固定投影单线更新|Single-route updates on fixed XY
+固定投影联合、可变投影单线、可变投影联合|Cooperative fixed XY, individual variable XY and cooperative variable XY
+投影可变性 × 联合事务策略|Projection freedom × cooperative policy
+逐对共用 ROU-03 的三份首解、顺序流、208 条固定回折和验收器|Matched ROU-03 starts, shared order streams, 208 locked returns and one validator
+每臂恰好 4,800 次非空 DP，含失败和修复，至多让路 3 条邻线|Exactly 4,800 nonempty DP calls including failures and repairs per arm, at most three displaced neighbors
+完整零交叉下节省的升降次数、配对差、长度|Transitions saved on valid zero boards, paired differences and length
+四臂分别节省 19/26/30、95/131/116、117/141/121、126/159/146 次。联合在可变投影上再省 9/18/25 次。|Savings are 19/26/30, 95/131/116, 117/141/121 and 126/159/146. Cooperation adds 9/18/25 savings with variable XY.
+两项自由度均在三组起点受益，效应部分重叠。|Both freedoms help on all three starts and their effects overlap.
+固定调用数不等同等时。联合策略同时改变提议价格与提交方式，未隔离单个内部步骤。|Matched calls do not imply equal runtime. The policy bundles pricing with transaction semantics.
+@ROU-06|继承投影的零交叉构造与序列限制|Crossing elimination with inherited projections and restricted level sequences|早期零交叉|Legacy crossing-free|B|主文|2a, 3d, 8a|legacyZero oldZeroLog zgeo elegant elegantCmp extrema oldBound
+历史零交叉方案为何升降频繁？|Why does the archived crossing-free layout use many transitions?
+从已有走向出发，以成对返回的高度序列消除同层冲突。|Eliminate coplanar conflicts using a return-to-anchor sequence on inherited paths.
+既有低交叉投影，另列可变半径参考|Inherited low-crossing projections, with a separate variable-radius reference
+首个无冲突布局和后续按旧代价调整的布局|First conflict-free packing and historically reweighted layout
+高度序列和后续优化阶段|Level sequence and subsequent optimization stage
+固定端口与 20 高度，允许沿程多次升降|Fixed ports and 20 levels with repeated transitions
+存档第 462 次迭代达到零冲突，随后两段改良|Zero conflicts at archived iteration 462 and two improvement stages
+交叉、升降、保持全部极值次序的条件下界|Crossings, transitions and conditional bound preserving all extrema
+9,446→8,204 次，仍为零交叉。保留有序极值有 6,280 段单调行程，至少 6,416 次。|9,446→8,204 transitions at zero crossings. Preserving ordered extrema gives 6,280 monotone runs and a bound of 6,416.
+重选高度序列可突破仅合并相邻升降的限制。|Changing the height sequence escapes the limits of merging alone.
+8,204 是后处理结果，未从变半径参考直接生成。条件下界不约束重新布线。|The 8,204 layout is postprocessed and does not descend directly from the variable-radius reference. The conditional bound does not constrain rerouting.
+@ROU-07|高度重排、投影替换及回折解冻的配对检验|Matched tests of rescheduling, projection replacement and return release|解冻与重排|Return release|D|主文|5g, S2|warmRule warmCode warmRun warmCheck warmRes warmEffects zgeo
+从同一 8,204 次布局出发，改变高度、允许改走向与放开回折各有何增益？|What is gained by rescheduling, permitting new projections and releasing returns from the same 8,204-transition board?
+逐线硬约束 DP 分别评价原投影和新公切线，用准入掩码切换自由度。|Score old and common-tangent projections with hard DP and change only which moves are admissible.
+原板及只重排非回折线高度|Archived board and rescheduling non-return paths only
+分别允许改变投影、重布回折或两者同时允许|Permit new projections, return updates or both
+可替换 XY × 368 条回折能否修改|XY replacement × eligibility of 368 returns
+相同种子、顺序、旧几何、步长 0.286 mm、逐线严格改善|Same seeds, order, input geometry, 0.286 mm step and strict per-route improvements
+种子 20261104/16/30，各一遍，均评价 2,048 次，含被屏蔽选项|Seeds 20261104/16/30, one sweep each with 2,048 evaluations including masked options
+升降、实际变更投影及回折数、完整几何|Transitions, changed projections and returns, full geometry
+固定 XY 解冻后为 5,219/5,205/5,204，比冻结再省 699/692/691。再放开投影为 5,206/5,192/5,183。|With fixed XY and free returns counts reach 5,219/5,205/5,204, saving 699/692/691 over frozen returns. Variable XY then reaches 5,206/5,192/5,183.
+此轮主要收益来自重新安排高度，解冻后允许替换投影另省 13/13/21 次。|Rescheduling dominates this sweep. Allowing XY replacement after release saves another 13/13/21 transitions.
+单轮仅一种新投影，可采用候选数不同。不可据此拆分历史多轮总增益。|Only one alternative projection per route and unequal eligible sets. Do not partition the historical multi-pass gain using these effects.
+@ROU-10|固定邻线下单路投影与高度的局部耦合|Local coupling of projection and height with all neighboring routes fixed|单线联合设计|Coupled single-route design|B|主文|3d–f, 4c–e|note2 case741 patch741 parentBoard mergedBoard dp742 dpProj fig4routes witnesses caseCheck
+固定一组邻线时，改变升降时机或投影可怎样改变局部可行性？|How can timing or projection affect local feasibility with neighboring routes fixed?
+沿弧长离散高度选择，另在局部窗口允许小幅改变平面投影并在转弯中下降。|Discretize the level sequence along a path. A separate local window permits a shifted projection and a descent through a turn.
+742 号双升剖面。741 号原两段下降，另列两种事后固定投影试探。|A two-rise profile on route 742. On route 741, the archived two-step descent and two post hoc fixed-projection trials.
+742 号存档单升。741 号一次穿弯下降。|The archived single rise on route 742 and a single through-turn descent on route 741.
+升降位置、序列和 741 号窗口内的投影|Timing and sequence of level changes, plus the local projection on route 741
+各自固定端姿和相邻曲线。741 号两个存档的其他 1,023 条路径逐段相同。|Endpoint poses and neighboring curves within each case. The two boards for route 741 have identical parts on all 1,023 other routes.
+742 号 21 个区间、20 高度、步长 0.286 mm。741 号核对两份存档及两个事后剖面。|Twenty-one intervals, 20 levels and 0.286 mm steps on route 742. Two archived windows and two post hoc profiles on route 741.
+无量纲搜索分、试探间距、事件数、升降数和同投影站位横移|Dimensionless score, trial clearance, events, transitions and lateral shift at equal projected station
+742 号 2.006→1.006，单升有三处同分。741 号两次下降变为一次，局部最大横移 49.8945 µm。事后高、低位对照分别出现 8、1 次相交。|Route 742 scores 2.006 versus 1.006 with three tied single-rise choices. Route 741 replaces two descents with one at up to 49.8945 µm lateral shift. The post hoc high and low profiles yield eight and one crossings.
+明确位置与投影对局部通过的重要性。|The examples show how timing and projected geometry affect a local passage.
+三组图示独立。事后对照不是历史试探序列，不排除其他固定投影可行方案，也不证明多线协同增益。|The figure examples are independent. Post hoc trials neither reproduce the original search order nor exclude other feasible fixed projections. They do not measure cooperative rerouting.

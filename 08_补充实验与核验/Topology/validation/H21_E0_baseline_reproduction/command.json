@@ -1,0 +1,14 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-c",
+    "import sys;from four_side_1024.fanout1024.nonc4 import validate_nc as n;z=n.validate_experiment(sys.argv[1]);sys.exit(int(not z['validation_pass']))",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Topology\\validation\\H21_E0_baseline_reproduction"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OpticalWaveguideRouter2D",
+  "rc": 0,
+  "start": "2026-12-28T07:22:06.416427+00:00",
+  "original": "ROOT/OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NON_C4_CROSSING_OPT_1024/E0_baseline_reproduction/routes_l3d.json",
+  "input_sha": "2918d9b4c5c03378e167036907f65d79f8fe21fed201f58b1594404af3b0a167"
+}

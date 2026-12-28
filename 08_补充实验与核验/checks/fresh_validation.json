@@ -1,0 +1,1005 @@
+{
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/check_curves.py",
+    "--jobs",
+    "3",
+    "--report",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/checks/fresh_validation.json"
+  ],
+  "start": "2026-12-28T08:48:44.086445+00:00",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "version": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "rows": [
+    {
+      "input": "P0/cold/H16_s8854/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_irwlxa9f\\routes.json",
+        "16"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 3680,
+      "elapsed_s": 2.0654232501983643
+    },
+    {
+      "input": "P0/cold/H18_s8854/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_mfaxvbj3\\routes.json",
+        "18"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 3156,
+      "elapsed_s": 1.8838133811950684
+    },
+    {
+      "input": "P0/cold/H20_s1144/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_mtlqayww\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2792,
+      "elapsed_s": 1.7255713939666748
+    },
+    {
+      "input": "P0/cold/H20_s261/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_gpuohvs4\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2834,
+      "elapsed_s": 1.6976568698883057
+    },
+    {
+      "input": "P0/cold/H20_s8854/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_xtg3c7ys\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2781,
+      "elapsed_s": 1.6644861698150635
+    },
+    {
+      "input": "P1/runs/1144_XYZ1/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_myvw976e\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2651,
+      "elapsed_s": 1.7479908466339111
+    },
+    {
+      "input": "P1/runs/1144_XYZG/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_eob48z_t\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2633,
+      "elapsed_s": 1.6642065048217773
+    },
+    {
+      "input": "P1/runs/1144_Z1/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_01etj5lb\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2766,
+      "elapsed_s": 1.6006033420562744
+    },
+    {
+      "input": "P1/runs/1144_ZG/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_4uvuuded\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2661,
+      "elapsed_s": 1.6635253429412842
+    },
+    {
+      "input": "P1/runs/261_XYZ1/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_03jfmpdy\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2713,
+      "elapsed_s": 1.6282362937927246
+    },
+    {
+      "input": "P1/runs/261_XYZG/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_ndydh13c\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2688,
+      "elapsed_s": 1.658639907836914
+    },
+    {
+      "input": "P1/runs/261_Z1/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_huhbve2m\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2804,
+      "elapsed_s": 1.7211031913757324
+    },
+    {
+      "input": "P1/runs/261_ZG/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_49a71uck\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2718,
+      "elapsed_s": 1.7421543598175049
+    },
+    {
+      "input": "P1/runs/8854_XYZ1/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_0y6zqm7f\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2664,
+      "elapsed_s": 1.7054188251495361
+    },
+    {
+      "input": "P1/runs/8854_XYZG/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_8s_nqd6j\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2655,
+      "elapsed_s": 1.7536423206329346
+    },
+    {
+      "input": "P1/runs/8854_Z1/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_pfy8ha8y\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2762,
+      "elapsed_s": 1.7189335823059082
+    },
+    {
+      "input": "P1/runs/8854_ZG/routes.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_vaaaswcf\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 2686,
+      "elapsed_s": 1.6683838367462158
+    },
+    {
+      "input": "FirstPass/runs/1144_Multiple/partial.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_kqp23q89\\partial.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": false,
+      "routed": 977,
+      "lifts": 2512,
+      "elapsed_s": 1.5977141857147217
+    },
+    {
+      "input": "FirstPass/runs/1144_OneExcursion/partial.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_4vncvpln\\partial.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": false,
+      "routed": 672,
+      "lifts": 928,
+      "elapsed_s": 0.9683799743652344
+    },
+    {
+      "input": "FirstPass/runs/261_Multiple/partial.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_twuhxt0t\\partial.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": false,
+      "routed": 980,
+      "lifts": 2487,
+      "elapsed_s": 1.5739998817443848
+    },
+    {
+      "input": "FirstPass/runs/261_OneExcursion/partial.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_esus8n5y\\partial.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": false,
+      "routed": 694,
+      "lifts": 972,
+      "elapsed_s": 1.008866786956787
+    },
+    {
+      "input": "FirstPass/runs/8854_Multiple/partial.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_emw872dl\\partial.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": false,
+      "routed": 984,
+      "lifts": 2509,
+      "elapsed_s": 1.6395444869995117
+    },
+    {
+      "input": "FirstPass/runs/8854_OneExcursion/partial.json",
+      "script": "P0/check.py",
+      "script_hash": "daca5dc9254771c4833ddf252d3b80be019b06f1645ed30432bb95298421ba4c",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_wnm74a0_\\partial.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": false,
+      "routed": 677,
+      "lifts": 938,
+      "elapsed_s": 1.0540225505828857
+    },
+    {
+      "input": "Warm/runs/20261104_XYZF/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_8aluntdo\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5918,
+      "elapsed_s": 1.28749418258667
+    },
+    {
+      "input": "Warm/runs/20261104_XYZU/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_2w9gg6ew\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5206,
+      "elapsed_s": 1.2519919872283936
+    },
+    {
+      "input": "Warm/runs/20261104_ZF/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_y0vj9eze\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5918,
+      "elapsed_s": 1.25508451461792
+    },
+    {
+      "input": "Warm/runs/20261104_ZU/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_fcpk2zjf\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5219,
+      "elapsed_s": 1.2602903842926025
+    },
+    {
+      "input": "Warm/runs/20261116_XYZF/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_lx4jw_s8\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5887,
+      "elapsed_s": 1.289715051651001
+    },
+    {
+      "input": "Warm/runs/20261116_XYZU/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_d_i2abq9\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5192,
+      "elapsed_s": 1.2003157138824463
+    },
+    {
+      "input": "Warm/runs/20261116_ZF/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_3ss0f_n_\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5897,
+      "elapsed_s": 1.2602133750915527
+    },
+    {
+      "input": "Warm/runs/20261116_ZU/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_8_u0z917\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5205,
+      "elapsed_s": 1.2384710311889648
+    },
+    {
+      "input": "Warm/runs/20261130_XYZF/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_tu7g62d0\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5884,
+      "elapsed_s": 1.243619680404663
+    },
+    {
+      "input": "Warm/runs/20261130_XYZU/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_gi1io_3p\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5183,
+      "elapsed_s": 1.216916799545288
+    },
+    {
+      "input": "Warm/runs/20261130_ZF/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_pjydf52o\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5895,
+      "elapsed_s": 1.2490856647491455
+    },
+    {
+      "input": "Warm/runs/20261130_ZU/routes.json",
+      "script": "Warm/warmcheck.py",
+      "script_hash": "3f5c3601a5edcfd8ce8576713344623ec2ac35169ed8df69a6b719065b8db998",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Warm\\warmcheck.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_4ejsshaz\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 1024,
+      "lifts": 5204,
+      "elapsed_s": 1.2205989360809326
+    },
+    {
+      "input": "Transfer/cold_v2/H20_s1144/routes.json",
+      "script": "Transfer/router_v2/check.py",
+      "script_hash": "45550e56dc403b6f4d84868c04af8f17df97f1e50bf921f44ad2d8f7110428d7",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Transfer\\router_v2\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_tflmyrd4\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 512,
+      "lifts": 1441,
+      "elapsed_s": 0.8030424118041992
+    },
+    {
+      "input": "Transfer/cold_v2/H20_s261/routes.json",
+      "script": "Transfer/router_v2/check.py",
+      "script_hash": "45550e56dc403b6f4d84868c04af8f17df97f1e50bf921f44ad2d8f7110428d7",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Transfer\\router_v2\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_0ymcsdwh\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 512,
+      "lifts": 1449,
+      "elapsed_s": 0.724726676940918
+    },
+    {
+      "input": "Transfer/cold_v2/H20_s8854/routes.json",
+      "script": "Transfer/router_v2/check.py",
+      "script_hash": "45550e56dc403b6f4d84868c04af8f17df97f1e50bf921f44ad2d8f7110428d7",
+      "command": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Transfer\\router_v2\\check.py",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\scratch\\oe_geometry_1323o_mb\\routes.json",
+        "20"
+      ],
+      "checks": {
+        "geometry_sha": true,
+        "all_fields": true,
+        "clearance": true,
+        "zero": true,
+        "bounds": true,
+        "correct_status": true,
+        "per_channel": true
+      },
+      "ok": true,
+      "complete": true,
+      "routed": 512,
+      "lifts": 1442,
+      "elapsed_s": 0.7231109142303467
+    }
+  ],
+  "ok": 38
+}

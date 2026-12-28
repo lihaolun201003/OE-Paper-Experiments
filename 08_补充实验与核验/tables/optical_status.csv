@@ -1,0 +1,347 @@
+﻿family,stage,solver,state,process,n,source
+Native I–IV,1,BeamPROP,failure,,4,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,1,BeamPROP,interrupted,,3,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,1,BeamPROP,success,,179,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,1,FemSIM,failure,,5,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,1,FemSIM,success,,61,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,1,FullWAVE,failure,,1,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,1,FullWAVE,success,,30,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,2,BeamPROP,success,,208,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,2,FullWAVE,interrupted,,4,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,2,FullWAVE,success,,19,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,3,BeamPROP,interrupted,,5,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,3,BeamPROP,success,,511,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,3,FullWAVE,failure,,4,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,3,FullWAVE,interrupted,,6,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,3,FullWAVE,success,,52,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,4,BeamPROP,success,,20,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native I–IV,4,FullWAVE,success,,18,GH1217/experiments/RSoft_FINAL/evidence/native_run_ledger.csv
+Native V,B,BeamPROP,usable,,31,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,D,FemSIM,usable,,45,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,E,BeamPROP,interrupted_receipt_after_native_completion,,1,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,E,BeamPROP,superseded_or_failed_scientific_gate,,3,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,E,BeamPROP,usable,,17,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,F,BeamPROP,usable,,6,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,G,FullWAVE,usable,,18,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,H,BeamPROP,usable,,42,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,H,FullWAVE,usable,,39,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,I,BeamPROP,usable,,22,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,I,FullWAVE,usable,,37,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,J,BeamPROP,usable,,104,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,J,BeamPROP,usable_requalified,,4,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,K,BeamPROP,usable,,81,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,L,BeamPROP,usable,,10,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,L,FemSIM,failed,,1,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,L,FemSIM,usable,,25,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,L,FemSIM,usable_requalified,,2,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Native V,P,FemSIM,usable,,96,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/archive/native_attempt_index.csv
+Angle controls,P0,FullWAVE,INTERRUPTED,,1,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Angle controls,P0,FullWAVE,native_failed_or_interrupted,,4,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Angle controls,P0,FullWAVE,success,,78,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Angle controls,P1,FullWAVE,native_failed_or_interrupted,,2,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Angle controls,P1,FullWAVE,success,,102,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Angle controls,P2,BeamPROP,failed,,4,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Angle controls,P2,BeamPROP,success,,411,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Angle controls,P3,FullWAVE,success,,2,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/evidence/native_attempts.csv
+Spatial v3,beam,BeamPROP,interrupted,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,beam,BeamPROP,pre_gate_or_method_control,,447,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,beam,BeamPROP,rechecked_vector_payload,,3,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,beam_mode,BeamPROP,completed_check_result_table,,650,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,beat_control,BeamPROP,completed_check_result_table,,6,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,bpm_align,BeamPROP,completed_check_result_table,,5,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,bpm_cross,BeamPROP,pre_gate_or_method_control,,102,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,bpm_logic,BeamPROP,completed_check_result_table,,63,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,bpm_low,BeamPROP,alignment_rejected,,2,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,bpm_low,BeamPROP,curved_or_control_check_result_table,,39,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,bpm_verified,BeamPROP,completed_check_result_table,,194,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,builtin_test,BeamPROP,completed_check_result_table,,10,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,builtin_test,BeamPROP,index_control,,9,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,checks,BeamPROP,interrupted,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,checks,BeamPROP,method_control,,6,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,diagnostic,BeamPROP,solver_timeout,,3,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,escape,BeamPROP,completed_check_result_table,,15,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,event_mirror,BeamPROP,completed_check_result_table,,16,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,exit_control,BeamPROP,completed_check_result_table,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,exposure_checks,BeamPROP,completed_check_result_table,,11,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,exposure_checks,BeamPROP,index_control,,11,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,extremes,BeamPROP,completed_check_result_table,,3,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,facet,BeamPROP,completed_check_result_table,,14,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fem_cli,FemSIM,completed_check_result_table,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fem_cli,FemSIM,failed_exit_payload_diagnostic,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fem_control,FemSIM,failed_exit_payload_diagnostic,,4,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fem_ok,FemSIM,completed_check_result_table,,7,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fem_precision,FemSIM,failed_exit_payload_diagnostic,,6,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fem_sites,FemSIM,completed_check_result_table,,6,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fixed_probe,BeamPROP,completed_check_result_table,,8,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fraction_probe,BeamPROP,completed_check_result_table,,16,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,fw_check,FullWAVE,completed_check_result_table,,22,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,joint_index,BeamPROP,completed_check_result_table,,22,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,joint_index,BeamPROP,index_control,,61,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,junction_native,BeamPROP,completed_check_result_table,,48,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,junction_native,BeamPROP,index_control,,16,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,lab,BeamPROP,completed_check_result_table,,27,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,lab_checks,BeamPROP,completed_check_result_table,,19,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,lab_timing,BeamPROP,completed_check_result_table,,4,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,launch_verify,BeamPROP,method_control,,11,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,launch_verify,BeamPROP,solver_error,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,matched_history,BeamPROP,completed_check_result_table,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,metric_test,BeamPROP,completed_check_result_table,,6,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,metric_test,BeamPROP,index_control,,58,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,oriented,BeamPROP,completed_check_result_table,,6,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,probe,BeamPROP,solver_timeout,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,slices,BeamPROP,method_control,,16,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,speed,BeamPROP,method_control,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,swapped_ports,BeamPROP,completed_check_result_table,,12,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,vertical_index,BeamPROP,index_control,,52,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,vertical_peak,BeamPROP,completed_check_result_table,,12,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_1778,BeamPROP,completed_check_result_table,,8,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_1778,BeamPROP,index_control,,88,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_arc,BeamPROP,completed_check_result_table,,66,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_arc,BeamPROP,index_control,,66,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_arc,BeamPROP,index_rejected,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_counter,BeamPROP,completed_check_result_table,,4,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_counter,BeamPROP,index_control,,4,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_history,BeamPROP,completed_check_result_table,,30,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_history,BeamPROP,index_control,,22,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_native,BeamPROP,pre_gate_or_method_control,,14,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_native,FemSIM,failed_exit_payload_diagnostic,,7,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_normal,BeamPROP,completed_check_result_table,,30,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_normal,BeamPROP,index_control,,26,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_turnpair,BeamPROP,completed_check_result_table,,8,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_turnpair,BeamPROP,failed_gate,,1,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xt_turnpair,BeamPROP,index_control,,72,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xyz,BeamPROP,completed_check_result_table,,19,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+Spatial v3,xyz,BeamPROP,index_control,,60,GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/native_simulation_ledger.csv
+GPU 2026 native,01_GPU_BENCHMARK,BeamPROP,COMPLETED,COMPLETED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,01_GPU_BENCHMARK,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,115,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,01_GPU_BENCHMARK,FullWAVE,UNCONVERGED,COMPLETED,20,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,02_POWER_NORMALIZATION,FullWAVE,COMPLETED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,02_POWER_NORMALIZATION,FullWAVE,CONVERGED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,02_POWER_NORMALIZATION,FullWAVE,FAILED,FAILED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,02_POWER_NORMALIZATION,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,109,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,02_POWER_NORMALIZATION,FullWAVE,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,02_POWER_NORMALIZATION,FullWAVE,UNCONVERGED,COMPLETED,21,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,02_POWER_NORMALIZATION,FullWAVE,UNRESOLVED,COMPLETED,9,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,03_DIRECTIONAL_CROSSTALK,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,85,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,03_DIRECTIONAL_CROSSTALK,FullWAVE,UNCONVERGED,COMPLETED,90,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,BeamPROP,COMPLETED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,62,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,BeamPROP,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,BeamPROP,UNRESOLVED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,FemSIM,FAILED,FAILED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,FemSIM,PARTIALLY_VALIDATED,COMPLETED,40,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,FemSIM,UNRESOLVED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,FullWAVE,FAILED,FAILED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,04_INTERLAYER_COUPLING,FullWAVE,UNRESOLVED,COMPLETED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,05_REAL_3D_PROXIMITY,BeamPROP,COMPLETED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,05_REAL_3D_PROXIMITY,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,58,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,05_REAL_3D_PROXIMITY,BeamPROP,UNRESOLVED,COMPLETED,8,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,06_SPATIAL_BEND_CONVERGENCE,BeamPROP,COMPLETED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,06_SPATIAL_BEND_CONVERGENCE,BeamPROP,CONVERGED,COMPLETED,8,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,06_SPATIAL_BEND_CONVERGENCE,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,91,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,06_SPATIAL_BEND_CONVERGENCE,BeamPROP,PAUSED,PAUSED,8,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,06_SPATIAL_BEND_CONVERGENCE,BeamPROP,UNCONVERGED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,07_COMPLETE_ROUTE_PROPAGATION,BeamPROP,COMPLETED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,07_COMPLETE_ROUTE_PROPAGATION,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,105,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,07_COMPLETE_ROUTE_PROPAGATION,BeamPROP,PAUSED,PAUSED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,08_CROSSING_ANGLE_RESEARCH,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,22,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,08_CROSSING_ANGLE_RESEARCH,BeamPROP,UNRESOLVED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,08_CROSSING_ANGLE_RESEARCH,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,37,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,08_CROSSING_ANGLE_RESEARCH,FullWAVE,UNCONVERGED,COMPLETED,14,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,08_CROSSING_ANGLE_RESEARCH,FullWAVE,UNRESOLVED,COMPLETED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,09_MULTIPLE_CROSSINGS,BeamPROP,COMPLETED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,09_MULTIPLE_CROSSINGS,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,71,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,09_MULTIPLE_CROSSINGS,BeamPROP,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,09_MULTIPLE_CROSSINGS,BeamPROP,UNCONVERGED,COMPLETED,42,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,11_BOARD_EVALUATION,BeamPROP,COMPLETED,COMPLETED,23,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,11_BOARD_EVALUATION,BeamPROP,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+GPU 2026 native,11_BOARD_EVALUATION,FemSIM,COMPLETED,COMPLETED,10,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/NATIVE_SIMULATION_LEDGER.csv
+Phase V log (overlap),B,event,cached,,8,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),B,event,case_completed,,107,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),B,event,completed,,54,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),B,event,started,,54,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),C,event,cached,,48,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),C,event,completed,,28,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),C,event,started,,30,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),D,event,cached,,68,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),D,event,complete,,45,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),D,event,started,,45,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),E,event,cached,,25,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),E,event,completed,,20,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),E,event,scalar_completed,,13,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),E,event,scalar_started,,13,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),E,event,started,,21,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),F,event,completed,,6,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),F,event,started,,6,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),G,event,cache_hit,,1,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),G,event,completed,,18,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),G,event,started,,18,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),H,event,cache_hit,,45,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),H,event,completed,,81,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),H,event,started,,81,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),I,event,completed,,59,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),I,event,started,,59,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),I,event,verified,,1,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),J,event,cache_hit,,30,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),J,event,completed,,104,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),J,event,failed,,4,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),J,event,started,,108,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),K,event,cache_hit,,18,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),K,event,completed,,81,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),K,event,geometry_withheld,,1,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),K,event,started,,81,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),L,event,completed,,10,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),L,event,failed,,3,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),L,event,started,,38,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),L,event,verified_output_post_exit_exception,,25,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),O,event,cache_hit,,4,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),O,event,completed,,9,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Phase V log (overlap),O,event,started,,8,GH1217/experiments/RSoft_OPTICAL_VALIDATION_PHASE5/execution_index.csv
+Angle schedule (overlap),P0,FullWAVE,accepted_matched,,28,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P0,FullWAVE,cancelled_scope,,4,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P0,FullWAVE,rejected_incident_overlap,,8,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P1,FullWAVE,optional_future_unverified_not_run_this_round,,2,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P1,FullWAVE,retained_verified,,71,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P1,FullWAVE,routine_cancelled_at_closeout,,84,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P1,FullWAVE,superseded_unlaunched,,288,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P2,BeamPROP,observed_paired_native,,243,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P3,FullWAVE,closed_unrun,,342,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P3,FullWAVE,native_complete_joint_screen_failed,,1,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P3,FullWAVE,strict_reuse,,28,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P4,BeamPROP/FullWAVE,archive_comparison_only,,7,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P4,FullWAVE,cancelled_no_dispatch,,96,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P4,FullWAVE,recommendation_only,,1,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P5,BeamPROP/FullWAVE,closed_evidence_and_hypotheses,,1,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P6,BeamPROP,candidate,,2,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+Angle schedule (overlap),P6,FullWAVE,candidate,,4,GH1217/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),00_HISTORICAL_AUDIT,BeamPROP,NOT_STARTED,NOT_STARTED,169,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),00_HISTORICAL_AUDIT,FullWAVE,NOT_STARTED,NOT_STARTED,14,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),00_HISTORICAL_AUDIT,Independent,NOT_STARTED,NOT_STARTED,158,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),00_HISTORICAL_AUDIT,Independent,PARTIALLY_VALIDATED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),00_HISTORICAL_AUDIT,Post,NOT_STARTED,NOT_STARTED,106,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),01_GPU_BENCHMARK,BeamPROP,COMPLETED,COMPLETED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),01_GPU_BENCHMARK,FullWAVE,NOT_STARTED,NOT_STARTED,45,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),01_GPU_BENCHMARK,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,115,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),01_GPU_BENCHMARK,FullWAVE,UNCONVERGED,COMPLETED,20,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),01_GPU_BENCHMARK,Independent,NOT_STARTED,NOT_STARTED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),01_GPU_BENCHMARK,Independent,PARTIALLY_VALIDATED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,COMPLETED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,CONVERGED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,FAILED,FAILED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,NOT_STARTED,NOT_STARTED,87,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,109,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,UNCONVERGED,COMPLETED,21,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),02_POWER_NORMALIZATION,FullWAVE,UNRESOLVED,COMPLETED,9,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),03_DIRECTIONAL_CROSSTALK,FullWAVE,BLOCKED,BLOCKED,68,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),03_DIRECTIONAL_CROSSTALK,FullWAVE,NOT_STARTED,NOT_STARTED,312,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),03_DIRECTIONAL_CROSSTALK,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,85,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),03_DIRECTIONAL_CROSSTALK,FullWAVE,UNCONVERGED,COMPLETED,90,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),03_DIRECTIONAL_CROSSTALK,Independent,COMPLETED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,BeamPROP,COMPLETED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,BeamPROP,NOT_STARTED,NOT_STARTED,90,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,62,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,BeamPROP,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,BeamPROP,UNRESOLVED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FemSIM,FAILED,FAILED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FemSIM,NOT_STARTED,NOT_STARTED,23,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FemSIM,PARTIALLY_VALIDATED,COMPLETED,40,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FemSIM,UNRESOLVED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FullWAVE,BLOCKED,BLOCKED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FullWAVE,FAILED,FAILED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FullWAVE,NOT_STARTED,NOT_STARTED,58,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,FullWAVE,UNRESOLVED,COMPLETED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,Independent,COMPLETED,COMPLETED,5,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,Independent,CONVERGED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,Independent,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),04_INTERLAYER_COUPLING,Independent,PARTIALLY_VALIDATED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,BeamPROP,COMPLETED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,BeamPROP,NOT_STARTED,NOT_STARTED,163,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,58,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,BeamPROP,UNRESOLVED,COMPLETED,8,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,Independent,CONVERGED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,Independent,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,Independent,NOT_STARTED,NOT_STARTED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,Independent,PARTIALLY_VALIDATED,COMPLETED,37,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,Independent,UNRESOLVED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,Post,COMPLETED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),05_REAL_3D_PROXIMITY,Post,NOT_STARTED,NOT_STARTED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,BeamPROP,BLOCKED,BLOCKED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,BeamPROP,COMPLETED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,BeamPROP,CONVERGED,COMPLETED,8,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,BeamPROP,NOT_STARTED,NOT_STARTED,813,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,91,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,BeamPROP,PAUSED,PAUSED,8,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,BeamPROP,UNCONVERGED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,FemSIM,NOT_STARTED,NOT_STARTED,5,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,Independent,NOT_STARTED,NOT_STARTED,781,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,Independent,PARTIALLY_VALIDATED,COMPLETED,452,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,Post,COMPLETED,COMPLETED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,Post,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,Post,NOT_STARTED,NOT_STARTED,8,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),06_SPATIAL_BEND_CONVERGENCE,Post,PARTIALLY_VALIDATED,COMPLETED,22,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,BeamPROP,COMPLETED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,BeamPROP,NOT_STARTED,NOT_STARTED,415,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,105,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,BeamPROP,PAUSED,PAUSED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,FemSIM,NOT_STARTED,NOT_STARTED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,Independent,FAILED,FAILED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,Independent,NOT_STARTED,NOT_STARTED,62,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,Independent,PARTIALLY_VALIDATED,COMPLETED,28,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,Post,COMPLETED,COMPLETED,17,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,Post,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),07_COMPLETE_ROUTE_PROPAGATION,Post,NOT_STARTED,NOT_STARTED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,BeamPROP,NOT_STARTED,NOT_STARTED,264,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,22,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,BeamPROP,UNRESOLVED,COMPLETED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,FullWAVE,NOT_STARTED,NOT_STARTED,1244,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,FullWAVE,PARTIALLY_VALIDATED,COMPLETED,37,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,FullWAVE,UNCONVERGED,COMPLETED,14,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,FullWAVE,UNRESOLVED,COMPLETED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,Post,NOT_STARTED,NOT_STARTED,65,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,Post,PARTIALLY_VALIDATED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,Post,UNCONVERGED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),08_CROSSING_ANGLE_RESEARCH,Post,UNRESOLVED,COMPLETED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,BeamPROP,COMPLETED,COMPLETED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,BeamPROP,NOT_STARTED,NOT_STARTED,299,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,BeamPROP,PARTIALLY_VALIDATED,COMPLETED,71,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,BeamPROP,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,BeamPROP,UNCONVERGED,COMPLETED,42,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Independent,COMPLETED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Independent,NOT_STARTED,NOT_STARTED,19,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Independent,PARTIALLY_VALIDATED,COMPLETED,46,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Independent,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Post,COMPLETED,COMPLETED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Post,NOT_STARTED,NOT_STARTED,113,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Post,PARTIALLY_VALIDATED,COMPLETED,17,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),09_MULTIPLE_CROSSINGS,Post,UNCONVERGED,COMPLETED,14,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,BeamPROP,COMPLETED,COMPLETED,23,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,BeamPROP,NOT_STARTED,NOT_STARTED,164,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,BeamPROP,PAUSED,PAUSED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,FemSIM,COMPLETED,COMPLETED,10,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,FemSIM,NOT_STARTED,NOT_STARTED,12,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,Independent,COMPLETED,COMPLETED,276,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,Independent,NOT_STARTED,NOT_STARTED,104,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,Independent,PAUSED,PAUSED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,Post,COMPLETED,COMPLETED,161,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,Post,FAILED,FAILED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),11_BOARD_EVALUATION,Post,NOT_STARTED,NOT_STARTED,98,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),16_RAW_EVIDENCE,Independent,FAILED,FAILED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),16_RAW_EVIDENCE,Post,FAILED,FAILED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),17_AUTOMATION,Post,COMPLETED,COMPLETED,892,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),17_AUTOMATION,Post,FAILED,FAILED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 schedule (overlap),17_AUTOMATION,Post,NOT_STARTED,NOT_STARTED,9,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv
+2026 failures (subset),02_POWER_NORMALIZATION,FullWAVE,FAILED,FAILED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),04_INTERLAYER_COUPLING,FemSIM,FAILED,FAILED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),04_INTERLAYER_COUPLING,FullWAVE,FAILED,FAILED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),04_INTERLAYER_COUPLING,Independent,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),05_REAL_3D_PROXIMITY,Independent,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),06_SPATIAL_BEND_CONVERGENCE,Post,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),07_COMPLETE_ROUTE_PROPAGATION,Independent,FAILED,FAILED,2,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),07_COMPLETE_ROUTE_PROPAGATION,Post,FAILED,FAILED,1,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),11_BOARD_EVALUATION,Post,FAILED,FAILED,4,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),16_RAW_EVIDENCE,Independent,FAILED,FAILED,3,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),16_RAW_EVIDENCE,Post,FAILED,FAILED,7,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv
+2026 failures (subset),17_AUTOMATION,Post,FAILED,FAILED,6,ROOT/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/FAILED_CASES.csv

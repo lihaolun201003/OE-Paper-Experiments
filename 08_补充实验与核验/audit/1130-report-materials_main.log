@@ -1,0 +1,40 @@
+8c753955674958172792ae50ba9fdd66ea056739	2026-11-29	Audit R15 radiation and mode conversion in 1024-channel waveguides
+dbac22898ed4fda1a3c98b8621c0be3508dbfa60	2026-11-29	Plot 1024-channel waveguide propagation loss
+dbc45238c647e4bda6661352e5e6885dc30294fa	2026-11-29	Audit engineering feasibility of the two 1024-channel layouts
+c4d7f45aab5cc0d7b9c15506a94359bf4e6a27c8	2026-11-23	Add OPCB research presentation
+d3d419b18850c757854195671e1020fe17dc247c	2026-11-23	Rewrite report materials README and repair navigation
+efef2403fc0052ad583830c79a34b3190c49c90c	2026-11-23	Update 32×32 and 1024-channel research materials
+65af0faecb62cf1f057a9a509f5c58f100843c35	2026-11-21	G7 report: fix arm counts and directory listing
+e51b27d0b95a93ea3371208eb00372afc78f8512	2026-11-21	G7 report: record the data/algorithm commit hash in G7_REPORT.md
+4cf5b3e71268255edc33f7cd74099c5075204ccd	2026-11-21	G7: fixed-layer MultiArc crossing minimization on the G6 solution
+b2b5ff1b1be4abe71b6dcb59aabeee28f8d04412	2026-11-20	G5 round 3: refresh the batch test matrix against the final geometry (10/10)
+bdc6af0e6311db22647ca83c9af234b549d5e4e8	2026-11-20	G6: per-layer geometry figure + refreshed code snapshot (plots.fig_per_layer_geometry)
+beb8a163d1c8567b896961cfedb82555a2b76f8b	2026-11-20	G6: angle-aware MultiArc simulated annealing for 1024-channel 20-height waveguide routing
+1582a9bdb8a48d165f25097858e4e4c8881ca183	2026-11-20	G6: angle-aware MultiArc simulated annealing for 1024-channel 20-height waveguide routing
+51f88ac16af1c9f0d0c2271ced6887a0c172838e	2026-11-20	G5 round 3: atomic batch relocation + CP-SAT joint layer assignment, 71 -> 51 sub-45 deg
+7861cfed3ceb85a4271907c8b0510b16ae45bce6	2026-11-20	G5 round 2b: best-effort layer placement, 88 -> 71 sub-45 deg
+57d83e4ff45389cfe7c0ada8e5e5c5e95055d526	2026-11-20	G5 round 2: co-planarity conflict graph + 3D-aware re-layering, 134 -> 88 sub-45 deg
+69b32c35709f8f382c468c1eecac0a996c323009	2026-11-20	G5: fix crossing_stats max_route_crossings, disambiguate the two routes hashes, fold the CTP-2.0 interpretation caveat into the report
+7ea0b633b76bd57ab8baad841b32b4407a11ebd6	2026-11-20	G5: drop scratch rehearsal directories from the manifest
+21c36299bf0da3d3f39462ac14a5f5608083c365	2026-11-20	G5: figures, search curves and final report
+61470ab3a3a123a742ccb436e37d4bc87e1a5dd7	2026-11-20	G5: 45 deg minimum crossing-angle constraint on the 1024-channel 20-height layout
+c6c1f45ff3fd2ae65e14cf47ce3e4043e858e488	2026-11-19	CTP-2.0: final independent-FDTD validation section (self-check, convergence, 3-D feasibility)
+0a8e99afce05191e341b6273c510b20828b16f8b	2026-11-19	CTP-2.0: final report number sync
+73972111e702c13a72d5afab91b4844927e6646f	2026-11-19	CTP-2.0: fold in the independent FDTD anchors up to 45 deg and finalise the model
+d436985d3093d159b924b6cc302036510d367768	2026-11-19	CTP-2.0: clearer crossing figures (FDTD anchors, calibrated nominal band) + fullwave report
+b5953c756ce71790da0ec1d7e8726b44d4f206d5	2026-11-19	CTP-2.0: literature-grounded, multi-method validated full-board crosstalk re-analysis
+a0f9ca8796677c1d3c6af438f0abdcb344a8fdef	2026-11-19	Add 1024-channel full-board crosstalk prediction (CTP-1.0) for 20H/1283
+00f19521eb4241108e2ff82344c1f3c0e76571af	2026-11-19	Add ten editable patent figures for 3D waveguide routing
+e9025598810e3e224724e38cbcd66f105f10643e	2026-11-18	Fit Figure 11 proportionally on portrait A4
+9fe28226e735f795e9f2ca3e276fa2d4fac244a5	2026-11-18	Append L6 ON/OFF comparison as Figure 11 in patent drawings
+f1f0a7ab90a6a4223fac6c35987c57d572661490	2026-11-18	Add Chinese patent-style L6 ON/OFF comparison figure (300 dpi PNG + SVG)
+c01d1db97512cf76ec7be410ec67867d52c6461f	2026-11-18	Add 20H G4 multi-arc ablation: original ON/OFF + strict common-start FINAL + per-patent-structure contribution (27 runs, independent validation)
+0e5ddddd237f47146aebc54d33c2e18d84002892	2026-11-18	Add 20-height cold-start rebuild (1024ch): from-scratch annealing -> D56 multi-arc -> Native-3D A-F -> G1/G2/G3 -> G4 a-d + chain
+04d3618bc82a8f47401e67420618d9f67520c15d	2026-11-17	Add G4 code-recovery audit (1185 baseline): trusted-snapshot diff, chain provenance, independent re-validation, byte-identical reproduction probes
+b9249f8c8552a8c395cbc69a36b9db97bfdf4f29	2026-11-17	Add G4 multi-arc ablation FINAL (1024ch): strict common-start, equal candidate-evaluation budget, 3 seeds, independent validation
+5bab9681c8e7b44c62d8307e49721ed021a295ca	2026-11-16	添加 32×32 光互连调研与汇报材料导航
+7f7b815064d3ad453b63ac0e612065a17cef605d	2026-11-16	Polish combined-arc waveguide routing patent
+dbe4f1d867ee0d7e80421dfa006988af6a445583	2026-11-16	Add combined circular-arc waveguide routing patent draft
+34e7fddbac94147d0573868b13d810837a2af038	2026-11-16	Add G4 multi-arc ablation (1024ch): audit, NoMultiArc arm, ON control arm, 21-layer figures, 3D overview, report, MANIFEST
+466f6525586dec7b4969d02506755208ade3ad4c	2026-11-16	Add rewritten 3D waveguide routing patent draft
+ae4b8e127f58ef75fe88e3f05d9665bc046b1c19	2026-11-16	Add patent application and multi-arc review materials

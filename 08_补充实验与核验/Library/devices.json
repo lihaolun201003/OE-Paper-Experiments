@@ -1,0 +1,24 @@
+{
+  "inputs": {
+    "devices.csv.gz": {
+      "original": "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/device_library.csv.gz",
+      "sha256": "584c1418954d756842a944e827a8e3da24f4f9d88a1b0a54b0ddcb6b9004176f"
+    },
+    "recipes.csv.gz": {
+      "original": "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/recipes.csv.gz",
+      "sha256": "16b5acd7eb00415545024c85b1230dddc8fd94b51434d51bc550b8b3af2a4695"
+    },
+    "planar.csv": {
+      "original": "GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/01_geometry_extraction/planar_domains.csv",
+      "sha256": "5897422a16c78edc9da0f43423ce58d7dc9649a7b64a87bdd79651f0c2e79e9a"
+    }
+  },
+  "archive": "3bbeccb3db1f5e47c8fdaefd48ded6ce224a65230be1f605bbf44324a007c3ca",
+  "script": "0db503670c5940ef4b08176308fc6177daeaf9be21d902cb10feccbf51213ee2",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/pack_devices.py"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project"
+}

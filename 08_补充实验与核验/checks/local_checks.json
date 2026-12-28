@@ -1,0 +1,13 @@
+{
+  "name": "local_checks",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "local_checks.py"
+  ],
+  "sha256": "eb8011a7b63c946fb49a865cecd91a1aed4f34e5fe254d4456d46e3ce9eaa306",
+  "started": "2026-12-28T06:59:46.001692+00:00",
+  "elapsed_s": 0.984,
+  "rc": 0
+}

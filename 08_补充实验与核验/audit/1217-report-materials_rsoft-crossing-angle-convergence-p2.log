@@ -1,0 +1,17 @@
+db049187d471e78d94a993780cc4e890180a6260	2026-12-04	Complete and verify all 178 BeamPROP P2 controls
+3fae4f5dc18778ebb5ee8bfa9850df3e07576437	2026-12-04	Record P0 handback and final P2 resume state
+ef264df808753a6b479a26fc5a42a2276dba7296	2026-12-04	Archive 177 matched P2 controls and the measured resource interruption
+d7d527c6f792d60648a638c1179b82c9ee2aaf06	2026-12-04	Archive all 1-degree one-factor numerical controls
+afccfc0dda03b38da369102c4ee8180170efc52c	2026-12-03	Archive the 1-degree fixed-step grid series and resource pause
+bb191f2bdceea4216eccf6d854ae8a5c73f5fed3	2026-12-03	Archive finest matched 1-degree BeamPROP pair
+1a687268d6321a528b496a58aae7e418c37d4f29	2026-12-03	Archive measured 1-degree transverse mesh sensitivity
+21d30fd75be4af73288f0de9c778f59e4e25c14d	2026-12-03	Archive complete 5-degree BeamPROP control matrix
+347ac8d9664dd55633bba35a67ce3240ef11c509	2026-12-03	Archive completed 20- and 30-degree BeamPROP control matrices
+fd271eb81d0400b2029fd470239a4c0cd3e4b6b1	2026-12-03	Archive complete 10-degree and small-angle BeamPROP controls
+ca59c0559d7462f2abb31f80cb7975f6228c915c	2026-12-03	Archive completed 7.5-degree controls and all peak angle follow-ups
+32757c566a8ccb7610e7f99d6491465868c9793e	2026-12-03	Archive completed 40-degree BeamPROP numerical controls
+c9f952d37c6d1297d429ea1d102fa7064842d4a0	2026-12-03	Validate BeamPROP peak sensitivity and add small-angle checkpoints
+d6fcb1ef38d0c965b84efd89261286c927da94ba	2026-12-03	Archive all 55 validated BeamPROP baseline angles and peak follow-up
+555c449f7668c30ed53356eceed1d237a7d14fd5	2026-12-03	Add isolated resumable BeamPROP P2 workflow
+922eb87d3aa174afe2ff72b4132c88d77dbf3cf3	2026-12-02	Add validated Chapter 2 thesis figures
+59e30412fbfdf730a8437e83feb40879c1111c1c	2026-12-02	Finalize RSoft optical database and 1024-channel research archive

@@ -1,0 +1,311 @@
+{
+ "schema": "nonc4_experiment_c_v1",
+ "experiment": "C",
+ "routed": 656,
+ "input": 1024,
+ "failed": 368,
+ "seconds": 48.18,
+ "per_plane": [
+  {
+   "plane_id": 2,
+   "label": "L2",
+   "z_mm": -0.325,
+   "kind": "body",
+   "assigned": 64,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 3,
+   "label": "L3",
+   "z_mm": -0.275,
+   "kind": "body",
+   "assigned": 64,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 4,
+   "label": "L4",
+   "z_mm": -0.225,
+   "kind": "body",
+   "assigned": 64,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 5,
+   "label": "L5",
+   "z_mm": -0.175,
+   "kind": "body",
+   "assigned": 64,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 6,
+   "label": "L6",
+   "z_mm": -0.125,
+   "kind": "body",
+   "assigned": 67,
+   "routed": 67,
+   "failed": 0,
+   "seconds": 0.224,
+   "families": {
+    "OPP_Z": 18,
+    "OPP_SHORT_S": 41,
+    "OPP_STRAIGHT": 8
+   },
+   "crossings_router": null,
+   "input": 67
+  },
+  {
+   "plane_id": 7,
+   "label": "L7",
+   "z_mm": -0.075,
+   "kind": "body",
+   "assigned": 61,
+   "routed": 61,
+   "failed": 0,
+   "seconds": 0.217,
+   "families": {
+    "OPP_Z": 22,
+    "OPP_SHORT_S": 31,
+    "OPP_STRAIGHT": 8
+   },
+   "crossings_router": null,
+   "input": 61
+  },
+  {
+   "plane_id": 20,
+   "label": "L20",
+   "z_mm": -0.025,
+   "kind": "body",
+   "assigned": 45,
+   "routed": 45,
+   "failed": 0,
+   "seconds": 0.118,
+   "families": {
+    "OPP_Z": 12,
+    "OPP_SHORT_S": 27,
+    "OPP_STRAIGHT": 6
+   },
+   "crossings_router": null,
+   "input": 45
+  },
+  {
+   "plane_id": 1001,
+   "label": "Z1_INTERFACE",
+   "z_mm": 0.025,
+   "kind": "interface_body",
+   "assigned": 41,
+   "routed": 41,
+   "failed": 0,
+   "seconds": 0.126,
+   "families": {
+    "OPP_Z": 16,
+    "OPP_SHORT_S": 18,
+    "OPP_STRAIGHT": 7
+   },
+   "crossings_router": null,
+   "input": 41
+  },
+  {
+   "plane_id": 8,
+   "label": "L8",
+   "z_mm": 0.075,
+   "kind": "body",
+   "assigned": 42,
+   "routed": 42,
+   "failed": 0,
+   "seconds": 0.529,
+   "families": {
+    "OPP_Z": 13,
+    "OPP_S_Z": 2,
+    "OPP_SHORT_S": 26,
+    "OPP_DETOUR_BACK": 1,
+    "OPP_STRAIGHT": 2,
+    "OPP_S2_SPLIT": 1
+   },
+   "crossings_router": null,
+   "input": 42
+  },
+  {
+   "plane_id": 9,
+   "label": "L9",
+   "z_mm": 0.125,
+   "kind": "body",
+   "assigned": 52,
+   "routed": 52,
+   "failed": 0,
+   "seconds": 0.216,
+   "families": {
+    "ADJ_L": 49,
+    "ADJ_Z_TURN": 1,
+    "ADJ_TURN_SHIFT": 2,
+    "ADJ_UP_LOOP": 1
+   },
+   "crossings_router": null,
+   "input": 52
+  },
+  {
+   "plane_id": 10,
+   "label": "L10",
+   "z_mm": 0.175,
+   "kind": "body",
+   "assigned": 16,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 11,
+   "label": "L11",
+   "z_mm": 0.225,
+   "kind": "body",
+   "assigned": 16,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 12,
+   "label": "L12",
+   "z_mm": 0.275,
+   "kind": "body",
+   "assigned": 40,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 13,
+   "label": "L13",
+   "z_mm": 0.325,
+   "kind": "body",
+   "assigned": 40,
+   "routed": 0,
+   "failed": 0,
+   "seconds": 0.0,
+   "families": {},
+   "crossings_router": null,
+   "input": 0
+  },
+  {
+   "plane_id": 14,
+   "label": "L14",
+   "z_mm": 0.375,
+   "kind": "body",
+   "assigned": 48,
+   "routed": 48,
+   "failed": 0,
+   "seconds": 0.083,
+   "families": {
+    "ADJ_L": 48
+   },
+   "crossings_router": null,
+   "input": 48
+  },
+  {
+   "plane_id": 15,
+   "label": "L15",
+   "z_mm": 0.425,
+   "kind": "body",
+   "assigned": 52,
+   "routed": 52,
+   "failed": 0,
+   "seconds": 0.087,
+   "families": {
+    "ADJ_L": 52
+   },
+   "crossings_router": null,
+   "input": 52
+  },
+  {
+   "plane_id": 16,
+   "label": "L16",
+   "z_mm": 0.475,
+   "kind": "body",
+   "assigned": 48,
+   "routed": 48,
+   "failed": 0,
+   "seconds": 0.089,
+   "families": {
+    "ADJ_L": 48
+   },
+   "crossings_router": null,
+   "input": 48
+  },
+  {
+   "plane_id": 1002,
+   "label": "Z2_INTERFACE",
+   "z_mm": 0.525,
+   "kind": "interface_body",
+   "assigned": 48,
+   "routed": 48,
+   "failed": 0,
+   "seconds": 0.082,
+   "families": {
+    "ADJ_L": 48
+   },
+   "crossings_router": null,
+   "input": 48
+  },
+  {
+   "plane_id": 17,
+   "label": "L17",
+   "z_mm": 0.575,
+   "kind": "body",
+   "assigned": 100,
+   "routed": 100,
+   "failed": 0,
+   "seconds": 0.337,
+   "families": {
+    "ADJ_L": 100
+   },
+   "crossings_router": null,
+   "input": 100
+  },
+  {
+   "plane_id": 18,
+   "label": "L18",
+   "z_mm": 0.625,
+   "kind": "body",
+   "assigned": 52,
+   "routed": 52,
+   "failed": 0,
+   "seconds": 0.088,
+   "families": {
+    "ADJ_L": 52
+   },
+   "crossings_router": null,
+   "input": 52
+  }
+ ],
+ "note": "2D body routing pass of the accepted best iteration; manual bodies were frozen, not re-routed"
+}

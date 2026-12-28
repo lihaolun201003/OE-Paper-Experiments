@@ -1,0 +1,21 @@
+{
+  "name": "extract_optics",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\Revision_03\\02_Figures\\code",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "extract_optics.py",
+    "--project",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project",
+    "--output",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\readback\\data",
+    "--v3",
+    "C:\\Users\\lihao\\.codex\\worktrees\\sp3d\\1217-report-materials\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024",
+    "--sp3d",
+    "C:\\Users\\lihao\\sp3d_1212"
+  ],
+  "sha256": "fec5c76097bbfc20c565426b9a2821263846cec82c3de46efe447cca2391e3da",
+  "started": "2026-12-28T07:17:12.203301+00:00",
+  "elapsed_s": 21.429,
+  "rc": 0
+}

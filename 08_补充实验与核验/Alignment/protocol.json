@@ -1,0 +1,20 @@
+{
+  "id": "TOP-04",
+  "frozen_utc": "2026-12-28 08:18:40 UTC",
+  "aim": "What does the alignment between a routing request and its assigned height contribute once the family and load are held fixed? 区分拓扑对应关系与每族各高度的线路数。",
+  "basis": "Archived per-route assignment plans from all 20-height pure-family annealing seeds. Historic results have already been read. This is a retrospective matched negative control, not a prospective routing benchmark.",
+  "seeds": [
+    11,
+    23,
+    37,
+    51
+  ],
+  "arms": [
+    "intact",
+    "shuffled"
+  ],
+  "permutation": "For each assignment seed s, initialize Python random.Random(700000+s). For families in sorted key order and IDs in ascending order, shuffle the list of assigned height labels once within that family. Identity operation in the intact arm. Do not reshuffle or replace failed runs. All 368 manual-return labels are unchanged. Even the one-level family is included in the permutation stream. No second annealing.",
+  "common": "Same archived cost of assignment, family-specific height histogram, port table, frozen 20-height router, fixed manual paths, route_id order, 600 and 1200 stages, max_iters=2, per-process PYTHONHASHSEED=0. Two worker processes at most.",
+  "outputs": "Both branches routed from plan. Independently validate every run and retain all failures. Report proxy on 656, routes and missing IDs, geometry-only acceptance and complete-board eligibility. Paired endpoint is the number of actual events between IDs successfully routed by both arms. Compare valid complete boards directly only when both pass. Also report event counts on each returned subset separately and the common-ID count restricted to nonmanual nets. No inference from channel-level P values.",
+  "check": "Compare intact assignment and path geometry against historical data. Never replace the newly run arm with a better historical one. No claims about general optimality, efficacy of annealing versus all alternatives, or equal wall time."
+}

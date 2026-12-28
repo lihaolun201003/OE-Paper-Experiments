@@ -1,0 +1,247 @@
+#旧代号|上下文|实验ID|中文对象|English arm|短标签|证据键|限定
+Initial,C4,Initial fanout|20H 分配|TOP-01|旋转对称初始分配|Rotationally symmetric assignment|Symmetric|top|8,084 是代理，12,338 是事件
+E0,E0_baseline_reproduction|21H 分配|TOP-03|旧层栈对称重放|Symmetry on legacy stack|Symmetric 21L|top|11,890 次
+E1,E1_family_pure|20H 分配|TOP-02|按族连续确定性分配，端口顺序|Contiguous family allocation in port order|Family blocks|top|5,835 分，6,803 次
+Family_ID|20H 新对照|TOP-02|按同一编号顺序的确定性族分配|Family blocks in route ID order|ID-order blocks|topRun|缺 450 号
+E2,E2_conflict_sharing_seed11|20H 分配|TOP-01|跨族冲突共享|Mixed-family conflict sharing|Mixed sharing|top|缺 200、224、440
+E3,SA|20H 分配|TOP-02|族内高度退火|Within-family level annealing|Family SA|top|种子 11、23、37、51
+E5,SA + repair,E5_joint_repair_final|20H 分配|TOP-02|完整性筛选后的族内退火布局|Admitted within-family annealed layout|Selected SA|saChoose|与种子 11 同一几何，未额外降低事件
+E1,E1_family_pure|21H 分配|TOP-03|旧层栈按族分配|Legacy family blocks|Family blocks 21L|top|有代理，无完整几何
+E2,E2_conflict_assignment|21H 分配|TOP-03|旧层栈跨族分配|Legacy mixed-family assignment|Mixed 21L|top|8,000 次
+E3,E3_family_pure_optimized|21H 分配|TOP-03|旧层栈族内优化|Legacy family optimization|Family SA 21L|top|缺 222、483
+E5,E5_joint_repair_final|21H 分配|TOP-03|旧层栈缺线修复|Legacy missing-route repair|Repair 21L|top|补全后 2,606 次
+S_A_familypure_sa,S_V3_familypure_sa|21H 分配|TOP-03|分配代理筛选|Assignment screens|Proxy only|top|不计完整几何
+A,Phase A,experiment_A|Native 3D I|ROU-08|单线中途升降见证|Single-route excursion|Single excursion|h21abc|21 高度 496 号
+B,Phase B,experiment_B|Native 3D I|ROU-08|批量局部升降|Batch excursion test|Batch excursions|h21batch|21 高度 2,559 次，20 高度支线 3,240 次
+C,Phase C,experiment_C|Native 3D I|ROU-08|全板中途换层扫描|Board-wide excursion search|Excursion sweep|algoText|20 高度摘要硬编码 2,606，真实起点 3,275
+D,Phase D,experiment_D|Native 3D II|ROU-08|阻挡线路协同让路|Blocker displacement|Blocker release|h21def|20 高度本步未接受
+E,Phase E,experiment_E|Native 3D II|ROU-08|圆弧区域整体重建|Reconstruction around arcs|Arc rebuild|algoText|20 高度首轮 148 号改动后 3,098 次，第二轮记录覆盖旧摘要
+F,Phase F,experiment_F|Native 3D II|ROU-08|全板联合扫描|Board-wide joint sweeps|Joint sweep|nativeRecount|20 高度 3,061，21 高度 2,409
+3D I,Phase 1,run_native3d_phase1|20H 原图|ROU-08|局部高度序列优化|Local level-sequence optimization|Local Z|xytrace|3,103 次
+3D II,Phase 2,run_native3d_phase2|20H 原图|ROU-08|含弯区重建的进一步换层搜索|Further level search with arc reconstruction|Refined Z|xytrace|3,061 次，末端未改变平面弧序
+G1,G1_manual_frozen|20H 多轮重布|ROU-01|冻结回折的平面与高度重布|XY and Z with fixed returns|Fixed returns|xytrace|1,485 次
+G2a,G2a_manual_group_reheight|20H 多轮重布|ROU-01|分组调整回折高度|Group reheighting|Group heights|xytrace|1,440 次
+G2b,G2b_manual_route_reheight|20H 多轮重布|ROU-01|逐路调整回折高度|Individual reheighting|Route heights|xytrace|1,409 次
+G3,Joint XYZ,G3_manual_full_xyz|20H 多轮重布|ROU-01|开放回折结构的几何重布|Full return-geometry search|Free returns|xytrace|1,395 次，另有不同起点的单独运行
+C0|历史多臂|ROU-01|旧引擎单线重布|Legacy individual reroute|Individual|histReroute|候选评价数缺失
+G4a|历史多臂|ROU-01|固定分组的回折重建|Return rebuild with fixed groups|Fixed groups|h21spec|20 与 21 高度分开
+G4b|历史多臂|ROU-01|动态回折重组|Return regrouping|Regrouping|h21spec|分组可变
+G4c,G4c_frozen|历史多臂|ROU-01|邻线联合事务，冻结回折臂|Cooperative search with fixed returns|Fixed returns|histReroute|G4c 为策略族名，须查 frozen/free
+G4c_free|历史多臂|ROU-01|邻线联合事务，开放回折臂|Cooperative search with free returns|Free returns|histReroute|单独臂 20 高度 1,322 次
+G4d|历史多臂|ROU-01|全板大邻域重布|Board-wide large-neighborhood search|Large neighborhood|histReroute|区别独立臂与链式收尾
+G4,G4 best,1185|21H 旧图|ROU-01|旧层栈串联重布结果|Chained legacy rerouting|21-level chain|recovery|1,322→1,189→1,185
+G4,G4_chain_link4,1283|20H 图 7|ANG-03|交叉数优先的联合重布参考|Count-oriented joint-routing reference|Count baseline|g4report|1,283 次，304 次低于 45°
+ON,OFF,G4_ENABLE_MULTI_ARC|20H 共同起点 4548|GEO-02|候选额度下短 S 开关|Short-S toggle under an evaluation cap|Short S on/off|arcProtocol|主预算
+ON,OFF|20H 限时|GEO-03|时间额度下短 S 开关|Timed short-S toggle|Timed on/off|arcMean|辅助预算
+ON,OFF|21H 共同起点 3967|GEO-04|旧层栈短 S 开关|Legacy short-S toggle|21L on/off|arc21|单独报告
+ON,OFF|20H 旧不同起点|HIS-03|起点不匹配的短 S 试验|Unmatched short-S starts|Unmatched|unmatched|不进入受控效应
+V,V2,V2_multi_radius_s1,variable_radius,1266,control1266|图 2、7、8|GEO-05|允许交叉的变半径参考布局|Crossing-permitted variable-radius reference|Variable-radius reference|vFinal|高度冻结，复合几何评分，非光损耗最优
+V0,R15|可变半径试验|GEO-05|固定半径候选|Fixed-radius options|Fixed R15|vComparison|与 1,283 既有板区别
+V1|可变半径试验|GEO-05|大半径优先并回退|Largest radius with fallback|Radius fallback|vComparison|策略臂
+V3,V3_per_route|可变半径试验|GEO-05|逐路自适应半径|Route-adaptive radius|Adaptive radius|vComparison|不等于光学 v3
+V4,V4_per_segment|可变半径试验|GEO-05|逐弧自适应半径|Segment-adaptive radius|Per-arc radius|vComparison|不等于光学 v4
+E0,E1|可变半径试验|GEO-05|固定半径尺度检查|Fixed-radius rescaling|Radius sweep|vComparison|8 个半径
+E2|可变半径试验|GEO-05|半径选择策略对照|Radius policies|Radius policies|vComparison|18 行
+E3|可变半径试验|GEO-05|路径原语的可替换性|Primitive substitution|Shape options|vComparison|18 行
+E4|可变半径试验|GEO-05|层内半径联合搜索|Joint radius choices|Joint radius|vComparison|13 行
+E5|可变半径试验|GEO-05|角度约束与半径|Angle constraints and radii|Angle and radius|vComparison|20 行
+G5|20H 图 7 原档|ANG-01|局部低角违规修复|Local acute-crossing repair|Local angle repair|g5report|51 项未消除，含超限段
+G6|20H 图 7 原档|ANG-01|角度感知多弧退火与确定性修复|Angle-aware annealing with deterministic repair|Angle-aware joint search|g6report|达到角度门槛，含超限段
+G7|20H 图 7 原档|ANG-01|冻结真实高度与升降的计数优化|Crossing reduction with fixed levels and transitions|Fixed-profile count|g7report|达到角度门槛，含超限段
+G5r|图 7 派生合规板|ANG-02|限幅修复后的局部角度板|Step-compliant local angle repair|Local angle repair*|repairSel|4,109 次，仍 51 次低角
+G6r|图 7 派生合规板|ANG-03|限幅修复后的角度感知联合板|Step-compliant angle-aware layout|Angle-aware joint search*|repairSel|4,551 次
+G7r|图 7 派生合规板|ANG-04|限幅修复后的固定高度板|Step-compliant fixed-level layout|Fixed-profile count*|repairSel|4,326 次
+A0,A1|G6 早期构造|ANG-05|角度盲与角度感知初排|Angle-blind and angle-aware construction|Initial angle test|g6report|低角 1,365→1,166，耗时不同
+B,N1|G6 邻域消融|ANG-05|单线多弧|Single-route multi-arc|Single|policySeeds|4001–4004
+C,N1+N2|G6 邻域消融|ANG-05|增加双线联合重建|Add paired routes|Pair|policySeeds|4001–4004
+D|G6 邻域消融|ANG-05|增加换层及过渡重建|Add reheighting and transition changes|Reheight|policySeeds|1/4 角度达标
+E,N1..N6|G6 邻域消融|ANG-05|完整联合邻域|All six neighborhoods|All moves|policySeeds|3/4 角度达标
+A,arm_A_plane|G7 固定高度|ANG-04|单线退火|Single-route annealing|Single|g7report|正确层面 8 种子，最好 4,427
+B,arm_B_plane|G7 固定高度|ANG-04|多线联合|Multi-route annealing|Joint|g7report|4 种子，最好 4,453
+C,arm_C_plane|G7 固定高度|ANG-04|热点与整层走廊|Hotspots and plane corridors|Hotspots|g7report|4 种子，最好 4,425
+_pilot_wrong_plane|G7 固定高度|HIS-03|错误层面试跑|Superseded plane-index pilots|Invalid pilot|policySeeds|37 条排除
+A|工程可行性报告|ANG-01|交叉计数板|Count-oriented joint-routing reference|Count baseline|oldFeas|G4
+B|工程可行性报告|ANG-01|固定高度角度板|Crossing reduction with fixed levels and transitions|Fixed-profile count|oldFeas|G7，检查限幅
+first_zero,9446|历史零交叉|ROU-06|首次零交叉检查点|First conflict-free checkpoint|First feasible|oldZeroLog|迭代 462
+Z8204,previous,8204|图 2 与图 8|ROU-06|继承投影的早期零交叉布局|Legacy crossing-free layout with inherited projections|Legacy crossing-free|legacyZero|旧目标后处理，既非最少升降也非原表冷启动
+star,free|高度语法|ROU-09|固定投影的锚点与自由序列|Anchored and free level schedules|Anchored / free|elegant|8,084 与 5,998
+chain_star,chain|高度语法|ROU-09|加入邻线协同的序列对照|Anchored and free schedules with cooperation|Chain repair|elegant|7,778 与 5,623
+shape_star,shape_free|高度语法|ROU-09|正交调整下的序列对照|Orthogonal changes with two grammars|Orthogonal|elegant|7,708 与 5,478
+light,few,smooth,gentle|高度代价|ROU-09|升降、跨距与反向权重对照|Count, travel and reversal penalties|Vertical penalties|elegantCmp|同种子同起点 28 轮
+cold1,cold2,cold3,cold4,cold5|旧初始化|HIS-03|限轮数初排负结果|Failed packing at the initial cutoff|Early cutoff|elegant|不可与新增 P0 合并
+hybrid_blong,3200|空间几何|TURN-03|混合空间弯母板|Hybrid spatial-turn baseline|Hybrid layout|earlyChain|局部对照母板
+box,sphere|空间净距|TURN-03|矩形与距离包络|Box and distance clearance envelopes|Box / distance|earlyChain|3,164 与 3,159
+ten_ideas,2993|空间几何|TURN-03|伸长坡与短弯混合选择|Extended ramp and short-bend selection|Ramp selection|earlyCmp|独立改良，非后续库直接起点
+A|8,204 次重建预设|TURN-01|标准重建起点|Primary reconstruction|Primary|turnRes|8854，0.286 mm，42 轮
+B|8,204 次重建预设|TURN-01|第二重建起点|Second reconstruction|Start 2|turnRes|1144，0.251 mm，24 轮
+C|8,204 次重建预设|TURN-01|第三重建起点|Third reconstruction|Start 3|turnRes|261，0.272 mm，36 轮
+B80|8,204 次重建预设|TURN-01|第二起点延长搜索|Longer search on start 2|Extended start 2|turnRes|1144，0.251 mm，80 轮
+2817,constructed|重建检查点|TURN-01|继承原板投影选项的首次布通|First rebuilt packing|First rebuild|rbResults|新导出，A 组日志和终点完全相符
+planar,2200|重建主组|TURN-01|平面重建和换层优化完毕|Rebuilt planar and level schedule|Rebuilt|controlA|普通窗口试验母版
+Z2188,control,conventional|窗口选择|TURN-02|允许常规升降的控制板|Conventional transition control|Conventional|turnAll|可含直线上长坡
+Inclined biarc,biarc|窗口选择|TURN-02|允许倾斜双弧|Add inclined biarcs|Biarcs|turnAll|另保留普通候选
+Through-ramp,through|窗口选择|TURN-02|允许穿弯长坡|Add through-turn ramps|Through ramps|turnAll|另保留普通候选
+Both,open,2170|窗口选择|TURN-02|双机制开放的次数最优组合|Minimum-count combination with both enabled|Both enabled|turnAll|主组 2,170，非达标目标
+Z2177,target,2177|窗口选择|TURN-02|在升降上限内尽量少用空间弯|Fewest turning devices under a transition cap|Target constrained|outputA|主组 11 处，其他同数板查几何哈希
+epsilon,2193|候选生成|LIB-01|重新安排路径及高度的母板|Parent of alternative whole-board seeds|Rebuilt parent|fig5rev|3,016 起点
+s1|候选生成|LIB-01|保留 215 条同高路径|Retain 215 flat paths|215 flat|fig5rev|1,894 次
+s2|候选生成|LIB-01|保留 208 条同高回折|Retain 208 flat returns|208 flat|fig5rev|1,877 次
+master/core|候选组合|LIB-01|四板路径重组|Four-board pool|4 inputs|libSteps|3,470 候选
+master/hybrid|候选组合|LIB-01|六板路径重组|Six-board pool|6 inputs|libSteps|4,788 候选
+master/newest|候选组合|LIB-01|八板路径重组|Eight-board pool|8 inputs|libSteps|4,968 候选
+master/slim|候选组合|LIB-01|十四板路径重组|Fourteen-board pool|14 inputs|libSteps|7,011 候选
+merge/slim|候选组合|LIB-01|最佳完整输入|Best intact input|Best input|libSrc|1,778 次，126,072.872 mm
+MILP,result,9427|候选组合|LIB-02|固定路径库整数联合选择|Certified finite-library selection|Library selection|boundsRun|24 板内选择
+1616|下界|BND-01|仅端口交替下界|Endpoint-only bound|Endpoint bound|theorem|未收紧
+1618,LB|下界|BND-01|含角点的几何下界|Corner-tightened geometric bound|Geometric bound|theorem|独立于候选库
+6416|条件下界|BND-02|保留有序极值的受限下界|Bound retaining height extrema|Extrema fixed|boundsRun|仅适用 8,204 原板
+1723|候选下界|LIB-02|逐路独立选择松弛|Uncoupled per-net relaxation|Uncoupled|bounds|未计互斥
+160,gap|界差|BND-01|可行上界与一般下界的距离|Feasible-to-lower-bound distance|Bound gap|bounds|不是库内求解间隙
+Z1778,O0,1778|图 2 与图 8|LIB-02|库内最少升降零交叉布局|Library-minimum-transition crossing-free layout|Library minimum|o0geo|126,056.637 mm，不宣称连续最优
+O1|固定库光学|SYS-02|固定最少升降的平均损耗最优布局|Mean-loss optimum at the library minimum|Minimum mean|o1sol|1,778 次
+O2|固定库光学|SYS-03|固定最少升降的峰值优先布局|Peak-first optimum at the library minimum|Peak first|o2sol|先最小化最大值再最小化均值
+O3|固定库光学|SYS-05|不设升降上限的均值最优|Uncapped mean optimum|Uncapped mean|lib74|1,815 次
+O4|固定库光学|SYS-05|不设升降上限的峰值优先|Uncapped peak-first optimum|Uncapped peak|lib74|1,815 次
+O5|固定库光学|SYS-05|均值加 0.1 倍峰值|Mean plus 0.1 times peak|Weighted loss|lib74|同三元组不保证相同几何
+O6|固定库光学|SYS-05|条件功率及峰值约束下的工程评分|Engineering score with conditional power and peak limits|Conditional score|milpRules|非绝对串扰
+O7|固定库光学|SYS-05|逐路损耗压力上端均值|Mean upper-stress cost|Upper stress|milpRules|不是统计置信上界
+E1,E2,E3,E4,E7|缺细档排除|SYS-07|排除缺细档路径的同号光学目标|Corresponding O objective without guarded options|Guard exclusion|exclude|9,151 项，区别高度分配 E 系
+R0|情景选路|SYS-07|22 情景逐一约束峰值的名义均值最优|Mean under 22 reference peak ceilings|22 ceilings|robustSpec|9,369 项
+R1|情景选路|SYS-07|固定名义最低峰值并放宽情景峰值|Nominal peak optimum with relaxed scenario caps|Relaxed caps|robustSpec|22 情景，9,385 项
+R2|情景选路|SYS-07|11 情景参考峰值约束|Eleven reference peak ceilings|11 ceilings|robustSpec|9,370 项
+R3|情景选路|SYS-07|共同子库的名义均值最优|Nominal mean on the common subset|Common subset|robustCmp|8,318 项，另作 32 情景重放
+R4|情景选路|SYS-07|最大化 32 情景中的最小均值收益|Maximize minimum mean gain over 32 scenarios|Worst-case gain|robust32|8,318 项
+E0|真实 512 迁移|TRF-01|原始 CAD 端口配对|Original CAD pairs|CAD topology|transCmp|无物理 Z，R8
+E1|真实 512 迁移|TRF-01|双接口重映射|Remapped two-interface control|Two interfaces|transCmp|30,266 次
+E2|真实 512 迁移|TRF-01|20 高度初排|Twenty-level initial packing|20-level start|transSeeds|保留 51201，其他失败见种子表
+E3|真实 512 迁移|TRF-01|局部高度优化|Local height refinement|Local Z|transCases|317 次
+E4-A,E4-B,E4|真实 512 迁移|TRF-01|冻结换层的主体重布|Body routing at fixed transitions|Planar refinement|transArm|317 与 316，E4 同 E4-B
+cold_v2|真实 512 补测|TRF-02|工程端口配对冷启动|Engineering netlist cold start|512-route start|transV2|允许空回折集
+P0|本轮补测|ROU-03|主连接表独立冷启动|Netlist-only construction|Netlist-only start|p0rule|与角度和旧损耗模式 P0 区分
+H18_s8854,H16_s8854|本轮补测|ROU-04|嵌套层数对照|Nested level subsets|Fewer levels|p0res|原探索，非 21 层历史板
+H18_s1144,H18_s261|配对补齐|ROU-04|十八高度冷启动|Cold start on 18 levels|18 levels|levelResults|同一端口和投影生成规则，未换种子
+H16_s1144,H16_s261|配对补齐|ROU-04|十六高度冷启动|Cold start on 16 levels|16 levels|levelResults|同一端口和投影生成规则，未换种子
+H20_s8854,H20_s1144,H20_s261|主表首解|ROU-03|二十高度冷启动|Cold start on 20 levels|20 levels|p0res|包含主种子与两份复核，亦供高度及重布对照
+OneExcursion,Multiple|本轮首轮消融|ROU-02|两次与多次升降|Two versus multiple transitions|First pass|fpRule|3,200 次，无重试
+P1,R3|本轮补测|ROU-05|投影与多线配对消融|Paired projection and cooperation study|Cooperation|p1rule|4,800 次 DP
+Z1|本轮 P1|ROU-05|固定投影单线|Individual fixed-projection update|Fixed XY · single|p1code|非接口 Z1
+ZG|本轮 P1|ROU-05|固定投影联合|Cooperative fixed-projection update|Fixed XY · joint|p1code|含试探与修复
+XYZ1|本轮 P1|ROU-05|可变投影单线|Individual variable-projection update|Free XY · single|p1code|单线
+XYZG|本轮 P1|ROU-05|可变投影联合|Cooperative variable-projection update|Free XY · joint|p1code|联合
+ZF,ZU,XYZF,XYZU|本轮原板对照|ROU-07|投影选择与回折冻结析因|Projection and return-release factorial|Projection × release|warmRule|F 冻结，U 解冻
+P2|本轮优先级|TRF-02|层数、迁移与器件补证|Level, transfer and device supplements|Targeted checks|transRule|另见 ROU-04 与 OPT-09
+P0|历史几何库代理目标|OBJ-01|同层弦冲突数|Same-level chord count|Chord count|oldOptCode|固定候选动作库
+P1|历史几何库代理目标|OBJ-01|弦角交叉损耗|Angle-weighted chord loss|Chord loss|oldOptCode|代理目标
+P2|历史几何库代理目标|OBJ-01|弦角与路径自身代价|Chord loss plus intrinsic route cost|Chord + route|oldOptCode|代理目标
+E0,decoded_E0|历史损耗库换层|OBJ-01|同层弦计数标签与解码|Count-based level assignment and decoding|Chord decoding|oldOpt|区分标签和实际曲线
+original_E0|历史损耗库换层|OBJ-01|原计数退火器|Original count annealer|Count replay|oldOpt|历史代码复跑
+E1,decoded_E1|历史损耗库换层|OBJ-01|弦角损耗换层与解码|Chord-angle loss assignment and decoding|Angle decoding|oldOpt|代理角不等于真实切向
+E2,decoded_E2|历史损耗库换层|OBJ-01|含升降与长度的弦角代价|Chord loss with transition and length costs|Combined decoding|oldOpt|不保证真实损耗下降
+E3|历史损耗库|OBJ-01|真实几何动作库退火|Annealing over actual geometric alternatives|Geometry bank|oldOpt|按下列目标拆分
+A|历史真实几何候选库|OBJ-01|交叉事件最少|Minimize crossing events|Event count|oldOptCode|原退火目标
+B|历史真实几何候选库|OBJ-01|平均基模损耗最少|Minimize mean fundamental-mode loss|Mean loss|oldOptCode|与后续工程扩展分记
+C|历史真实几何候选库|OBJ-01|带 45° 硬下限的损耗目标|Loss with a hard 45° floor|Hard floor|oldOptCode|不可行起点单列
+D|历史真实几何候选库|OBJ-01|带角度软罚的损耗目标|Loss with a soft angle penalty|Soft penalty|oldOptCode|低于 45° 二次惩罚
+tail95|历史真实几何候选库|OBJ-01|均值加第 95 百分位|Mean plus 95th percentile|Mean + P95|oldOptCode|非峰值优先
+tailmax|历史真实几何候选库|OBJ-01|均值加最大值|Mean plus maximum|Mean + max|oldOptCode|非词典序
+scan|历史真实几何候选库|OBJ-01|角度阈值扫描|Angle-threshold sweep|Angle sweep|oldObj|可行子集
+count_witness|历史真实几何候选库|OBJ-01|交叉更多的构造反例|Constructed higher-count counterexample|Count witness|oldOptCode|构造例不作随机比较
+frozen|历史真实几何候选库|OBJ-01|原始几何回算|Frozen geometry replay|Frozen layout|oldObj|按几何哈希去重
+N|本轮共同可行集|OBJ-02|计数优先、均值破平|Event count first, then mean loss|Count first|selCode|共同候选，局部有限集
+M|本轮共同可行集|OBJ-02|均值优先、计数破平|Mean loss first, then event count|Mean first|selCode|共同候选，局部有限集
+H|本轮共同可行集|OBJ-03|均值优先且交叉至少 45°|Mean loss with a 45° floor|45° floor|selCode|含两项不可行
+Phase 1,Phase I|RSoft 原生日志|OPT-01|模式、单器件及近邻基准|Mode, device and proximity baselines|Device baselines|native14|含 CAD 和失败记录
+Phase 2,Phase II|RSoft 原生日志|OPT-01|升降和交叉网格复核|Transition and crossing mesh checks|Mesh controls|native14|任务不等同独立样本
+Phase 3,Phase III|RSoft 原生日志|OPT-01|跨求解器与实际交叉验证|Cross-solver and real-crossing validation|Solver checks|native14|保留索引探测
+Phase 4,Phase IV|RSoft 原生日志|XT-01|交叉串扰端口复核|Crossing-port checks|Crossing ports|native14|有限端口精度
+Phase 5,Phase V|RSoft 多模块归档|OPT-01|器件、接收和预算扩展|Device, receiver and budget extensions|Optical extensions|native5|分列 A 至 Q
+A|光学第五阶段|OPT-01|前期证据审计|Optical evidence audit|Evidence audit|stages5|无新增物理样本
+B|光学第五阶段|OPT-03|单圆弧|Single planar arc|Single arc|p5B|半径与角度
+C|光学第五阶段|OPT-03|组合圆弧|Composite planar arcs|Composite arcs|p5C|连弯去嵌
+D|光学第五阶段|OPT-03|曲率过渡和接头|Curvature and junction mismatch|Junctions|p5D|接头失配
+E|光学第五阶段|OPT-02|模式演化与再耦合|Mode evolution and recoupling|Recoupling|p5Mode|区分接收端
+F|光学第五阶段|OPT-04|竖向 S 弯数据库扩展|Vertical S-bend extension|Vertical S-bends|stages5|保留收敛标记
+G|光学第五阶段|XT-01|绝对功率归一化|Power normalization|Power controls|p5Power|不可直接外推
+H|光学第五阶段|OPT-05|交叉插损收敛|Crossing-loss convergence|Crossing mesh|stages5|不是串扰
+I|光学第五阶段|XT-01|四端口方向串扰|Four-port directional crosstalk|Directional ports|phase5I|局部
+J|光学第五阶段|OPT-05|实际曲线交叉|Crossings in real geometry|Real crossings|phase5J|有限事件
+K|光学第五阶段|OPT-08|相邻交叉作用|Neighboring crossing interaction|Nearby crossings|phase5K|级联
+L|光学第五阶段|XT-02|层间及邻近作用|Interlayer proximity|Proximity|phase5L|局部
+M|光学第五阶段|SYS-01|单路预算原型|Early single-channel budget|Channel budget|stages5|仅作模型演进记录
+N|光学第五阶段|XT-03|非相干多模网络|Incoherent multimode network|Incoherent|p5N|假设模型
+O|光学第五阶段|XT-03|相干散射网络|Coherent scattering network|Coherent|p5O|假设模型
+P|光学第五阶段|SYS-06|材料与加工敏感性|Material and fabrication sensitivity|Process sweep|stages5|历史设定，非现行 22 情景
+Q|光学第五阶段|SYS-01|旧版整板比较|Earlier board-level budget|Earlier budgets|stages5|正文改用统一模型
+P0|交叉角收敛专项|OPT-05|四锚点同网格比较|Four anchors on matched meshes|Angle anchors|angleTrials|不混用最细档
+P1|交叉角收敛专项|OPT-05|中角度峰复核|Mid-angle peak check|Mid-angle sweep|angleIntro|检验数值峰
+P2|交叉角收敛专项|OPT-05|低角密扫及控制|Fine low-angle sweep and controls|Small angles|angleIntro|保留非单调
+P3|交叉角收敛专项|OPT-05|时间和空间窗长控制|Time and domain controls|Window checks|angleIntro|非四端口 P3
+D|空间转弯器件|OPT-06|普通升降加平面转弯|Separate transition and planar bend|Separate bends|localPairs|仅取配对条件
+E|等位姿空间转弯|OPT-07|等半径空间双弧|Equal-radius spatial biarc|Spatial biarc|efSweep|区别路径搜索开关
+F|等位姿空间转弯|OPT-07|五弯段穿弯坡道|Five-bend through-ramp|Five-bend ramp|efSweep|独立器件试验
+fund|接收口径|OPT-02|输入基模、接收基模|Fundamental input and collection|Fundamental|modes|论文系统名义口径，模式身份以原求解器为准
+guided|接收口径|OPT-02|输入基模、接收三导模之和|Sum of three guided-mode powers|All guided|modes|独立评价
+610|整路传播|VAL-02|瓶颈通道的口径复核|Receiver check on the bottleneck route|Route 610|r610|单路不代表全板
+V3,v3|器件数据库|SYS-01|冻结的器件损耗账本|Frozen device-loss ledger|Device ledger|v3doc|不等于半径策略 V3
+V4,v4|光学后续审计|OPT-01|后续标定和适用域检查|Subsequent calibration checks|Model audit|v4|核查，未混入 v3 比较
+D56|历史平面路由|HIS-01|早期平面交叉约束|Planar crossing constraint|Planar checks|legacy15|门槛代号非合格证
+Step 9–14|早期三维路由|HIS-01|早期三维机制开发|Early 3D development series|Early 3D|thesis|异实例
+C16,C1024|原生三维早期实验|HIS-01|耦合拓扑原型|Coupled-topology prototype|Coupled prototype|nativeRead|区分 16 路运行与未完成的整板
+A|早期原生三维|HIS-01|直连平行族|Straight parallel family|Parallel family|nativeRead|非目标网络
+crosswall_16|原生三维 Git 固定版|HIS-01|简单穿越基准|Simple cross-wall baseline|Cross-wall|nativeGitReport|16/16，非主拓扑
+stress_swap_04,stress_swap_08|原生三维 Git 固定版|HIS-01|交换压力基准|Swap stress test|Swap stress|nativeGitReport|0/4，5/8
+A_N1024|原生三维本地集成版|HIS-01|直通族全板|Straight-through family|Straight-through|nativeVersions|1,024/1,024
+C_N0016,C_N0064,C_N0256|原生三维本地集成版|HIS-01|小规模耦合族|Small coupled instances|Coupled nets|nativeVersions|逐轮结果分列，完整性与已提交集合合法性分开
+A,B|早期五层模型修正|HIS-01|交叉门槛与纯正交对照|Crossing policy versus orthogonal-only routing|Legacy five-level|legacyFix|963、621，非本文层栈
+Channel 741,741|方法图局部对照|ROU-10|固定邻线的单路穿弯窗口|Turn window with fixed neighbors|Single-route window|case741|与高度分配和整板性能分列
+Channel 742,742|方法图独立复演|ROU-10|单直段的沿程动态规划|Dynamic program on one straight section|Level sequence|dp742|不是 21 个高度
+Channel 128,128|当前几何图短 S|GEO-01|三种子重复的短 S|Short bend repeated at all three seeds|Short S-bend|traces4|当前 Fig. 4a
+Channel 10,10|旧版几何摘录|GEO-01|旧版短 S 例|Earlier short S example|Earlier example|traces4|启用臂仅一个种子与旧例一致
+intact|匹配负载的负对照|TOP-04|原退火标签复演|Intact level labels|Intact assignment|alignTable|四份全部复现原路径记录
+shuffled|匹配负载的负对照|TOP-04|族内置乱高度标签|Level labels shuffled within each family|Shuffled assignment|alignPairs|种子加 700000，每族各高度负载固定
+master/check12|候选组合|LIB-01|双板重组，1,997 个选项|Recombination of 2 boards with 1,997 options|2 boards · 1,997 options|libAll|最佳输入 2764，组合 2757。与同库输入比较。
+master/early|候选组合|LIB-01|六板重组，2,187 个选项|Recombination of 6 boards with 2,187 options|6 boards · 2,187 options|libAll|最佳输入 1878，组合 1876。与同库输入比较。
+master/expanded|候选组合|LIB-01|二十四板重组，9,427 个选项|Recombination of 24 boards with 9,427 options|24 boards · 9,427 options|libAll|最佳输入 1778，组合 1778。与发布集合相同，只计一次。
+master/four|候选组合|LIB-01|四板重组，3,970 个选项|Recombination of 4 boards with 3,970 options|4 boards · 3,970 options|libAll|最佳输入 2330，组合 2330。与同库输入比较。
+master/large|候选组合|LIB-01|十四板重组，7,013 个选项|Recombination of 14 boards with 7,013 options|14 boards · 7,013 options|libAll|最佳输入 1802，组合 1793。与同库输入比较。
+master/partial|候选组合|LIB-01|六板重组，4,313 个选项|Recombination of 6 boards with 4,313 options|6 boards · 4,313 options|libAll|最佳输入 1854，组合 1841。与同库输入比较。
+master/pilot|候选组合|LIB-01|五板重组，1,227 个选项|Recombination of 5 boards with 1,227 options|5 boards · 1,227 options|libAll|最佳输入 2990，组合 2986。与同库输入比较。
+master/previous52|候选组合|LIB-01|五十二板重组，1,387 个选项|Recombination of 52 boards with 1,387 options|52 boards · 1,387 options|libAll|最佳输入 2993，组合 2993。与同库输入比较。
+master/s2|候选组合|LIB-01|九板重组，3,723 个选项|Recombination of 9 boards with 3,723 options|9 boards · 3,723 options|libAll|最佳输入 1869，组合 1854。与同库输入比较。
+master/strong|候选组合|LIB-01|九板重组，5,718 个选项|Recombination of 9 boards with 5,718 options|9 boards · 5,718 options|libAll|最佳输入 1833，组合 1814。与同库输入比较。
+master/union|候选组合|LIB-01|十二板重组，6,687 个选项|Recombination of 12 boards with 6,687 options|12 boards · 6,687 options|libAll|最佳输入 1814，组合 1814。与同库输入比较。
+master/wide|候选组合|LIB-01|二十三板重组，11,049 个选项|Recombination of 23 boards with 11,049 options|23 boards · 11,049 options|libAll|最佳输入 1787，组合 1779。与同库输入比较。
+master/wide|删项证明|LIB-03|提供下界的候选超集|Superset for the removal bound|Bounding superset|wideProof|11,049 项。仅用其证书向交集传递下界。
+master/slim|删项证明|LIB-03|删项库的可行解|Feasible selection after removal|Without option|dropCV|1,779 次，全部 1,024 条均属于交集。
+merge/slim|删项证明|LIB-03|保留该走法的配对输入|Intact input with the option|With option|dropFV|1,778 次。仅有第 741 路改变。
+result|删项证明|LIB-03|发布库完整选择|Published selection in the full library|Full selection|dropSV|相对最佳输入变更 204 路。
+713|组合互斥见证|LIB-03|七条两次升降候选|Seven two-transition options|Route 713|hits28|与第 741 路的四个剩余两次升降走法均不相容。
+741|组合互斥见证|LIB-03|决定末次升降的穿弯走法|Turning option required at the library minimum|Route 741|local78|12 条选项中 5 条有两次升降，删去其中 1 条后余 4 条。
+fb45a43d0b77cd38314bcda11d81455d235d603f17f6d26a2bc7f17a64fb5b34|完整曲线哈希|LIB-03|达到 1,778 次的必要候选|Required option for 1,778|Required option|dropMembers|按线路及完整曲线对象取哈希。仅在最终固定库内成立。
+merge/slim|24 板原始整板索引|SYS-08|完整输入 1 号 · 最少升降|Intact input 1 · Minimum count|Intact input 1|sourceMeans|文件序号 0，1778 次，基模均值和峰值 0.804206 / 1.427206 dB。
+master/slim|24 板原始整板索引|SYS-08|完整输入 2 号|Intact input 2|Intact input 2|sourceMeans|文件序号 1，1779 次，基模均值和峰值 0.804230 / 1.427206 dB。
+merge/newest|24 板原始整板索引|SYS-08|完整输入 3 号|Intact input 3|Intact input 3|sourceMeans|文件序号 2，1780 次，基模均值和峰值 0.804476 / 1.427206 dB。
+merge/finu3|24 板原始整板索引|SYS-08|完整输入 4 号|Intact input 4|Intact input 4|sourceMeans|文件序号 3，1787 次，基模均值和峰值 0.805188 / 1.422803 dB。
+merge/hybrid|24 板原始整板索引|SYS-08|完整输入 5 号|Intact input 5|Intact input 5|sourceMeans|文件序号 4，1798 次，基模均值和峰值 0.806387 / 1.478613 dB。
+merge/u1|24 板原始整板索引|SYS-08|完整输入 6 号|Intact input 6|Intact input 6|sourceMeans|文件序号 5，1792 次，基模均值和峰值 0.805408 / 1.414457 dB。
+merge/u2|24 板原始整板索引|SYS-08|完整输入 7 号|Intact input 7|Intact input 7|sourceMeans|文件序号 6，1800 次，基模均值和峰值 0.804436 / 1.478550 dB。
+merge/u3|24 板原始整板索引|SYS-08|完整输入 8 号|Intact input 8|Intact input 8|sourceMeans|文件序号 7，1788 次，基模均值和峰值 0.805261 / 1.422803 dB。
+merge/large|24 板原始整板索引|SYS-08|完整输入 9 号|Intact input 9|Intact input 9|sourceMeans|文件序号 8，1792 次，基模均值和峰值 0.805175 / 1.427206 dB。
+merge/finx1|24 板原始整板索引|SYS-08|完整输入 10 号|Intact input 10|Intact input 10|sourceMeans|文件序号 9，1814 次，基模均值和峰值 0.807308 / 1.427206 dB。
+master/union|24 板原始整板索引|SYS-08|完整输入 11 号|Intact input 11|Intact input 11|sourceMeans|文件序号 10，1814 次，基模均值和峰值 0.809810 / 1.459649 dB。
+master/strong|24 板原始整板索引|SYS-08|完整输入 12 号|Intact input 12|Intact input 12|sourceMeans|文件序号 11，1814 次，基模均值和峰值 0.808373 / 1.425804 dB。
+merge/h1|24 板原始整板索引|SYS-08|完整输入 13 号 · 最低名义峰值|Intact input 13 · Lowest nominal peak|Intact input 13|sourceMeans|文件序号 12，1817 次，基模均值和峰值 0.808115 / 1.394421 dB。
+merge/h2|24 板原始整板索引|SYS-08|完整输入 14 号|Intact input 14|Intact input 14|sourceMeans|文件序号 13，1824 次，基模均值和峰值 0.807223 / 1.478613 dB。
+merge/x1|24 板原始整板索引|SYS-08|完整输入 15 号|Intact input 15|Intact input 15|sourceMeans|文件序号 14，1815 次，基模均值和峰值 0.807469 / 1.427206 dB。
+merge/x2|24 板原始整板索引|SYS-08|完整输入 16 号|Intact input 16|Intact input 16|sourceMeans|文件序号 15，1814 次，基模均值和峰值 0.807870 / 1.414457 dB。
+finish/x1|24 板原始整板索引|SYS-08|完整输入 17 号|Intact input 17|Intact input 17|sourceMeans|文件序号 16，1816 次，基模均值和峰值 0.807408 / 1.427206 dB。
+master/hybrid|24 板原始整板索引|SYS-08|完整输入 18 号|Intact input 18|Intact input 18|sourceMeans|文件序号 17，1802 次，基模均值和峰值 0.806542 / 1.478613 dB。
+merge/core|24 板原始整板索引|SYS-08|完整输入 19 号|Intact input 19|Intact input 19|sourceMeans|文件序号 18，1828 次，基模均值和峰值 0.810202 / 1.478953 dB。
+merge/finf2|24 板原始整板索引|SYS-08|完整输入 20 号|Intact input 20|Intact input 20|sourceMeans|文件序号 19，1833 次，基模均值和峰值 0.810285 / 1.478953 dB。
+merge/p2|24 板原始整板索引|SYS-08|完整输入 21 号|Intact input 21|Intact input 21|sourceMeans|文件序号 20，1847 次，基模均值和峰值 0.809591 / 1.482562 dB。
+merge/p4|24 板原始整板索引|SYS-08|完整输入 22 号|Intact input 22|Intact input 22|sourceMeans|文件序号 21，1852 次，基模均值和峰值 0.810091 / 1.486623 dB。
+merge/f1|24 板原始整板索引|SYS-08|完整输入 23 号|Intact input 23|Intact input 23|sourceMeans|文件序号 22，1857 次，基模均值和峰值 0.813632 / 1.423486 dB。
+merge/f2|24 板原始整板索引|SYS-08|完整输入 24 号|Intact input 24|Intact input 24|sourceMeans|文件序号 23，1833 次，基模均值和峰值 0.810501 / 1.478953 dB。
+610|峰值下界|SYS-09|最低峰值的限制通道|Connection limiting the peak floor|Limiting route|minRoute|11 种走法，仅 1 种达到 1.394421 dB。
+614|最少改线见证|SYS-09|保持升降数的配合改线|Supporting reroute at unchanged count|Supporting route|compRoutes|该路仍用两次，基模增加 146.864 mdB。
+615|最少改线见证|SYS-09|节省一次升降的补偿改线|Compensating route saving one transition|Count compensation|compRoutes|该路 3→2，与 610 的 3→4 抵消。

@@ -1,0 +1,12 @@
+{
+  "id": "LIB-03",
+  "phase": "Post hoc mechanism check",
+  "prior": "The exact necessity result is known. The archived conflicts suggest 28 exclusions between the remaining 4 two-transition routes for 741 and all 7 for 713. Both nets are unpriced in the F bound.",
+  "inputs": {
+    "inputs.zip": "c017fad340b78afb408ad9c4f88ecb8065eb4d09aae2b6a3c6a3c761d23a24a5",
+    "check/result.json": "96eade74e372f9e7bb0717584d2016ab6ccc74f7ffc4d7c183d1fb3f6c6dca11"
+  },
+  "created": "2026-12-28T09:10:04.433837+00:00",
+  "test": "For each pair independently construct an interior intersection of the raw XY primitives at the same exact height. Use line-line and line-circle equations, check parameters and residual against 1e-8 mm. Otherwise report any near approach (<80 um) separately using an explicit pair of points on the curves, or record unresolved if none. No full-layout claims from these incompatible options.",
+  "bound": "If all 28 exclusions hold, augment the verified F prices with one clique priced at one transition. Compute the exact new lower bound on C from integer arithmetic and check equality with the validated C witness. No solver, no stochastic seed."
+}

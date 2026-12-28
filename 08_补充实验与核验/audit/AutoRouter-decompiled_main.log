@@ -1,0 +1,23 @@
+49350c352c45c6577690dd7815184cfcc8661283	2026-10-23	Add independent mixed C2/C4 verification for hybrid routing H/V
+ec9809c4d9bf51a444d73d5ddd6596bc1320fb40	2026-10-23	Add hybrid C2/C4 directional layer routing (H/V, Manual-C4)
+6ef0679568b5088913bce20343e1270fd9ada275	2026-10-23	Add structured layer routing A/B: independent verification report + detailed failure reasons
+223c06bc67fb4bcec55ed166705ba33961a2c9d7	2026-10-23	Add structured layer routing experiment A/B (Manual-C4)
+61491c846503213b6d2f66f1161c64d0a48d5435	2026-10-23	Add spatial grouped U-bundle 3D routing optimization (Manual-C4)
+8bc3d69d9614cfbf5bcc58de1ea9739818ce9316	2026-10-23	Add z1 (row1) per-layer 3D visualization; generalize layer-plot script
+eb3a35fb41313bdd5a476bf2883bbdb67fb5d43e	2026-10-23	Add z2 per-layer 3D visualization of Manual-C4 dynamic V2 result
+fbc8f1168cdcc4a213e677fe047e2b3560adc3f7	2026-10-23	Add MANUAL-C4 1024-channel C4 2D/3D routing round (new manual connectivity)
+7e7c0ca23b394a138e6d470a0275432b21b8d517	2026-10-22	Publish layer-height ablation and dynamic-layer optimization results
+5b59e6f93a6d42e5b2bb8908e0e40f398a52e70a	2026-10-21	Publish V4-C4 crossing-lift results with counting notes
+8cbd21ab3bd65c0c6433f89ed272958359d9d2e8	2026-10-21	Publish V4-C4 same-side re-pairing results
+fee2fb7ed66b698d0b168cd3b919a8bb05f9123e	2026-10-21	Publish V3-C4 routing results and reproducibility files
+46406303ae0f078aa9cdde6c450a2a5b7cd486a9	2026-10-20	Fix R9 upload manifest file list (include staged README edits)
+0ee76d7343086240884450dca085970240e013c6	2026-10-20	Add R9: correct L1-L5 five-layer physical model and rerun 1024-channel study
+512ba448482c1bbeadc5382b2a77c9ee9c6d1aa9	2026-10-20	Fix R15 upload manifest file list (include staged README edits)
+b7f24d815f513b5a08655ec47fcf46d7c764e7ad	2026-10-20	Add R15 process round: all planar and 3D bends at R=15 mm (2026-10-20)
+09d60ace36bdd73bef68481f7b43d8091b2470cc	2026-10-20	Add V2 candidate / pure-90 / five-layer 2.5D rounds (2026-10-20)
+6c4c9e8637ba68b84f78d60434550d13f2253669	2026-10-19	Add V3-Huang 1024-channel same-side U/refold dual-height experiment
+e53cd38a998ecc0b958c69638ea0a49bcd2c3aa1	2026-10-19	Refresh authoritative 24-run strict audit and crosscheck evidence
+6ebb7789e0aa3b7981cb9c2345ded898cc3b0426	2026-10-19	Add ABCD algorithm matrix and FSLW R>=40 mm dual-height 2x16 experiments
+fdbfe3afddce4d40289e01d9aa4dace64de56f0f	2026-10-19	Add D56 optimized 1024-channel four-side single-layer routing (467/1024)
+aac8a414b821ef0dcc6e6a88ace64281008951e9	2026-10-19	Add 1024-channel four-side single-layer routing experiments
+c145c74b3410200c5bcb09d1d21ef7ba8dce5f9d	2026-10-19	Add malin docs reference materials

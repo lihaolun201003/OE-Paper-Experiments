@@ -1,0 +1,44 @@
+﻿group,board,n,events,geometry,sha256,priced,missing,nominal_mean_db,nominal_peak_db
+raw and factorial,H20_s8854,1024,0,NEW/P0/cold/H20_s8854/routes.json,fd20f4ecb415ab4aac2e1db7daa13b2e86f04d5b85b98dae2a6ec69ba4880f83,542,482,,
+raw and factorial,H20_s1144,1024,0,NEW/P0/cold/H20_s1144/routes.json,f1d8578c3aba72f7c610c1b2001f83c87fd4d52b03da29f84197c653f39f6a3a,503,521,,
+raw and factorial,H20_s261,1024,0,NEW/P0/cold/H20_s261/routes.json,d3d7cdb97c56f0e2cd60a16b0efbeb2cc97a93460f4bc8f24aeaa4e8dde3b7f8,471,553,,
+raw and factorial,H18_s8854,1024,0,NEW/P0/cold/H18_s8854/routes.json,1f0728adb793ea7958c6b9d22948dff7697795180ab32176a3280eb30b83359a,485,539,,
+raw and factorial,H16_s8854,1024,0,NEW/P0/cold/H16_s8854/routes.json,812df39178c02fc2b96bd803d47eef13baf7c325ecc234345c09de4e02cfaff8,468,556,,
+raw and factorial,8854_Z1,1024,0,NEW/P1/runs/8854_Z1/routes.json,a0e3cb1b65941dd5f2774298d3e001533f5ec26c2c2385f47eb9b38a8acfb099,542,482,,
+raw and factorial,8854_ZG,1024,0,NEW/P1/runs/8854_ZG/routes.json,67b7354a78ca84f05dadcf4a98a5daf94c0bc9cd64bbbe47edb3a8f7cace5aa0,542,482,,
+raw and factorial,8854_XYZ1,1024,0,NEW/P1/runs/8854_XYZ1/routes.json,0644e0a1a1c46d5437c27438e993e2a0f2d1607c711ce5cf69dea03abec7322b,507,517,,
+raw and factorial,8854_XYZG,1024,0,NEW/P1/runs/8854_XYZG/routes.json,5a3f8ce9f96ad124e61deba45718ec62d13826ccbdc69f8f2833ab1ed69b76cb,514,510,,
+raw and factorial,1144_Z1,1024,0,NEW/P1/runs/1144_Z1/routes.json,afd9899804387f2af297d7da90ce6df24ab4e36e2be9c24d810aadd763c0e673,503,521,,
+raw and factorial,1144_ZG,1024,0,NEW/P1/runs/1144_ZG/routes.json,40cc1979134e4d5fe3456a5e8b73036044dc957aa8fc77296efdacc2def04de3,503,521,,
+raw and factorial,1144_XYZ1,1024,0,NEW/P1/runs/1144_XYZ1/routes.json,c0a97410ab8172917b87ccf2bfac38a652fb2d2cd54fefdcf3a3c24327af937b,468,556,,
+raw and factorial,1144_XYZG,1024,0,NEW/P1/runs/1144_XYZG/routes.json,bc7296ed5dbef877efd15478798a06e4306faf8c51ba093fde2db77550d80df6,472,552,,
+raw and factorial,261_Z1,1024,0,NEW/P1/runs/261_Z1/routes.json,f26f158afc9ac5f2cafcaa2f946d1f26179b8254ffa3c182cbbed2123410eaf0,471,553,,
+raw and factorial,261_ZG,1024,0,NEW/P1/runs/261_ZG/routes.json,5069baa74ee2302e4243c3ea184ab58a03d78ca1420f7863bd24383f279215a5,471,553,,
+raw and factorial,261_XYZ1,1024,0,NEW/P1/runs/261_XYZ1/routes.json,f6b5020a4032d85dda371e1a19a8514d88c98e7e145b05a27b8629e32733a60e,449,575,,
+raw and factorial,261_XYZG,1024,0,NEW/P1/runs/261_XYZG/routes.json,78c4717cb091698cab6b1bf85c4023e93cdbb314da8546fe3f186d7df8ed8bf3,454,570,,
+transfer,E1,512,30266,GH1217/REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E1_FIXED_TWO_LAYER_R15/routes_l3d.json,f0889bcd27e00e3fb858ff22c81126e10922621f8a8028bdd83886ad46a1cd4c,6,506,,
+transfer,E2,512,977,GH1217/REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E2_NATIVE_3D_20_HEIGHT/routes_l3d.json,ceeac480c89f02a83f89e7808ab8e9e4f7fdd44c0fe339a9d30d57c94572ab3e,0,512,,
+transfer,E3,512,317,GH1217/REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E3_LOCAL_3D_JOINT_OPTIMIZATION/routes_l3d.json,837c1bc623f43ebb0cd6b63f7975d017b98b81010e6185e37d8bd122f9037253,0,512,,
+transfer,E4,512,316,GH1217/REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E4_MULTIARC_OPTIMIZATION/routes_l3d.json,79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33,0,512,,
+transfer,E4-A,512,317,GH1217/REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E4_MULTIARC_OPTIMIZATION/E4-A/routes_l3d.json,64b8201ecbc26dfdfd4cfeb63f93ab4d17f15ceb7c45645d7fa64906e036d8f9,0,512,,
+transfer,E4-B,512,316,GH1217/REAL512_TOPOLOGY_MIGRATION_20H_R15/03_experiments/E4_MULTIARC_OPTIMIZATION/E4-B/routes_l3d.json,79528cf8f0fddb53439b7c27ce225f647ce1c96393b8cbc52fce7632db800f33,0,512,,
+transfer,H20_s8854,512,0,NEW/Transfer/cold_v2/H20_s8854/routes.json,9223f7eddc43595852e05823293e0bf46f92b03ef6ed8e06ea78c6463a723be5,1,511,,
+transfer,H20_s1144,512,0,NEW/Transfer/cold_v2/H20_s1144/routes.json,87752f5a865510eb3673068ff21aac715fb4e325fb5a0209fa37ae0ed26269e9,2,510,,
+transfer,H20_s261,512,0,NEW/Transfer/cold_v2/H20_s261/routes.json,8799b33d8b3e57b9d93aba1b165b8e1ad66964e3468c78a2e9e6367d9f61524d,2,510,,
+20 height assignment,C4,1024,12338,ROOT/OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/03_fanout_and_xy/run_initial_20h/routes_l3d.json,2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c,1006,18,,
+20 height assignment,E1_family_pure,1024,6803,ROOT/OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/04_initial_3d_and_e5_repair/nonc4_programme/E1_family_pure/routes_l3d.json,d60bcd0a9a2f9926876c65989f63c00123b55f3cf57e17fcafc87257e3feea66,1024,0,1.358814389101914,3.832194624207158
+20 height assignment,E3_family_pure_sa_seed11,1024,3275,ROOT/OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/04_initial_3d_and_e5_repair/nonc4_programme/E3_family_pure_sa_seed11/routes_l3d.json,9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877,1024,0,1.161487166873302,2.8031578945779105
+20 height assignment,E3_family_pure_sa_seed51,1024,3500,ROOT/OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/04_initial_3d_and_e5_repair/nonc4_programme/E3_family_pure_sa_seed51/routes_l3d.json,aba83566d7dcad5596db6df8df2f9e2c91157fb9bf81226ef00bd31bd3830b6d,1016,8,,
+20 height assignment,E5_joint_repair_final,1024,3275,ROOT/OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/04_initial_3d_and_e5_repair/nonc4_programme/E5_joint_repair_final/routes_l3d.json,9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877,1024,0,1.161487166873302,2.8031578945779105
+20 height arcs,primary_on_20261104,1024,2115,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/c1_on_20261104/best_valid/routes_l3d.json,7fa20f79a0a4e9c1944ad2b6355734012f354bf970428f7b3b33628c6faa5046,982,42,,
+20 height arcs,primary_on_20261116,1024,2093,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/c1_on_20261116/best_valid/routes_l3d.json,1569d3c156783f40deb2457b86358ac7ccb7624d672c4ee43d0fcb532612dc33,995,29,,
+20 height arcs,primary_on_20261130,1024,2171,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/c1_on_20261130/best_valid/routes_l3d.json,ce70c5dff65764d17e6cd7e6f636e81eda687080c9d7a383bd38fde7e6c4e433,1020,4,,
+20 height arcs,primary_off_20261104,1024,4072,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/off/c1_off_20261104/best_valid/routes_l3d.json,1713c757a26dc34d6359c0bf83927868f3449b128691189b640c9420e0881dc3,1024,0,1.2802811676356631,3.8942823278857213
+20 height arcs,primary_off_20261116,1024,4068,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/off/c1_off_20261116/best_valid/routes_l3d.json,d53115870ea02e5a61dc9e786c0d69780a9d256533aafd4a462662d70c278477,1024,0,1.2886193340752374,3.8689571507253087
+20 height arcs,primary_off_20261130,1024,4052,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/off/c1_off_20261130/best_valid/routes_l3d.json,a9a7ba1bcf1701499e0f9f9686c8d77dba74157405a9c509d6fbf0dc87ede58a,1024,0,1.2839849717374126,3.879535836221295
+20 height arcs,auxiliary_on_20261104,1024,2807,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/a1_on_20261104/best_valid/routes_l3d.json,ef77b04d7d0bbf1ce0c96f4521b018d44c32ceabf720e1ff24fa73eb68a4f137,1002,22,,
+20 height arcs,auxiliary_on_20261116,1024,2580,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/a1_on_20261116/best_valid/routes_l3d.json,11cd25e544f9316fc5c1ff95877925c83b07d5197b53fc61704b10807d18e046,1015,9,,
+20 height arcs,auxiliary_on_20261130,1024,2543,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/a1_on_20261130/best_valid/routes_l3d.json,927f33d5be7ff9c26abbfbdbea54e2633b02bb4fed47c001f905bdae2da9f82f,998,26,,
+20 height arcs,auxiliary_off_20261104,1024,4216,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/off/a1_off_20261104/best_valid/routes_l3d.json,498d9fec629aa241e5fb7efdf4bb2998f46480c90070364da702fe209768547b,1024,0,1.2906424924467297,3.8318429508462057
+20 height arcs,auxiliary_off_20261116,1024,4092,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/off/a1_off_20261116/best_valid/routes_l3d.json,0cf26e388c62c5bba787005ba1dea35c6ad2a00aa9412cb842799469b2da0e30,1024,0,1.288038254969854,3.879535836221295
+20 height arcs,auxiliary_off_20261130,1024,4067,ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/off/a1_off_20261130/best_valid/routes_l3d.json,b96cfa79668675ebcab20bfdb31b78d957a3d30bde8c40e3d6e750b381cac411,1024,0,1.2833563768452225,3.8689571507253087

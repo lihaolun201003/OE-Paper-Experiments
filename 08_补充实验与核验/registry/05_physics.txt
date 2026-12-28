@@ -1,0 +1,84 @@
+@OPT-06|空间转弯与传统分段升降的同端位姿传输|Matched-pose propagation through turning and conventional transitions|空间弯对照|Matched turns|B|主文|4e, 6f, S5|matched11 matchedCalc spatial49 spatialStatus spSummary localPairs
+少一次升降是否必然带来局部损耗下降？|Does eliminating one transition always reduce local loss?
+在相同端位姿之间比较完整器件传播，按配对最细共同网格读出。|Propagate through complete matched devices at the finest common mesh of each pair.
+2,188 次板上的分段升降|Segmented transitions on the 2,188 board
+2,177 次板上相同位置的弯中升降|Turning transitions at the same sites on the 2,177 board
+窗口内的路径形状|Path shape within the window
+相同端点、切向、净高差与接收投影|Equal endpoints, tangents, displacement and receiver
+11 对真实替换，另核查双方均通过网格筛选的 8 对|Eleven actual replacements and a subset of eight passing both mesh screens
+基模与三模平均差、获益和变差个数|Mean modal differences and counts of gains and losses
+基模 0.174571→0.110131 dB，8 降 3 升。双通过子集 6/8 下降，三模全样本 9/11 下降。|Fundamental 0.174571→0.110131 dB with eight gains and three losses. Six of eight dual-pass pairs improve and nine of eleven improve for three modes.
+平均改善与逐位置反例共存。|The average improves despite counterexamples at individual sites.
+不等同于 11 条整路或整板传播，样本来自特定目标板。|These local pairs do not represent propagation along eleven full routes or across the board.
+@OPT-07|相同端位姿下两类空间弯的形状敏感性|Shape sensitivity of two turning primitives at equal poses|双弧与长坡|Biarc vs ramp|B|补充|6f, S5|efSweep efSite efPose spSummary gpuReport efFoot
+同一端位姿是否有恒优的空间转弯类型？|Is one turning primitive uniformly better at equal end poses?
+比较倾斜双弧与指定五弧穿弯坡，再改变预留长度和弧数。|Compare an inclined biarc with a specified five-arc ramp, then vary footprint and arc count.
+倾斜双圆弧|Inclined biarc
+五弧穿弯长坡及三弧变体|Five-arc through-turn ramp and three-arc variants
+结构族和预留长度|Shape family and footprint
+组内端位姿、半径及输出口径|Matched end poses, radius and receiver within each pair
+93 对标量对照、33 对原生 M 档，另有 72 组变体|93 scalar pairs, 33 native M-tier pairs and 72 variants
+两臂损耗差、邻线可行性、网格覆盖|Loss difference, site feasibility and grid coverage
+33 对原生 M 档中五弧长坡基模均更高，平均多 0.167285 dB。三弧变体有 18 组更低、50 组更高获两模型支持。|The five-arc ramp costs more in all 33 native M pairs by 0.167285 dB on average. Two models favor a three-arc variant in 18 cases and disfavor it in 50.
+应按具体形状和可用空间选型。|Shape and available space affect the preferred primitive.
+原生 F、U 配对缺失，33 对仅有 18 对双臂局部可行。|Native F and U pairs are absent. Only 18 of 33 pairs are locally feasible on both arms.
+@OPT-08|相邻交叉与真实弯段的可加性压力检验|Additivity stress tests for adjacent crossings and curved segments|相邻交叉|Adjacent crossings|B|主文|6g, 7a, S5|joint699 joint699Native shapeStress phase5J phase5K
+相邻交叉可否直接叠加孤立直交叉损耗？|Can isolated straight-crossing losses be added for adjacent events?
+保留相邻结构和相位，比较联合传播和孤立和式。|Preserve adjacent geometry and phase and compare continuous propagation with isolated sums.
+孤立事件的损耗之和|Sum of isolated events
+699 号真实交叉簇与弯段压力模型|Actual crossing clusters on route 699 and curved-segment stress model
+上下文、间距和弧段参与|Context, spacing and curvature
+同一路段与参考，按接收口径分层|Same segment and reference, stratified by receiver
+两份布局各一簇，7 次与 5 次交叉，C/M/F28 网格|Two layouts with seven and five events on C/M/F28 grids
+联合减单次和式、弧段占比|Joint minus summed loss and fraction involving arcs
+F28 基模残差分别 −0.030960 与 −0.015849 dB。计数参考中 1,147/1,283 次涉及弧段。|F28 fundamental residuals are −0.030960 and −0.015849 dB. Arcs occur in 1,147 of 1,283 count-reference events.
+相干传播与局部几何可能改变加性估算。|Coherent propagation and geometry can alter additive estimates.
+单路标量压力测试，不能当作所有事件的统一修正。|A scalar stress test on one channel cannot calibrate all crossings.
+@OPT-09|串联升降连续传播与网格细化|Continuous propagation and mesh refinement of cascaded elevation bends|双升降残差|Cascade residual|D|主文|6g, 7b, S5|scalarRule scalarField scalarCheck scalarDiff scalarMesh meshRule meshData meshDiff meshTable meshVerify
+拆成两个合规的 350 µm 升降后，独立计价会引入多大局部偏差？|How large is the local additive error for two legal 350 µm transitions?
+在随动坐标系作标量分步傅里叶传播，保存独立直参考、复场及投影。|Use scalar split-step propagation in a moving frame with matched straights, complex fields and projections.
+两个独立 350 µm 器件的附加损耗和|Twice the excess loss of a single 350 µm device
+中间平台长 2 或 4.75 mm 的同向串联升降|Cascaded same-direction transitions with 2 or 4.75 mm plateaus
+平台长、横纵网格和计算窗口|Plateau length, transverse and longitudinal grid and window
+R15、相同端切向、1310 nm、同长参考，固定窗口复核半宽 28 µm|R15, matched tangents, 1310 nm and equal-length references. Refinement half-window 28 µm
+原 17 对加独立预定义的细化 16 对，模式求解种子 711、712|17 primary pairs and 16 separately specified refinement pairs, mode seeds 711 and 712
+连续减独立和式、末两档差、模式正交性|Continuous minus isolated sum, last-grid difference and orthogonality
+原基模两项末档差 0.01224/0.01055 dB。固定窗口 X28 残差 −0.021658/−0.029000 dB，末档差 0.000189/0.000145 dB。|Original final differences are 0.01224/0.01055 dB. Fixed-window X28 residuals are −0.021658/−0.029000 dB with last differences 0.000189/0.000145 dB.
+在细化标量设置下，连续传播低于孤立和式。|The refined scalar model gives less loss than the isolated sum.
+首轮四项未过 0.005 dB 筛查。复核不证明全矢量收敛，也不替换 v3 系数。|All four original tests miss 0.005 dB. Refinement neither proves vector convergence nor replaces v3 coefficients.
+@XT-01|交叉方向端口和数值底噪检验|Directional crossing ports and numerical-floor checks|四端口串扰|Directional coupling|B|补充|6h, S6|p5Power phase5I directional reciprocity xtData xtCounts xtControls
+弱端口功率是否高于空白和数值底噪？|Is weak-port power distinguishable from blanks and numerical floors?
+同激励设置比较方向端口、监视面、互易性及邻网格。|Test directional ports, monitors, reciprocity and adjacent meshes with matched launches.
+直导、空白和互易激励|Straight, blank and reciprocal launches
+正反向交叉与方向端口读数|Bidirectional crossings and directional port readouts
+角度、方向、输入模式与读出面|Angle, direction, launch mode and readout plane
+相同端口归一化、几何和网格级别内比较|Within-setting normalization, geometry and grid tier
+逐条审查归档方向检验与交叉串扰分类账|Archived directional gates and crossing-coupling ledger
+端口功率比、空白余量、局部筛查状态|Port power ratios, blank margin and local qualification
+汇总表原生交叉项有 7 项局部检验通过、6 项邻网格初筛通过、50 项未知，另有单网格及未通过项。|The crossing ledger has seven local passes, six adjacent-grid screens and 50 unknown native entries plus single-grid and failed items.
+只有通过相应门槛的特定方向读数可用。|Use only the directional observables that pass the corresponding gates.
+穿越损耗不等于泄漏功率，未分辨项不可作零。|Through loss differs from leaked power and unresolved terms are not zeros.
+@XT-02|层间距、平行长度与输入模式的局部耦合|Local coupling versus separation, overlap length and launch mode|层间耦合|Interlayer coupling|B|主文|6h, S6|xtLocal xtEnv xtControls xtStress xtCross xtNative phase5L xtCounts
+50 µm 级别间距能否单独确定串扰？|Can a separation near 50 µm determine crosstalk by itself?
+局部平行段的弱耦合包络与空白、模态和长度对照。|Use a local weak-coupling envelope and blank, modal and length controls.
+基模激励、相同间距短平行段|Fundamental launch and short parallel overlap at similar spacing
+最强奇模、1% 奇模及长平行段|Strongest odd mode, 1% odd mode and long overlap
+距离、重叠长度、模态份额|Gap, overlap length and modal fraction
+同一局部弱耦合假设及固定接收定义|Common local weak-coupling assumptions and receiver
+三条代表性记录及距离、长度扫描，另核查数值下限|Three representative records with gap and length sweeps plus floor checks
+条件功率比 dB 与空白差|Conditional power ratio in dB and blank margin
+奇模情景 50.19 µm、6.75 mm 为 −46.63 dB，50 µm、108.75 mm 为 −22.21 dB。短段基模数值未分辨。|The odd-mode scenarios give −46.63 dB at 50.19 µm over 6.75 mm and −22.21 dB at 50 µm over 108.75 mm. The short fundamental case is unresolved.
+在给定模型内，重叠长度和模式会改变局部耦合。|Overlap and mode affect local coupling in this model.
+局部情景不能作为全板绝对串扰，两段长度与间距并非严格单因素。|Local scenarios do not quantify board crosstalk. Both length and gap vary.
+@XT-03|全板绝对串扰的可辨识性审查|Identifiability of absolute board crosstalk|串扰覆盖|Crosstalk coverage|D|边界|6h, 8h, S6|xtCover xtData xtCounts p5N p5O ctp1 ctp2 gpuReport
+现有结果能否确定全板有向通道串扰？|Can the available evidence determine absolute directed board crosstalk?
+把几何覆盖、工程压力值、局部通过和全链定标分列。|Separate geometric coverage, stress estimates, local passes and calibrated transfer.
+几何与条件耦合模型|Geometry and conditional coupling models
+具备绝对端口及接收定标的全链传输|End-to-end transfer with calibrated absolute ports and receivers
+证据门槛和通道对|Qualification gate and ordered channel pair
+按布局独立统计，排除自通道|Count each layout separately and exclude diagonal entries
+11 板 × 1,024 × 1,023 个有向位置，核查覆盖清单|Coverage audit of 11 boards × 1,024 × 1,023 directed entries
+具备绝对原生证据的槽位数|Entries with qualified absolute native evidence
+0/11,523,072 个位置通过全链绝对标定。|0/11,523,072 entries have qualified absolute end-to-end calibration.
+只能给出覆盖率与条件压力。|Only coverage and conditional stress can be reported.
+缺证据的量保持缺失，不能声称绝对零串扰或全板排名。|Leave missing values missing. Neither zero crosstalk nor absolute board ranks are established.

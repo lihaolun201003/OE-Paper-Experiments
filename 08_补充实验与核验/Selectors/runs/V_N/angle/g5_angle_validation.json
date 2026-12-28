@@ -1,0 +1,1838 @@
+{
+  "schema": "g5_angle_validation_v1",
+  "generator": "g5/validate_g5_angle.py",
+  "generator_version": "1.0.0",
+  "independence": {
+    "project_modules_imported": [],
+    "allowed_dependencies": [
+      "python-stdlib"
+    ],
+    "note": "geometry algebra re-implemented from scratch; no project module is imported"
+  },
+  "theta_min_deg": 5.0,
+  "tolerances": {
+    "same_height_dz_mm": 1e-09,
+    "chain_end_mm": 1e-07,
+    "clearance_mm": 0.08,
+    "grid_cell_mm": 1.0,
+    "parallel_rel": 1e-13,
+    "collinear_tol_mm": 1e-09,
+    "tangency_rel": 1e-12,
+    "param_tol_mm": 1e-07,
+    "angle_tol_rad": 1e-10,
+    "coincident_center_tol_mm": 1e-09,
+    "coincident_radius_tol_mm": 1e-09,
+    "point_dedupe_tol_mm": 1e-06,
+    "threshold_guard_deg": 1e-09
+  },
+  "z_label_source": "routes-document:process.plane_heights_mm/interface_planes",
+  "z_labels": [
+    {
+      "z_mm": -0.325,
+      "z_label": "L2"
+    },
+    {
+      "z_mm": -0.275,
+      "z_label": "L3"
+    },
+    {
+      "z_mm": -0.225,
+      "z_label": "L4"
+    },
+    {
+      "z_mm": -0.175,
+      "z_label": "L5"
+    },
+    {
+      "z_mm": -0.125,
+      "z_label": "L6"
+    },
+    {
+      "z_mm": -0.075,
+      "z_label": "L7"
+    },
+    {
+      "z_mm": -0.025,
+      "z_label": "L20"
+    },
+    {
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE"
+    },
+    {
+      "z_mm": 0.075,
+      "z_label": "L8"
+    },
+    {
+      "z_mm": 0.125,
+      "z_label": "L9"
+    },
+    {
+      "z_mm": 0.175,
+      "z_label": "L10"
+    },
+    {
+      "z_mm": 0.225,
+      "z_label": "L11"
+    },
+    {
+      "z_mm": 0.275,
+      "z_label": "L12"
+    },
+    {
+      "z_mm": 0.325,
+      "z_label": "L13"
+    },
+    {
+      "z_mm": 0.375,
+      "z_label": "L14"
+    },
+    {
+      "z_mm": 0.425,
+      "z_label": "L15"
+    },
+    {
+      "z_mm": 0.475,
+      "z_label": "L16"
+    },
+    {
+      "z_mm": 0.525,
+      "z_label": "Z2_INTERFACE"
+    },
+    {
+      "z_mm": 0.575,
+      "z_label": "L17"
+    },
+    {
+      "z_mm": 0.625,
+      "z_label": "L18"
+    }
+  ],
+  "summary": {
+    "total_crossings": 1260,
+    "unique_route_pairs": 1208,
+    "routes_with_crossings": 644,
+    "max_crossings_per_route": 17,
+    "max_crossings_route_ids": [
+      559
+    ],
+    "min_angle_deg": 5.70214845965403,
+    "min_angle_crossing_id": 542,
+    "n_lt_theta_min": 0,
+    "n_lt_45": 249,
+    "n_lt_5": 0,
+    "D_theta_deg": 0.0,
+    "D_max_deg": 0.0,
+    "overlap_event_count": 0,
+    "overlap_route_pair_count": 0,
+    "coincident_no_overlap_event_count": 0,
+    "endpoint_touch_count": 0,
+    "tangent_or_near_tangent_count": 0,
+    "clearance_violation_count": 0,
+    "clearance_min_non_crossing_mm": 0.0868534410258086,
+    "clearance_min_non_crossing_evidence": {
+      "distance_mm": 0.0868534410258086,
+      "z_mm": -0.125,
+      "route_a": 105,
+      "route_b": 106,
+      "x_mm": 31.90625,
+      "y_mm": 132.66783434561165
+    },
+    "residual_max_mm": 3.019806626980426e-14,
+    "raw_primitive_pairs": 13594,
+    "raw_crossing_hits": 1275,
+    "multi_point_primitive_pairs": 0,
+    "multi_point_primitive_pair_hits": 0,
+    "duplicate_hit_groups_merged": 11,
+    "duplicate_angle_spread_max_deg": 4.263256414560601e-14,
+    "verdict_pass_45": true,
+    "verdict": {
+      "pass_45": true,
+      "no_angle_violations": true,
+      "no_overlaps": true,
+      "no_endpoint_touches": true,
+      "no_clearance_violations": true,
+      "reasons": []
+    },
+    "verdict_fail_reasons": [],
+    "theta_min_deg": 5.0,
+    "clearance_limit_mm": 0.08,
+    "heights": 20,
+    "primitives": 6004,
+    "routes": 1024,
+    "timing_seconds": 0.769
+  },
+  "per_height": [
+    {
+      "z_mm": -0.325,
+      "z_label": "L2",
+      "n_crossings": 2,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 47.90303512999076,
+      "min_angle_crossing_id": 1,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 3,
+      "worst_routes": [
+        {
+          "route_id": 468,
+          "crossings": 2,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.90303512999076
+        },
+        {
+          "route_id": 26,
+          "crossings": 1,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.90303512999076
+        },
+        {
+          "route_id": 199,
+          "crossings": 1,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 90.0
+        }
+      ]
+    },
+    {
+      "z_mm": -0.275,
+      "z_label": "L3",
+      "n_crossings": 25,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 28.897648688885972,
+      "min_angle_crossing_id": 11,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 27,
+      "worst_routes": [
+        {
+          "route_id": 8,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 29.926434866614255
+        },
+        {
+          "route_id": 129,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 28.897648688885972
+        },
+        {
+          "route_id": 158,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 29.926434866614205
+        },
+        {
+          "route_id": 73,
+          "crossings": 1,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 81.09053625083834
+        },
+        {
+          "route_id": 74,
+          "crossings": 1,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 88.07828412806789
+        }
+      ]
+    },
+    {
+      "z_mm": -0.225,
+      "z_label": "L4",
+      "n_crossings": 0,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": null,
+      "min_angle_crossing_id": null,
+      "total_deficit_deg": 0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 0,
+      "worst_routes": []
+    },
+    {
+      "z_mm": -0.175,
+      "z_label": "L5",
+      "n_crossings": 4,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 9.086389407432684,
+      "min_angle_crossing_id": 30,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 4,
+      "worst_routes": [
+        {
+          "route_id": 108,
+          "crossings": 2,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.086389407432716
+        },
+        {
+          "route_id": 336,
+          "crossings": 2,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.086389407432716
+        },
+        {
+          "route_id": 338,
+          "crossings": 2,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.086389407432684
+        },
+        {
+          "route_id": 436,
+          "crossings": 2,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.086389407432684
+        }
+      ]
+    },
+    {
+      "z_mm": -0.125,
+      "z_label": "L6",
+      "n_crossings": 97,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 9.068721546032648,
+      "min_angle_crossing_id": 92,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 46,
+      "worst_routes": [
+        {
+          "route_id": 121,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 39.48803229994729
+        },
+        {
+          "route_id": 130,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.068721546032648
+        },
+        {
+          "route_id": 131,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.068721546032648
+        },
+        {
+          "route_id": 35,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 29.44437692963042
+        },
+        {
+          "route_id": 155,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 61.096665460152686
+        }
+      ]
+    },
+    {
+      "z_mm": -0.075,
+      "z_label": "L7",
+      "n_crossings": 76,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 5.731967965197736,
+      "min_angle_crossing_id": 132,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 42,
+      "worst_routes": [
+        {
+          "route_id": 32,
+          "crossings": 15,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 18.194872338766753
+        },
+        {
+          "route_id": 7,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 14.835111581975758
+        },
+        {
+          "route_id": 493,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 14.835111581975738
+        },
+        {
+          "route_id": 101,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 36.2464764734779
+        },
+        {
+          "route_id": 499,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.068721546032698
+        }
+      ]
+    },
+    {
+      "z_mm": -0.025,
+      "z_label": "L20",
+      "n_crossings": 73,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 9.696321053520712,
+      "min_angle_crossing_id": 206,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 35,
+      "worst_routes": [
+        {
+          "route_id": 496,
+          "crossings": 11,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 15.309256364927545
+        },
+        {
+          "route_id": 173,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 15.309256364927545
+        },
+        {
+          "route_id": 172,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 408,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 39.346148037796596
+        },
+        {
+          "route_id": 494,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 10.475313843229454
+        }
+      ]
+    },
+    {
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE",
+      "n_crossings": 76,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 5.731967965197567,
+      "min_angle_crossing_id": 279,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 37,
+      "worst_routes": [
+        {
+          "route_id": 495,
+          "crossings": 15,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 45.572995999194305
+        },
+        {
+          "route_id": 148,
+          "crossings": 13,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.696321053520977
+        },
+        {
+          "route_id": 228,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 8.109614455994173
+        },
+        {
+          "route_id": 432,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 5.731967965197567
+        },
+        {
+          "route_id": 159,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 49.875965406483594
+        }
+      ]
+    },
+    {
+      "z_mm": 0.075,
+      "z_label": "L8",
+      "n_crossings": 67,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 5.731967965197765,
+      "min_angle_crossing_id": 354,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 35,
+      "worst_routes": [
+        {
+          "route_id": 157,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 12.838568140984037
+        },
+        {
+          "route_id": 974,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.918307751489115
+        },
+        {
+          "route_id": 203,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 43.41303754089985
+        },
+        {
+          "route_id": 210,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 10.475313843229477
+        },
+        {
+          "route_id": 213,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 10.475313843229477
+        }
+      ]
+    },
+    {
+      "z_mm": 0.125,
+      "z_label": "L9",
+      "n_crossings": 96,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 45.321735993980376,
+      "min_angle_crossing_id": 504,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 45,
+      "worst_routes": [
+        {
+          "route_id": 741,
+          "crossings": 12,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.36989113214572
+        },
+        {
+          "route_id": 705,
+          "crossings": 11,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.36989113214566
+        },
+        {
+          "route_id": 597,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.36989113214566
+        },
+        {
+          "route_id": 745,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.35801615997222
+        },
+        {
+          "route_id": 537,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.15635695640366
+        }
+      ]
+    },
+    {
+      "z_mm": 0.175,
+      "z_label": "L10",
+      "n_crossings": 75,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 5.70214845965403,
+      "min_angle_crossing_id": 542,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 38,
+      "worst_routes": [
+        {
+          "route_id": 31,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 34.02555148252236
+        },
+        {
+          "route_id": 742,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 5.70214845965403
+        },
+        {
+          "route_id": 15,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 9.696321053520652
+        },
+        {
+          "route_id": 16,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 13.729132675412606
+        },
+        {
+          "route_id": 743,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 16.345509736731252
+        }
+      ]
+    },
+    {
+      "z_mm": 0.225,
+      "z_label": "L11",
+      "n_crossings": 79,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 10.475313843229427,
+      "min_angle_crossing_id": 633,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 33,
+      "worst_routes": [
+        {
+          "route_id": 40,
+          "crossings": 11,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 21.03946978131717
+        },
+        {
+          "route_id": 623,
+          "crossings": 11,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 10.475313843229427
+        },
+        {
+          "route_id": 527,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 10.475313843229427
+        },
+        {
+          "route_id": 5,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.64597148287257
+        },
+        {
+          "route_id": 104,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 31.30374527072034
+        }
+      ]
+    },
+    {
+      "z_mm": 0.275,
+      "z_label": "L12",
+      "n_crossings": 46,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 10.475313843229133,
+      "min_angle_crossing_id": 671,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 25,
+      "worst_routes": [
+        {
+          "route_id": 672,
+          "crossings": 13,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 10.475313843229133
+        },
+        {
+          "route_id": 669,
+          "crossings": 11,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 36.18659753346727
+        },
+        {
+          "route_id": 706,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 42.356790217338485
+        },
+        {
+          "route_id": 707,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 42.833428066067185
+        },
+        {
+          "route_id": 738,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 18.194872338766757
+        }
+      ]
+    },
+    {
+      "z_mm": 0.325,
+      "z_label": "L13",
+      "n_crossings": 44,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 14.668393970415606,
+      "min_angle_crossing_id": 717,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 24,
+      "worst_routes": [
+        {
+          "route_id": 559,
+          "crossings": 17,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 14.668393970415606
+        },
+        {
+          "route_id": 744,
+          "crossings": 12,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 36.643497810511064
+        },
+        {
+          "route_id": 631,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 39.33573086240173
+        },
+        {
+          "route_id": 634,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 59.181686863010036
+        },
+        {
+          "route_id": 638,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 39.33573086240173
+        }
+      ]
+    },
+    {
+      "z_mm": 0.375,
+      "z_label": "L14",
+      "n_crossings": 72,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 35.24750699205259,
+      "min_angle_crossing_id": 820,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 40,
+      "worst_routes": [
+        {
+          "route_id": 665,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 533,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 541,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 569,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.93293519750481
+        },
+        {
+          "route_id": 513,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 35.24750699205259
+        }
+      ]
+    },
+    {
+      "z_mm": 0.425,
+      "z_label": "L15",
+      "n_crossings": 96,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 46.268658649520596,
+      "min_angle_crossing_id": 925,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 43,
+      "worst_routes": [
+        {
+          "route_id": 710,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 746,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 542,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 570,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.15635695640366
+        },
+        {
+          "route_id": 698,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.15635695640366
+        }
+      ]
+    },
+    {
+      "z_mm": 0.475,
+      "z_label": "L16",
+      "n_crossings": 69,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 36.86989764584404,
+      "min_angle_crossing_id": 936,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 38,
+      "worst_routes": [
+        {
+          "route_id": 670,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.1563569564036
+        },
+        {
+          "route_id": 630,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.35801615997221
+        },
+        {
+          "route_id": 546,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.93293519750479
+        },
+        {
+          "route_id": 518,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.35801615997218
+        },
+        {
+          "route_id": 534,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.35801615997221
+        }
+      ]
+    },
+    {
+      "z_mm": 0.525,
+      "z_label": "Z2_INTERFACE",
+      "n_crossings": 89,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 12.838568140984032,
+      "min_angle_crossing_id": 1011,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 42,
+      "worst_routes": [
+        {
+          "route_id": 737,
+          "crossings": 12,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 12.838568140984037
+        },
+        {
+          "route_id": 632,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.1563569564036
+        },
+        {
+          "route_id": 544,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 572,
+          "crossings": 9,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.1563569564036
+        },
+        {
+          "route_id": 536,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        }
+      ]
+    },
+    {
+      "z_mm": 0.575,
+      "z_label": "L17",
+      "n_crossings": 97,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 46.268658649520646,
+      "min_angle_crossing_id": 1088,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 52,
+      "worst_routes": [
+        {
+          "route_id": 627,
+          "crossings": 12,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 683,
+          "crossings": 10,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.3580161599722
+        },
+        {
+          "route_id": 555,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.35801615997221
+        },
+        {
+          "route_id": 583,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 46.35801615997223
+        },
+        {
+          "route_id": 655,
+          "crossings": 6,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 48.509183144348164
+        }
+      ]
+    },
+    {
+      "z_mm": 0.625,
+      "z_label": "L18",
+      "n_crossings": 77,
+      "n_below_45": 0,
+      "n_below_5": 0,
+      "min_angle_deg": 45.90420151866806,
+      "min_angle_crossing_id": 1258,
+      "total_deficit_deg": 0.0,
+      "max_deficit_deg": 0.0,
+      "routes_involved": 42,
+      "worst_routes": [
+        {
+          "route_id": 700,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 712,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 748,
+          "crossings": 8,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.15635695640364
+        },
+        {
+          "route_id": 516,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        },
+        {
+          "route_id": 600,
+          "crossings": 7,
+          "n_lt": 0,
+          "deficit_deg": 0.0,
+          "min_angle_deg": 47.156356956403656
+        }
+      ]
+    }
+  ],
+  "histogram": {
+    "bins_deg": [
+      "[0,5)",
+      "[5,10)",
+      "[10,20)",
+      "[20,30)",
+      "[30,40)",
+      "[40,45)",
+      "[45,60)",
+      "[60,75)",
+      "[75,90]"
+    ],
+    "counts": [
+      0,
+      21,
+      48,
+      43,
+      80,
+      57,
+      714,
+      177,
+      120
+    ],
+    "edges_deg": [
+      0.0,
+      5.0,
+      10.0,
+      20.0,
+      30.0,
+      40.0,
+      45.0,
+      60.0,
+      75.0,
+      90.0
+    ]
+  },
+  "worst_routes": [
+    {
+      "route_id": 559,
+      "crossings": 17,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 14.668393970415606,
+      "heights": 1
+    },
+    {
+      "route_id": 32,
+      "crossings": 15,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 18.194872338766753,
+      "heights": 1
+    },
+    {
+      "route_id": 495,
+      "crossings": 15,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 45.572995999194305,
+      "heights": 1
+    },
+    {
+      "route_id": 148,
+      "crossings": 13,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 9.696321053520977,
+      "heights": 1
+    },
+    {
+      "route_id": 496,
+      "crossings": 13,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 15.309256364927545,
+      "heights": 2
+    },
+    {
+      "route_id": 672,
+      "crossings": 13,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 10.475313843229133,
+      "heights": 1
+    },
+    {
+      "route_id": 627,
+      "crossings": 12,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 47.156356956403656,
+      "heights": 1
+    },
+    {
+      "route_id": 737,
+      "crossings": 12,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 12.838568140984037,
+      "heights": 1
+    },
+    {
+      "route_id": 741,
+      "crossings": 12,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 46.36989113214572,
+      "heights": 1
+    },
+    {
+      "route_id": 744,
+      "crossings": 12,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 36.643497810511064,
+      "heights": 1
+    },
+    {
+      "route_id": 40,
+      "crossings": 11,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 21.03946978131717,
+      "heights": 1
+    },
+    {
+      "route_id": 623,
+      "crossings": 11,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 10.475313843229427,
+      "heights": 1
+    },
+    {
+      "route_id": 669,
+      "crossings": 11,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 36.18659753346727,
+      "heights": 1
+    },
+    {
+      "route_id": 705,
+      "crossings": 11,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 46.36989113214566,
+      "heights": 1
+    },
+    {
+      "route_id": 31,
+      "crossings": 10,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 34.02555148252236,
+      "heights": 1
+    },
+    {
+      "route_id": 121,
+      "crossings": 10,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 39.48803229994729,
+      "heights": 1
+    },
+    {
+      "route_id": 527,
+      "crossings": 10,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 10.475313843229427,
+      "heights": 1
+    },
+    {
+      "route_id": 632,
+      "crossings": 10,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 47.1563569564036,
+      "heights": 1
+    },
+    {
+      "route_id": 670,
+      "crossings": 10,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 47.1563569564036,
+      "heights": 1
+    },
+    {
+      "route_id": 683,
+      "crossings": 10,
+      "n_lt": 0,
+      "deficit_deg": 0.0,
+      "min_angle_deg": 46.3580161599722,
+      "heights": 1
+    }
+  ],
+  "worst_crossings": [
+    {
+      "crossing_id": 542,
+      "z_mm": 0.175,
+      "z_label": "L10",
+      "route_a": 742,
+      "route_b": 976,
+      "x_mm": 52.612141239277705,
+      "y_mm": 26.7760369,
+      "angle_deg": 5.70214845965403,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 134.0415213643081,
+      "s_b_mm": 31.481310934467118,
+      "theta_margin_deg": 0.7021484596540297,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "E09:2:15",
+      "target_a": "S02:2:8",
+      "source_b": "S08:2:9",
+      "target_b": "W03:2:14",
+      "plane_a": 10,
+      "plane_b": 10,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 3.552713678800501e-15,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 279,
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE",
+      "route_a": 432,
+      "route_b": 435,
+      "x_mm": 11.64393581060659,
+      "y_mm": 42.125,
+      "angle_deg": 5.731967965197567,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 11.64393581060659,
+      "s_b_mm": 139.5842543195483,
+      "theta_margin_deg": 0.7319679651975672,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "W05:1:3",
+      "target_a": "E03:1:5",
+      "source_b": "E04:1:5",
+      "target_b": "W05:1:4",
+      "plane_a": 1001,
+      "plane_b": 1001,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 287,
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE",
+      "route_a": 417,
+      "route_b": 432,
+      "x_mm": 35.91392434102438,
+      "y_mm": 42.125,
+      "angle_deg": 5.731967965197726,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 37.14211447117928,
+      "s_b_mm": 35.91392434102438,
+      "theta_margin_deg": 0.7319679651977262,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "W04:1:5",
+      "target_a": "E05:1:4",
+      "source_b": "W05:1:3",
+      "target_b": "E03:1:5",
+      "plane_a": 1001,
+      "plane_b": 1001,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 132,
+      "z_mm": -0.075,
+      "z_label": "L7",
+      "route_a": 28,
+      "route_b": 29,
+      "x_mm": 15.625,
+      "y_mm": 142.30880626103638,
+      "angle_deg": 5.731967965197736,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 5.002085680577029,
+      "s_b_mm": 148.40691613744403,
+      "theta_margin_deg": 0.731967965197736,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "N02:1:4",
+      "target_a": "S04:1:2",
+      "source_b": "S05:1:2",
+      "target_b": "N02:1:5",
+      "plane_a": 7,
+      "plane_b": 7,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 354,
+      "z_mm": 0.075,
+      "z_label": "L8",
+      "route_a": 423,
+      "route_b": 426,
+      "x_mm": 6.975075058177673,
+      "y_mm": 34.37500000000001,
+      "angle_deg": 5.731967965197765,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 5.002085680577029,
+      "s_b_mm": 150.37767009775285,
+      "theta_margin_deg": 0.7319679651977653,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "W04:1:7",
+      "target_a": "E07:1:4",
+      "source_b": "E08:1:4",
+      "target_b": "W04:1:8",
+      "plane_a": 8,
+      "plane_b": 8,
+      "residual_a_mm": 7.105427357601002e-15,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 418,
+      "z_mm": 0.075,
+      "z_label": "L8",
+      "route_a": 237,
+      "route_b": 426,
+      "x_mm": 144.15376482224684,
+      "y_mm": 69.125,
+      "angle_deg": 7.401999687713055,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 173.04632565677562,
+      "s_b_mm": 3.8756779734655478,
+      "theta_margin_deg": 2.4019996877130554,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "W03:1:8",
+      "target_a": "E08:1:3",
+      "source_b": "E08:1:4",
+      "target_b": "W04:1:8",
+      "plane_a": 8,
+      "plane_b": 8,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 3.552713678800501e-15,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 391,
+      "z_mm": 0.075,
+      "z_label": "L8",
+      "route_a": 230,
+      "route_b": 413,
+      "x_mm": 123.28871863695504,
+      "y_mm": 125.375,
+      "angle_deg": 8.10961445599411,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 125.2300623598554,
+      "s_b_mm": 26.491219510191897,
+      "theta_margin_deg": 3.1096144559941106,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "W12:1:14",
+      "target_a": "E14:1:12",
+      "source_b": "E13:1:14",
+      "target_b": "W14:1:13",
+      "plane_a": 8,
+      "plane_b": 8,
+      "residual_a_mm": 1.4210854715202004e-14,
+      "residual_b_mm": 3.552713678800501e-15,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 278,
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE",
+      "route_a": 225,
+      "route_b": 228,
+      "x_mm": 3.5266839949164677,
+      "y_mm": 24.625,
+      "angle_deg": 8.109614455994173,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 3.5384868331106767,
+      "s_b_mm": 151.6766198691036,
+      "theta_margin_deg": 3.1096144559941727,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "W03:1:4",
+      "target_a": "E04:1:3",
+      "source_b": "E05:1:3",
+      "target_b": "W03:1:5",
+      "plane_a": 1001,
+      "plane_b": 1001,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 286,
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE",
+      "route_a": 228,
+      "route_b": 411,
+      "x_mm": 24.72995239372682,
+      "y_mm": 24.625,
+      "angle_deg": 8.109614455994192,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 130.47335147029327,
+      "s_b_mm": 26.49121951019187,
+      "theta_margin_deg": 3.1096144559941923,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "E05:1:3",
+      "target_a": "W03:1:5",
+      "source_b": "W04:1:3",
+      "target_b": "E03:1:4",
+      "plane_a": 1001,
+      "plane_b": 1001,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 419,
+      "z_mm": 0.075,
+      "z_label": "L8",
+      "route_a": 419,
+      "route_b": 422,
+      "x_mm": 144.67389899061698,
+      "y_mm": 116.125,
+      "angle_deg": 8.54907883052166,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 3.3572154061158592,
+      "s_b_mm": 127.70929981788572,
+      "theta_margin_deg": 3.54907883052166,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "E13:1:12",
+      "target_a": "W12:1:13",
+      "source_b": "W11:1:13",
+      "target_b": "E13:1:11",
+      "plane_a": 8,
+      "plane_b": 8,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 92,
+      "z_mm": -0.125,
+      "z_label": "L6",
+      "route_a": 130,
+      "route_b": 131,
+      "x_mm": 68.875,
+      "y_mm": 55.46700946845469,
+      "angle_deg": 9.068721546032648,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 85.40659652090929,
+      "s_b_mm": 91.29994382349639,
+      "theta_margin_deg": 4.0687215460326485,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "S02:1:8",
+      "target_a": "N08:1:2",
+      "source_b": "N08:1:3",
+      "target_b": "S03:1:8",
+      "plane_a": 6,
+      "plane_b": 6,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 3.552713678800501e-15,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 191,
+      "z_mm": -0.075,
+      "z_label": "L7",
+      "route_a": 478,
+      "route_b": 499,
+      "x_mm": 115.625,
+      "y_mm": 144.1501722966663,
+      "angle_deg": 9.068721546032698,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 3.165580998496422,
+      "s_b_mm": 3.152380053229623,
+      "theta_margin_deg": 4.068721546032698,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "N13:1:10",
+      "target_a": "S10:1:13",
+      "source_b": "N13:1:9",
+      "target_b": "S09:1:13",
+      "plane_a": 7,
+      "plane_b": 7,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 30,
+      "z_mm": -0.175,
+      "z_label": "L5",
+      "route_a": 338,
+      "route_b": 436,
+      "x_mm": 108.77386027581264,
+      "y_mm": 130.87258384183386,
+      "angle_deg": 9.086389407432684,
+      "kind_a": "arc",
+      "kind_b": "arc",
+      "s_a_mm": 84.77330848004819,
+      "s_b_mm": 17.600971424638654,
+      "theta_margin_deg": 4.086389407432684,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "E09:1:1",
+      "target_a": "E16:1:8",
+      "source_b": "N13:1:12",
+      "target_b": "S12:1:13",
+      "plane_a": 5,
+      "plane_b": 5,
+      "residual_a_mm": 8.881784197001252e-15,
+      "residual_b_mm": 8.881784197001252e-15,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 29,
+      "z_mm": -0.175,
+      "z_label": "L5",
+      "route_a": 108,
+      "route_b": 336,
+      "x_mm": 41.22613972418739,
+      "y_mm": 19.127416158166184,
+      "angle_deg": 9.086389407432716,
+      "kind_a": "arc",
+      "kind_b": "arc",
+      "s_a_mm": 17.60097142463869,
+      "s_b_mm": 84.77330848004813,
+      "theta_margin_deg": 4.086389407432716,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "S04:1:5",
+      "target_a": "N05:1:4",
+      "source_b": "W08:1:16",
+      "target_b": "W01:1:9",
+      "plane_a": 5,
+      "plane_b": 5,
+      "residual_a_mm": 1.7763568394002505e-15,
+      "residual_b_mm": 1.7763568394002505e-15,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 590,
+      "z_mm": 0.175,
+      "z_label": "L10",
+      "route_a": 15,
+      "route_b": 699,
+      "x_mm": 142.875,
+      "y_mm": 121.20544831923158,
+      "angle_deg": 9.696321053520652,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 153.2910537377117,
+      "s_b_mm": 23.98947758487112,
+      "theta_margin_deg": 4.696321053520652,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "S10:1:16",
+      "target_a": "N16:1:10",
+      "source_b": "N16:2:11",
+      "target_b": "W06:2:1",
+      "plane_a": 10,
+      "plane_b": 10,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 3.552713678800501e-15,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 329,
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE",
+      "route_a": 239,
+      "route_b": 428,
+      "x_mm": 111.21668729963785,
+      "y_mm": 80.875,
+      "angle_deg": 9.696321053520702,
+      "kind_a": "line",
+      "kind_b": "arc",
+      "s_a_mm": 69.65720250420904,
+      "s_b_mm": 111.23080350400164,
+      "theta_margin_deg": 4.696321053520702,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "E14:1:9",
+      "target_a": "W09:1:14",
+      "source_b": "W09:1:13",
+      "target_b": "E13:1:9",
+      "plane_a": 1001,
+      "plane_b": 1001,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 206,
+      "z_mm": -0.025,
+      "z_label": "L20",
+      "route_a": 476,
+      "route_b": 497,
+      "x_mm": 11.354734889319834,
+      "y_mm": 124.625,
+      "angle_deg": 9.696321053520712,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 156.62769137481965,
+      "s_b_mm": 167.53782594520897,
+      "theta_margin_deg": 4.6963210535207125,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "E10:1:14",
+      "target_a": "W14:1:10",
+      "source_b": "E09:1:14",
+      "target_b": "W14:1:9",
+      "plane_a": 20,
+      "plane_b": 20,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 202,
+      "z_mm": -0.075,
+      "z_label": "L7",
+      "route_a": 430,
+      "route_b": 451,
+      "x_mm": 134.125,
+      "y_mm": 134.63854401917717,
+      "angle_deg": 9.696321053520743,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 12.67812453508254,
+      "s_b_mm": 12.66400833071875,
+      "theta_margin_deg": 4.696321053520743,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "N15:1:12",
+      "target_a": "S12:1:15",
+      "source_b": "N15:1:11",
+      "target_b": "S11:1:15",
+      "plane_a": 7,
+      "plane_b": 7,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 277,
+      "z_mm": -0.025,
+      "z_label": "L20",
+      "route_a": 477,
+      "route_b": 498,
+      "x_mm": 145.071214500044,
+      "y_mm": 34.375,
+      "angle_deg": 9.696321053520744,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 2.9615727350016914,
+      "s_b_mm": 2.947456530637899,
+      "theta_margin_deg": 4.6963210535207445,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "E04:1:7",
+      "target_a": "W07:1:4",
+      "source_b": "E04:1:8",
+      "target_b": "W08:1:4",
+      "plane_a": 20,
+      "plane_b": 20,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    },
+    {
+      "crossing_id": 304,
+      "z_mm": 0.025,
+      "z_label": "Z1_INTERFACE",
+      "route_a": 148,
+      "route_b": 225,
+      "x_mm": 90.39223631443703,
+      "y_mm": 33.12500000000001,
+      "angle_deg": 9.696321053520977,
+      "kind_a": "arc",
+      "kind_b": "line",
+      "s_a_mm": 102.65181074733454,
+      "s_b_mm": 92.16530626909628,
+      "theta_margin_deg": 4.696321053520977,
+      "pass_45": true,
+      "pass_5": true,
+      "source_a": "W01:1:5",
+      "target_a": "E05:1:1",
+      "source_b": "W03:1:4",
+      "target_b": "E04:1:3",
+      "plane_a": 1001,
+      "plane_b": 1001,
+      "residual_a_mm": 0.0,
+      "residual_b_mm": 0.0,
+      "deficit_deg": 0.0,
+      "n_duplicate_hits": 1
+    }
+  ],
+  "overlap_events": [],
+  "endpoint_touch_events": [],
+  "tangent_or_near_tangent_events": [],
+  "clearance_violations": [],
+  "skipped": {
+    "unknown_primitive_kind": 0,
+    "missing_z": 0
+  }
+}

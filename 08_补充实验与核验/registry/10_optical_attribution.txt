@@ -1,0 +1,25 @@
+@SYS-08|完整输入板和重组选路的同模型损耗对照|Predicted loss of intact source boards and recombined layouts|输入与重组|Inputs vs recombination|B|主文|8a, S8|sourceMeans sourceRanges sourcePairs sourceDelta sourceChannels sourceAdmission sourceInvocation sourceDevices deviceKeys priceRule priceInputs priceFail sourceCode pricePack devicePack compCost compCheck checkComp repeatCost repeatCostCode libCost libSrc fullProof repLib deviceLib recipes
+最终峰值在任何完整输入中是否已经出现？哪些变化来自重新选路？|Did any intact input already attain the reported peak, and what did recombination change?
+固定每个整路对象的器件价格，分开输入板、仅计数的可行解和按接收目标选路的解。|Keep route costs fixed and separate intact boards, count-only selections and receiver-specific objectives.
+同一库的全部 24 份输入，分别标出最低升降和最低峰值的原板|All 24 inputs. Identify the boards with the lowest count and the lowest peak separately
+三份代表选解及两份只计数的重求解。删项库单列|Three reported representatives and two count-only re-solves. Label the reduced library separately
+完整保留或组合已有线路，选择的目标|Intact or recombined routes and choice of objective
+端口、零交叉、20 高度、两种接收各自统一计价。另在 1,778 次内比较|Same ports, zero crossings, 20 levels and fixed prices within each receiver. Also compare at 1,778
+29 板各 1,024 路，9,427 项器件分量复核，10 组配对。无新传播仿真|29 boards of 1,024 routes, all 9,427 component costs checked, 10 matched comparisons. No new propagation runs
+升降、均值、峰值、P95、P99、超阈数、逐路差和缺细档标记|Transitions, mean, peak, P95, P99, exceedances, paired changes and guarded flags
+原板最低峰值 1.394421 dB，1,817 次，均值 0.808115 dB。峰值优先解达到同一峰值，少 39 次，均值低 12.593 mdB。|The lowest source peak was 1.394421 dB at 1,817 transitions and a mean of 0.808115 dB. Peak-first selection matches it with 39 fewer transitions and a 12.593 mdB lower mean.
+新增证据是同时达到最低次数和名义最低峰值，并降低均值。|The gain is joint attainment of both the minimum count and nominal peak with a lower mean.
+完整输入的升降数不同，共享候选。组间差值不等于单独目标效应。|Counts vary among source boards and candidates overlap. Between-board differences do not isolate a single objective.
+
+@SYS-09|保持最少升降时降低峰值所需的最少改线数|Fewest route changes needed for the peak minimum at fixed transitions|最少改线数|Minimum route changes|D|主文|8d, S8|compProof compBoard compRoutes minRoute compSearch compThree compGeometry compValid compCheck compExclude compCost compRule compCode checkComp libCost fullProof sourceMeans sourceChannels repeatCost
+从均值最优板出发，保持 1,778 次升降且达到最低名义峰值至少要改变几条线？|Starting from the mean optimum, how many routes must change to attain the minimum nominal peak at 1,778 transitions?
+以各通道最小损耗的最大值为下界，找出必换走法，逐项排除不足的改动集合。|Bound the peak by the largest per-net minimum. Identify the required option and exclude smaller edit sets.
+均值最优板及只替换第 610 路的全部 11 种选择，含原走法|Mean optimum and all 11 choices on route 610, including its original route
+允许再改一路或两路，用完整几何及代价验收。峰值优先板作参照|Permit one or two more changes and check full geometry and costs. Retain the peak-first board as reference
+相对于固定均值解改变整路对象的数量|Number of whole-route objects changed relative to the fixed mean optimum
+9,427 候选、1,024 路、零交叉、名义基模计价。1,779 次的单线板仅诊断|9,427 options, 1,024 routes, zero crossings and nominal fundamental-mode prices. The one-edit 1,779 case is diagnostic
+检查第 610 路全部走法，再查 8,393 种第二改动，三路按约束筛选并验收。无随机搜索|All options on route 610 and 8,393 possible second edits, then filter triples and verify a witness. No stochastic search
+最少改动数、升降补偿、逐路变化、均值与峰值、配对互斥见证|Minimum edits, count balance, paired route changes, mean, peak and exclusion witnesses
+仅改 610 路需 1,779 次。满足次数和峰值的 185 种双路备选全部冲突。改 610/614/615 三路可得 1,778 次、0.795524 / 1.394421 dB。|Changing 610 alone requires 1,779 transitions. All 185 two-edit candidates meeting count and peak conflict. Changing 610, 614 and 615 attains 1,778 and 0.795524 / 1.394421 dB.
+最低峰值和最少升降同时达标最少改三路。原峰值优先板的十二路差异还涉及次级均值目标。|Three edits suffice and are necessary for these two targets. The reported twelve-route difference also reflects secondary mean optimization.
+事后证明，限该起点、路径库和接收器。未证明满足次级均值最优需要十二路。|Post hoc and specific to this start, library and receiver. Twelve changes have not been proved necessary for the secondary mean optimum.

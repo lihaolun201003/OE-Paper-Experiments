@@ -1,0 +1,17 @@
+{
+  "name": "extract_output",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\Revision_03\\02_Figures\\code",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "extract_output.py",
+    "--project",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project",
+    "--output",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\readback\\data"
+  ],
+  "sha256": "0debd2cc597d6963ee8a73ce64d52593454324fc73c0debae1e4c79d61f8afe2",
+  "started": "2026-12-28T07:17:23.401224+00:00",
+  "elapsed_s": 1.478,
+  "rc": 0
+}

@@ -1,0 +1,13 @@
+{
+  "name": "check_bounds",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "check_bounds.py"
+  ],
+  "sha256": "bc01693a30f65a7e89143e79e93bf4dde515c06bda2be8d1863bd33bf5b06a2b",
+  "started": "2026-12-28T06:59:43.889530+00:00",
+  "elapsed_s": 0.585,
+  "rc": 0
+}

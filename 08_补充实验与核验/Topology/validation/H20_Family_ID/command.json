@@ -1,0 +1,14 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-c",
+    "import sys;from pathlib import Path;from four_side_1024.fanout1024.coldstart20 import run_nonc4 as n;n.B.assert_20_height_profile('matched');z=n._validate_dir(n._nonc4(),Path(sys.argv[1]),print);sys.exit(int(not z['validation_pass']))",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Topology\\validation\\H20_Family_ID"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\topo",
+  "rc": 0,
+  "start": "2026-12-28T07:20:53.723341+00:00",
+  "original": "NEW/Topology/results/E1_family_pure/routes_l3d.json",
+  "input_sha": "983bbcbcabef23fe0f786aa2331c00a18d58261e0a9332fc5fd623be2d071c55"
+}

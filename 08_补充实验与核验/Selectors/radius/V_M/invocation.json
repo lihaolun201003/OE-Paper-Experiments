@@ -1,0 +1,19 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\1217\\experiments\\variable_bend_radius_1024\\04_validation\\validate_candidate.py",
+    "--routes",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Selectors\\runs\\V_M\\routes_l3d.json",
+    "--label",
+    "V_M",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Selectors\\radius\\V_M",
+    "--theta-min",
+    "5",
+    "--skip-frozen"
+  ],
+  "seconds": 59.3788135999348,
+  "rc": 0,
+  "sha256": "621ff4c09ce5e902dc08e86857eaa204ab35349972ce874c535b55e23bebe9b5"
+}

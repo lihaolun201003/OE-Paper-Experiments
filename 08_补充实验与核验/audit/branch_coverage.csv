@@ -1,0 +1,14 @@
+﻿repo,ref,commit,commits,files,distinct_in_history,not_at_tip,unique_objects_new,projection,transfer,loss,control,topology,proof,joint,coupling,optics,zero
+AutoRouter-decompiled,refs/heads/cleanup/deduplicate-legacy-autorouter-20261020,e320024db0fb2ff9536f965048e1e38c717afafe,8,6848,6855,7,5167,99,1778,247,420,26,115,,,,
+AutoRouter-decompiled,refs/heads/main,49350c352c45c6577690dd7815184cfcc8661283,23,8696,8702,6,1798,99,2330,249,1386,35,115,86,,,
+AutoRouter-decompiled,refs/tags/v1.0-legacy-exact,df84a1ae34ef0094644b0538c70fb1b7c5c9fd8e,8,32,32,0,6,,2,1,,,,,,,
+OpticalWaveguideRouterNative3D,refs/heads/main,7e8351c74c80823f608eb0c1f25747fc91b5d231,2,310,310,0,254,,,,9,,3,58,,,
+11.9-second-report-all-work,refs/heads/main,833a009b411c75e327088ee02056f670851d1664,40,3097,3105,8,2504,,1438,,2636,470,3,708,,,
+1130-report-materials,refs/heads/main,8c753955674958172792ae50ba9fdd66ea056739,40,8846,8851,5,6871,6915,8504,81,8765,699,1,855,291,65,
+1217-report-materials,refs/heads/codex/rsoft-crossing-angle-convergence,a126185ffbc610d494368a7a914739bc673230d7,28,8515,8515,0,5627,501,1129,469,8350,253,3,49,550,7728,
+1217-report-materials,refs/heads/codex/rsoft-crossing-angle-convergence-p2,db049187d471e78d94a993780cc4e890180a6260,17,10978,10978,0,2471,501,1159,469,10813,253,3,49,550,10191,
+1217-report-materials,refs/heads/codex/rsoft-phase5-optical-validation,27a1c011858c0da46501a6cb1b1f9445b00f1a91,3,9574,9574,0,1096,506,1177,624,9409,254,5,49,915,8787,
+1217-report-materials,refs/heads/experiment/real-engineering-512-import,7d146574c213435b68bccb15a53fcf41578f54dc,3,86,86,0,84,4,84,,84,,,6,,,
+1217-report-materials,refs/heads/experiment/real512-topology-migration-20h-r15,64ad2e87641dd8160ef9b24ac520ebca159e862a,11,778,787,9,0,490,776,,776,249,1,55,,,
+1217-report-materials,refs/heads/main,3f4c4e452def017de3a3838ef64b0483bc7527fc,10,29520,29849,329,13386,538,12907,7486,29355,1049,743,3813,1868,24505,529
+OE_Paper,refs/heads/main,85376430c7a2fa43a2e255ad602501670921b76e,2,1764,1764,0,1333,,17,20,35,19,26,1,,10,

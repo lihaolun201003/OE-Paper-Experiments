@@ -1,0 +1,88 @@
+{
+  "id": "SYS-08",
+  "analysis": "Complete descriptive reanalysis of all 24 source boards in the final library. No new search or optical simulation. Optical outcomes of the paper representatives and both route-741 inputs are known in advance.",
+  "timestamp": "2026-12-28T09:17:52.630352+00:00",
+  "files": {
+    "costs.csv.gz": {
+      "src": "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/library_costs.csv.gz",
+      "sha256": "8cef25b0f0f900fd7d274b38297b87f13dca9d58bda4e62403f693d7b6d74610"
+    },
+    "inputs.csv": {
+      "src": "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/library_sources.csv",
+      "sha256": "2c4ec9c52a45cc8d4f33a9b33b2a21bf69794e9fbde593c58501e150d0168f27"
+    },
+    "O0.json.gz": {
+      "src": "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/O0.json.gz",
+      "sha256": "80b884f3707982e685622147f71644b320394d261282edc09654b7fc34fcbd49"
+    },
+    "O1.json": {
+      "src": "GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/11_loss_aware_milp/O1/routes_ramp.json",
+      "sha256": "2f57b1852aca66d42d3a995fd4642e8cf32fc1ab93bdd70266720577bf61cc33"
+    },
+    "O2.json.gz": {
+      "src": "ROOT/OE_Paper/Revision_03/03_Supplementary/Supporting_Data/O2.json.gz",
+      "sha256": "1068c874d01e2903a55c283c6f84e260d1c4263b6741da28520a031707174727"
+    }
+  },
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/pack_input_costs.py"
+  ],
+  "script": "7b9e04c1dd929da00e948e89a39b0c5c28cc6ddf24e44f802cfe5ad685142b3f",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "inputs": {
+    "inputs.zip": "c017fad340b78afb408ad9c4f88ecb8065eb4d09aae2b6a3c6a3c761d23a24a5",
+    "pricing_inputs.zip": "b259f741e994a70bb5623cd79db23da4381138f2b7f31609c65a0353014b3b1f",
+    "replay/C/routes.json": "3581277f33ce659f837e2508ad024bf18ccf97199a1861c96eff4fb592cc5d96",
+    "replay/F/routes.json": "8a994170ab681554b64cb6ca308948781fc897829315196787f36c1daf7d89a3"
+  },
+  "population": "24 whole boards from result/proof.json in original order, three report representatives O0 O1 O2, two independent count-only solutions from LIB-03. Never use the archived complete boards as random replications.",
+  "control": "All 24 unmodified source layouts. Ranges for source means and peaks use all admitted inputs. Identify the count minimum and the minimum mean and peak independently, keep ties. Counts differ among input boards. Optical contrast at equal minimum count compares the 1778 input, published selection and two optical objectives. The no-tiebreak MILP selection is descriptive only.",
+  "inclusion": "Confirm input and cost digests. Independently check every board from whole curves in original order. Require a full, valid, crossing-free layout meeting the same 20-level rules. Require exact hash matches of all 1024 routes to 9427 costs, no missing or unknown entries. Record failures, do not impute or substitute other boards.",
+  "metrics": "Both nominal receivers. Compute arithmetic dB mean, median, P95, P99 by linear interpolation, peak, counts >=1/1.4/1.5/2 dB, route changes, nonconvergence and guarded flags. Reconcile fundamental components. No extrapolation or new price. Ties by absolute tolerance 1e-9 dB.",
+  "pairs": [
+    [
+      "Input01",
+      "Input00"
+    ],
+    [
+      "Input00",
+      "O0"
+    ],
+    [
+      "Input00",
+      "O1"
+    ],
+    [
+      "Input00",
+      "O2"
+    ],
+    [
+      "Input00",
+      "CountF"
+    ],
+    [
+      "O0",
+      "CountF"
+    ],
+    [
+      "CountC",
+      "CountF"
+    ],
+    [
+      "O0",
+      "O1"
+    ],
+    [
+      "O0",
+      "O2"
+    ],
+    [
+      "O1",
+      "O2"
+    ]
+  ],
+  "direction": "after minus before. Input01 -> Input00 is a one-route replacement. Comparisons against a freely reselected MILP board are descriptive, not geometry ablations.",
+  "random_seed": null
+}

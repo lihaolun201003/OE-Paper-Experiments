@@ -1,0 +1,19 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Optics/run_field.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Optics/runs"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "protocol": "98828215e93cfc7af217fe77a9cef3bb542f8f8c91d7e2a7b6ea79c24141a0e2",
+  "driver_sha256": "0b020aa13c89130dd73c7f1989c31b50c1c53768b3355c829dfc1928a84b38ff",
+  "numpy": "2.2.6",
+  "scipy": "1.15.3",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "utc": "2026-12-28T07:29:40.172261+00:00",
+  "workers": 2,
+  "threads": 1
+}

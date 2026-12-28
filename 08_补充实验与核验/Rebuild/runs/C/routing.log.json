@@ -1,0 +1,19 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\replay8204\\router.exe",
+    "C",
+    "261",
+    "0.272",
+    "0",
+    "35",
+    "0.003",
+    "0.008",
+    "0.016",
+    "2200"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\replay8204",
+  "start": "2026-12-28T08:01:19.082287+00:00",
+  "finish": "2026-12-28T08:01:27.116198+00:00",
+  "rc": 0,
+  "stdin": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\replay8204\\work\\board.in"
+}

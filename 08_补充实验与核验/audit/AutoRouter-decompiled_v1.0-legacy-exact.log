@@ -1,0 +1,8 @@
+c1da72ba334a81eff9a610529fa331335ae044f8	2026-09-29	Replace decompiled prototype with exact Python 3.10 reconstruction
+a18d49dc9d1b5ac82e88c8d39f0470a5151bc9ae	2026-09-29	Add waveguide_calculator.py
+bb707936fae9f1df2a289e9fb41dd526888b1c96	2026-09-29	Add wiring_bend_826.py
+c7343a2dabb470162ea297e6eb9d78d693863aa8	2026-09-29	Add wiring_rect_826.py
+a59b21ae58888c0ccded2f874461e9218655f469	2026-09-29	Add problem_graph.py
+a0926efbd76f5a07f14f53d4b1e02f5744599b00	2026-09-29	Add main.py
+9dc20aafc07b3a82e5671b04a2caab67718504cb	2026-09-29	Add app.py
+f7e8863522c406994a172f203122f710c70274df	2026-09-29	Add README

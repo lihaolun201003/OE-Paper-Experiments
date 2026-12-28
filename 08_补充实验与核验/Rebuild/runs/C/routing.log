@@ -1,0 +1,6 @@
+baseline lifts 8204
+init 0 partial 2581 direct 208 missing 33 ejected 33 failed 0
+init 1 partial 2736 direct 208 missing 2 ejected 2 failed 0
+init 2 partial 2741 direct 208 missing 1 ejected 1 failed 0
+init 3 partial 2746 direct 208 missing 0 ejected 0 failed 0
+-1 changes 0 lifts 2746 worst 8 direct 208 dz 428.2 mm 127812.1933

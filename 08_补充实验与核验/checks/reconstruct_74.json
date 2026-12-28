@@ -1,0 +1,14 @@
+{
+  "name": "reconstruct_74",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\1217\\experiments\\RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "scripts/export_design.py",
+    "--check"
+  ],
+  "sha256": "af9cb614e64a6ac63a6594ab90a3df8a3a47e30ceefdf54ed70ad6d0488f13df",
+  "started": "2026-12-28T07:33:01.877296+00:00",
+  "elapsed_s": 8.67,
+  "rc": 0
+}

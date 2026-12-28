@@ -1,0 +1,47 @@
+{
+  "id": "R3",
+  "question": "Does XY search or transactional neighbor rerouting improve an already feasible zero-crossing design under equal numbers of vertical dynamic programs?",
+  "start": "Per replicate, the first complete P0 board, matched by exact moves.txt and verified board hash. All 208 automatically locked returns remain fixed. The other same-side routes are mutable.",
+  "pairing": [
+    [
+      8854,
+      20261104
+    ],
+    [
+      1144,
+      20261116
+    ],
+    [
+      261,
+      20261130
+    ]
+  ],
+  "arms": {
+    "Z1": [
+      0,
+      0
+    ],
+    "ZG": [
+      0,
+      1
+    ],
+    "XYZ1": [
+      1,
+      0
+    ],
+    "XYZG": [
+      1,
+      1
+    ]
+  },
+  "factors": [
+    "change projection (candidate bank) vs incumbent XY only",
+    "bounded joint displacement policies (price + transaction + up to 3 neighbors) vs single route"
+  ],
+  "budget": 4800,
+  "unit": "nonempty candidate DP calls including failure and neighbor repair calls, no wall-clock criterion",
+  "protocol": "Common shuffled focus orders over 816 routes and shared random variates. 20 levels, step .286 mm. One half of joint-arm depictions propose soft obstruction prices. A blocked transaction may displace at most 3 nonlocked routes and has one hard retry per displaced route. No extra calls after budget. Accept strict lexicographic improvement (lifts, .003*vertical steps+.008*mm). No final polish.",
+  "primary": "validated lifts on complete board at cutoff",
+  "secondary": "length, travel, accepted moves, runtime, number with valid geometry, displacement commits. Each arm isolated, no initialization time comparison. Not a test of netlist cold-start success or of the manual U switch.",
+  "limits": "Three starts from one port map. Equal DP calls, not equal FLOPs. A fixed projection can be re-evaluated. Report every outcome including zeros/negative margins."
+}

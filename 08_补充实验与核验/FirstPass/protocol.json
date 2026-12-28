@@ -1,0 +1,19 @@
+{
+  "registered_utc": "2026-12-28T07:42:24.817311+00:00",
+  "id": "FirstPass",
+  "purpose": "First legal packing before retries. Is a single intermediate height enough to obtain the same coverage?",
+  "pairs": [
+    8854,
+    1144,
+    261
+  ],
+  "arms": {
+    "OneExcursion": 2,
+    "Multiple": 12
+  },
+  "base": "P0 work/board.in and locks.in from the raw connectivity. 20 levels, 208 locked. No prior paths for 816 routes. Never use a solved initial board.",
+  "opportunities": "In one shuffled route pass evaluate key 0 and three other randomly shuffled nonempty slots (or all available if fewer), same order and slots in both arms. Do not change earlier routes, no repair. Hard exclusion. Native DP cap 13, feeZ=.003, feeLength=.008, step=.286. Since 12*.003*9<1, the minimum found within one projection uses the fewest transitions under the hard exclusion. Admit solutions with <=2 versus <=12 transitions, select by (n,.003*travel+.008*length,key).",
+  "primary": "Number routed after one pass. Unrouted IDs kept, no length or cost ranking on partial solutions.",
+  "secondary": "Count actual DP calls and missing routes. Save shadow count of routes at each realized state for which none of the tested XY keys admits <=2 but at least one admits 3..12. Check the resulting partial curve sets independently.",
+  "limits": "Mechanism ablation, not a bound, not free of order effects. Same seed pairs as P0 but intentionally a single pass and no ejection. Equal calls, no time matching."
+}

@@ -1,0 +1,118 @@
+{
+  "driver": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/ArcCut/recover.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/arcreplay1",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/ArcCut/run1"
+  ],
+  "seed": 20261116,
+  "source": "ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/c1_on_20261116/strategy_stats.json",
+  "digest": "fe136e8294f78af87fd0aeb200c5ef308c79cb0781243f45b895c9ca3009313e",
+  "backend": "NEW/Topology/frozen_backend.zip",
+  "overlay": "ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/04_code_changes/four_side_1024/fanout1024/layer2d.py",
+  "checks": [
+    {
+      "file": "four_side_1024\\fanout1024\\coldstart20\\run_multiarc.py",
+      "expected": "6cb897d7641f89ae2af67e0a2b656fd9a3204130fdb1a6c3605e9a97001aec1c",
+      "sha256": "3a50210c7d54f7a98a95a679d4f58421ea1de26eb2fb15de98c39da06b5d9bac",
+      "agrees": false,
+      "executed": false
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\coldstart20\\convert_multiarc20.py",
+      "expected": "f6a7d4604068eb55663be357f5abc9e1dcfb9bf396400598377221c6be3acdd0",
+      "sha256": "f6a7d4604068eb55663be357f5abc9e1dcfb9bf396400598377221c6be3acdd0",
+      "agrees": true,
+      "executed": false
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\layer2d.py",
+      "expected": "75786a7907909c38593f16413ac622f9a440d26382472411c64156dfcc892522",
+      "sha256": "75786a7907909c38593f16413ac622f9a440d26382472411c64156dfcc892522",
+      "agrees": true,
+      "executed": true
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\xyzrouter\\local_reroute.py",
+      "expected": "f386e537e533ac1db6dce2663424e60bab702d23998b7d85a14fb0f449144496",
+      "sha256": "f386e537e533ac1db6dce2663424e60bab702d23998b7d85a14fb0f449144496",
+      "agrees": true,
+      "executed": true
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\xyzrouter\\g4\\alns.py",
+      "expected": "c43dd040683791e2599f216f69c015c602733a612910eb881801f0557db8e1d0",
+      "sha256": "c43dd040683791e2599f216f69c015c602733a612910eb881801f0557db8e1d0",
+      "agrees": true,
+      "executed": true
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\xyzrouter\\g4\\run_g4_engine.py",
+      "expected": "8960c0e0f6b9aafec3b367798ad87ff68f4a78a49dfcd2379a3a60fef7a86a6c",
+      "sha256": "8960c0e0f6b9aafec3b367798ad87ff68f4a78a49dfcd2379a3a60fef7a86a6c",
+      "agrees": true,
+      "executed": false
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\xyzrouter\\g4\\run_g4c.py",
+      "expected": "c012653db960e2b1d4e9ab44f19e7050ad32585865da66c4faba9350a1ef53f6",
+      "sha256": "c012653db960e2b1d4e9ab44f19e7050ad32585865da66c4faba9350a1ef53f6",
+      "agrees": true,
+      "executed": false
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\coldstart20\\bootstrap.py",
+      "expected": "13400e727eb40eb1710307d5c4417d02249966152fc765cf12a8928a551a3a6a",
+      "sha256": "13400e727eb40eb1710307d5c4417d02249966152fc765cf12a8928a551a3a6a",
+      "agrees": true,
+      "executed": true
+    },
+    {
+      "file": "four_side_1024\\fanout1024\\coldstart20\\model20.py",
+      "expected": "3afd35b193c32bf858f55f6897246bcd332b9fd74ea68c1db1e4a41bae6fe489",
+      "sha256": "3afd35b193c32bf858f55f6897246bcd332b9fd74ea68c1db1e4a41bae6fe489",
+      "agrees": true,
+      "executed": true
+    }
+  ],
+  "commands": [
+    {
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-u",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\ArcCut\\recover.py",
+        "inside",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\arcreplay1",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\ArcCut\\run1"
+      ],
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\arcreplay1",
+      "utc": "2026-12-28T08:15:58.739731+00:00",
+      "code_sha256": "e8984b64b00e86fcb3abd382e7fa3cc2b6f6e49aabe1479ec119ff293248bfb4",
+      "rc": 0,
+      "duration_s": 41.187738699954934
+    },
+    {
+      "cmd": [
+        "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+        "-B",
+        "-m",
+        "four_side_1024.fanout1024.coldstart20.run_g4",
+        "validate",
+        "--run-dir",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\ArcCut\\run1\\139",
+        "--out-dir",
+        "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\ArcCut\\run1\\validate139",
+        "--manual-policy",
+        "fully_optimizable"
+      ],
+      "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\arcreplay1",
+      "utc": "2026-12-28T08:16:39.961998+00:00",
+      "code_sha256": "e8984b64b00e86fcb3abd382e7fa3cc2b6f6e49aabe1479ec119ff293248bfb4",
+      "rc": 0,
+      "duration_s": 19.15488919999916
+    }
+  ],
+  "checkpoint": "ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/c1_on_20261116/checkpoints/step_00137/routes_l3d.json",
+  "checkpoint_sha": "c1ec71b8803ff5c18f853521dd2574fd069ab16db4f753214f02482f7c4b085b",
+  "rule_sha256": "3024e32901f7bfb87c2312626aa721084f48612f1558e31d9cc3bda5cdd54170"
+}

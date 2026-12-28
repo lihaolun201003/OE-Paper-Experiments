@@ -1,0 +1,84 @@
+@ANG-01|角度约束搜索的历史合规性审查|Geometric compliance of archived angle-constrained searches|原始角度策略|Archived angle policies|C|补充|7a–b, S7|g4report g5report g6report g7report orig5 orig6 orig7 shapeStress geomIndex
+旧有四种策略能否直接用作相同约束下的光学对照？|Can the four archived policies serve as matched optical controls?
+重查局部违规消除、角度感知退火与修复、固定高度计数搜索。|Audit local violation removal, angle-aware annealing with repair and fixed-level count search.
+以交叉数为主的 20 高度参考|20-level count-oriented reference
+局部 45° 修复、角度感知联合搜索、固定高度减少交叉|Local 45° repair, angle-aware joint search and fixed-level count reduction
+策略、起点、冻结结构和角度目标|Policy, initialization, frozen structures and angle objective
+同一主表，统一重查 5° 底线和 450 µm 位移|Same netlist with a common 5° floor and 450 µm step audit
+历史异预算。退火主支 12 种子×8 周期，固定层 A/B/C 为 8/4/4 种子×480 s|Unequal budgets. Main SA branch 12 seeds × 8 cycles, fixed-layer A/B/C 8/4/4 seeds × 480 s
+同层事件、小于 45° 次数、超限升降|Events, sub-45° counts and oversized transitions
+依次 1,283/4,136/4,578/4,353 次，低角 304/51/0/0。后三板在 986、995 号各有两次 700 µm 升降。|Events 1,283/4,136/4,578/4,353 and acute counts 304/51/0/0. The last three boards each contain two 700 µm steps on both 986 and 995.
+局部修复未达到全板 45°，后三份历史几何不能直接进入统一限幅主对照。|Local repair misses the board-wide 45° target. Three archives fail the common step cap.
+退火最佳仍有 4 次低角，最终清零还用到修复。不可解释为等预算策略排名。|The best annealed state retained four violations before repair. Budgets are unmatched.
+@ANG-02|受限升降修复与事件重计|Step-limited repair with complete event recount|合规修复|Step-compliant repair|D|主文|7b, S7|fixedRule failedRule repairRule repairCode repairSel repairTry repairEvents repairValid repairMeta
+超限升降能否在不按损耗择优的前提下替换为合法曲线？|Can oversized transitions be repaired without selecting on loss?
+以正长度平台分开两段同向升降，按固定顺序取三板共同可行首项。|Split each step around a positive plateau and select the first common feasible option in fixed order.
+原始三板以及保持全部交叉签名的预设尝试|Three archives and a prespecified event-signature preservation attempt
+单独登记允许重计交叉的新协议|Separate follow-up allowing event recount
+位移分拆、平台长、交叉集合是否可变|Step split, plateau length and permission to change events
+只动 986 与 995 的升降窗口，其他几何、20 高度与原有角度门槛不变|Change only transition windows on 986 and 995, retaining other geometry, 20 levels and relevant angle thresholds
+原协议在首路 30 个组合后失败。新协议确定性枚举，逐案留档|Original test fails after 30 combinations on the first route. Follow-up enumerates deterministic alternatives with logs
+违规、几何、角度、真实交叉、升降|Violations, geometry, angle, actual events and transitions
+每个超限段改为两个 350 µm 段，平台为 2 与 4.75 mm。三板重计为 4,109/4,551/4,326 次，各少 27 次，升降均为 1,958。|Two 350 µm steps with 2 and 4.75 mm plateaus. Recounts are 4,109/4,551/4,326, 27 fewer each, all with 1,958 transitions.
+三份派生几何满足统一位移上限，后两份也满足 45°。|Three derived layouts meet the common cap and the last two also meet 45°.
+原保持事件目标未实现。新几何只能以修复版标识使用。|Event preservation failed. Use the derived layouts under explicit repair labels.
+@ANG-03|单次交叉代价与全板损耗的分解|Per-event crossing cost versus board loss|单次与累计|Event vs board loss|B|主文|7a–d, S7|modelBoards repriced angleSum leaveTwo localRun repriceCode deviceLib crossNodes
+减少小角度事件且降低单次损耗是否一定降低全板平均损耗？|Do fewer acute crossings and cheaper events guarantee a lower mean board loss?
+用统一模型对两个穿越臂分别计价，分开事件数与单臂均价，再加其余器件。|Price both through arms, separate count from mean per-arm cost and include the other components.
+交叉计数参考及可变半径参考|Count-oriented and variable-radius references
+三份按 ANG-02 修复并重计的策略板|Three repaired and recounted layouts from ANG-02
+角度分布、数量和伴随形态|Angle distribution, count and associated geometry
+同一 v3、1,024 路、法向端口、全长和统一几何准入|Same v3, 1,024 paths, port normals, full lengths and common geometry rules
+全事件重算、双接收口径，另去掉 986/995 两路作敏感性分析|Exhaustive replay at two receivers plus an exclusion check on routes 986/995
+每臂 mdB、每路交叉预算、平均预测损耗|mdB per arm, crossing contribution per path and mean predicted loss
+计数参考到修复的角度联合板，低角 304→0，单臂 34.509→12.004 mdB，总事件 1,283→4,551，均值 1.070815→1.092660 dB。|Count reference to repaired joint-angle board gives 304→0 acute events, 34.509→12.004 mdB per arm, 1,283→4,551 events and 1.070815→1.092660 dB mean.
+事件增多可以抵消单次损耗下降，局部改善不能保证系统改善。|More events can offset a lower unit cost. Local improvement does not guarantee system improvement.
+跨布局反例，非单因素消融。剔除两路的分析保留其他通道原有的交叉负担。|A cross-layout counterexample, not an isolated treatment. Exclusion retains charges on other paths.
+@ANG-04|固定高度减少交叉的损耗分量对照|Loss components after crossing reduction at fixed levels|固定高度重布|Fixed-level reroute|B|主文|7b–d, S7|g7report repairSel modelBoards pairSum angleSum
+在同样满足 45° 的前提下继续减少交叉会怎样？|What happens when crossing counts fall with the 45° requirement retained?
+冻结实际高度序列及升降，修改主体平面弧段。|Freeze realized levels and transitions and change planar bodies.
+修复的角度感知联合板|Repaired angle-aware joint layout
+修复的固定高度计数板|Repaired fixed-level count layout
+主体 XY 重布|Planar body rerouting
+相同位移修复、角度门槛、升降与计价口径|Matched repairs, minimum angle, transitions and pricing
+既有最优输出逐通道复算，未补加搜索|Reprice all paths of the recorded endpoints without further search
+事件、交叉、传播、平面弯与总损耗之差|Differences in events, crossings, propagation, planar bends and total loss
+4,551→4,326 次。每路交叉项 −5.202、传播 −1.053、平面弯 +6.710 mdB，均值净增约 0.455 mdB。|4,551→4,326 events. Per route the crossing term changes −5.202, propagation −1.053 and bends +6.710 mdB, net about +0.455 mdB.
+其他分量能逆转交叉项的名义排名。|Other terms can reverse the nominal crossing-cost ranking.
+差异小于若干器件的数值不确定度，不能声称物理上有可分辨差异。|The difference is smaller than several device uncertainties and does not establish a resolvable physical difference.
+@OBJ-01|历史计数与损耗目标的配对重估|Paired repricing of archived count and loss objectives|历史目标对照|Archived objectives|B|补充|7e, S7|oldObj oldOpt oldBank objRows objGroups objPairs objScreen infeasible
+旧优化器的计数与光学目标差别能否在当前模型中重现？|Do archived count-versus-loss contrasts persist under the current model?
+按起点、选项、种子、步数和准入条件匹配，再用 v3 计价。|Match start, options, seed, effort and admission, then reprice with v3.
+原同预算计数目标|Archived matched-budget count objective
+原损耗目标，其他尾部、代理及角度扫描另分层|Archived loss objective with tail, proxy and angle sweeps stratified separately
+旧搜索的主目标|Historical search objective
+组内同候选与初始布局，重查 450 µm 与缺价|Same candidates and start within group, review step cap and missing prices
+210 行、168 份几何，主配对每臂 768 步，种子 17/41/83|210 rows, 168 geometries, 768 steps per principal arm and seeds 17/41/83
+完整计价与合规交集、配对事件和均值差|Joint eligibility, paired events and mean change
+53 行可同口径使用。计数起点 3 对平均 +22 次、−8.752 mdB，变半径 2 对 +18 次、−3.606 mdB。|53 rows qualify. Three count-start pairs average +22 events and −8.752 mdB. Two radius-start pairs average +18 events and −3.606 mdB.
+历史合规子集支持目标错位。|The eligible subset supports a mismatch between objectives.
+旧损耗函数不同。变半径种子 17 对照第 942 路缺价，未填补。|The old objective uses other costs. Route 942 is unpriced in the radius seed-17 control and remains missing.
+@OBJ-02|相同候选下交叉计数与平均损耗的严格对照|Count versus mean-loss selection on identical candidate sets|计数与损耗|Count vs mean loss|D|主文|7e–f, S7|selRule selCode selInput selChoices selRes selDelta selChannel selCheck selRadius
+只改变主目标时，两种选择是否给出同一结果？|Does changing only the primary objective give the same routing choice?
+筛掉相互交叉的活动选择，在可分离的双选项中精确比较两种字典序目标。|Screen interactions between mutable choices and compare exact lexicographic objectives on separable binary sets.
+交叉数最小，同数时最小化 v3 总损耗|Minimize events, then v3 total loss
+v3 总损耗最小，同损耗时最少交叉|Minimize v3 total loss, then events
+首要目标和次序|Objective priority
+四个起点各自固定几何与可选集合、5° 底线及 450 µm 上限|Fixed choices within each start, 5° floor and 450 µm cap
+历史采样种子 211，分别 61/75/41/29 条可变线路，每项两态只计一次|Archived sampler seed 211 with 61/75/41/29 mutable paths. Price both states once
+事件差、通道平均预测损耗差、尾部及验收|Event difference, mean predicted change, tails and admission
+四组依次 +28/+43/+7/+9 次，均值 −6.763/−3.227/−0.238/−0.550 mdB。|Event differences +28/+43/+7/+9. Mean changes −6.763/−3.227/−0.238/−0.550 mdB.
+在四个固定邻域内，允许更多交叉可取得更低名义平均损耗。|More events accompany lower nominal mean loss in all four fixed neighborhoods.
+有限可分离子集内的证据，目标内改善并非独立物理验证。|Evidence is restricted to screened neighborhoods. An in-objective gain is not independent physical validation.
+@OBJ-03|损耗最小化中的 45° 约束代价|Cost of a 45-degree constraint in loss minimization|角度门槛|Angle floor|D|主文|7f, S7|selRule selCode selChoices selRes selDelta selWit selCheck
+硬性消除小角度事件的可行性和名义代价是什么？|What are the feasibility and nominal cost of eliminating acute crossings?
+在相同二元选择集内施加 45° 约束，记录不可移动的冲突。|Impose a 45° floor on the same binary options and retain immutable witnesses.
+5° 下最小损耗|Loss minimum at 5°
+45° 下最小损耗|Loss minimum at 45°
+角度下限|Minimum angle
+与 OBJ-02 相同选项、目标和物理约束|Same options, loss objective and other rules as OBJ-02
+四个起点，各穷尽可分离选择|Four starts with exhaustive separable decisions
+可行性、额外交叉及损耗变化|Feasibility, extra crossings and mean loss changes
+两组不可行，固定坏角事件 186/165。两组可行，分别增加 217/68 次、4.237/1.501 mdB。|Two infeasible sets contain 186/165 immutable violations. The two feasible contrasts add 217/68 events and 4.237/1.501 mdB.
+在已筛候选中，更严角度门槛有代价且可能不可行。|Stricter angles carry a cost and can be infeasible in the screened sets.
+不能推断在更宽的几何搜索空间没有合规解。|These witnesses cannot rule out feasible routes in a larger design space.

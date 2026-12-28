@@ -1,0 +1,38 @@
+{
+ "experimental_geometry_pass": true,
+ "routes": 1024,
+ "port_poses": 2048,
+ "clearance": {
+  "pass_": true,
+  "counts": {
+   "xy_pairs": 1071067,
+   "pieces": 21386,
+   "spatial_tests": 38934,
+   "chord_tests": 113847,
+   "subdivisions": 14837,
+   "coplanar_tests": 45075,
+   "self_tests": 164
+  },
+  "violations": 0,
+  "unresolved": 0,
+  "examples": []
+ },
+ "distinct_levels": 20,
+ "same_plane_crossings": 0,
+ "optical_loss_evaluated": false,
+ "g3_compatible": false,
+ "min_3d_radius_mm": 15.0,
+ "no_lift": 208,
+ "at_most_two": 535,
+ "max_route_lifts": 8,
+ "lifts": 2746,
+ "turnbacks": 1341,
+ "total_abs_dz_mm": 428.1999999999999,
+ "length_mm": 127812.19326081267,
+ "total_turning_rad": 2401.8456019433443,
+ "max_position_error_mm": 5.728578676879116e-14,
+ "max_unit_tangent_error": 1.5865941614221015e-13,
+ "board_sha256": "c5632c6af9d7388c5e45b204a8ebea49d22e03da2b711b5d0c73845d64281de1",
+ "source_sha256": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+ "schedule_sha256": "698e46f6f68fde07dc18e3fd07a867a1dc5c51798bb4514882c99ea35dcb9a62"
+}

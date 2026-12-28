@@ -1,0 +1,125 @@
+{
+  "id": "mesh_follow_up",
+  "preset": "2026-12-28T07:31:55.008402+00:00",
+  "cases": [
+    [
+      "F28",
+      15,
+      350,
+      0
+    ],
+    [
+      "F28",
+      15,
+      350,
+      2
+    ],
+    [
+      "F28",
+      15,
+      350,
+      4.75
+    ],
+    [
+      "F28",
+      15,
+      450,
+      0
+    ],
+    [
+      "T28",
+      15,
+      350,
+      0
+    ],
+    [
+      "T28",
+      15,
+      350,
+      2
+    ],
+    [
+      "T28",
+      15,
+      350,
+      4.75
+    ],
+    [
+      "T28",
+      15,
+      450,
+      0
+    ],
+    [
+      "U28",
+      15,
+      350,
+      0
+    ],
+    [
+      "U28",
+      15,
+      350,
+      2
+    ],
+    [
+      "U28",
+      15,
+      350,
+      4.75
+    ],
+    [
+      "U28",
+      15,
+      450,
+      0
+    ],
+    [
+      "X28",
+      15,
+      350,
+      0
+    ],
+    [
+      "X28",
+      15,
+      350,
+      2
+    ],
+    [
+      "X28",
+      15,
+      350,
+      4.75
+    ],
+    [
+      "X28",
+      15,
+      450,
+      0
+    ]
+  ],
+  "source": {
+    "field.py": {
+      "path": "GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/scripts/field.py",
+      "sha256": "cc8ca26c447a76bcb0984b171e9bd741a63f13d5a31d6d33201c30d80dc1f8c1"
+    },
+    "common.py": {
+      "path": "GH1217/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/scripts/common.py",
+      "sha256": "6741f41f6e2cdc7b8102ba2e8dda5c15eb0cbb4e097f50fcb2e68ecde2e76418"
+    }
+  },
+  "fields": [
+    "grid level",
+    "radius_mm",
+    "step_um",
+    "intermediate plateau length_mm, 0 denotes single S"
+  ],
+  "question": "For the actual repaired geometry, is the continuously propagated excess of two elevation S bends equal to the sum of isolated losses? How sensitive are isolated S bends to radius and extremal step?",
+  "design": "Fixed 28 um transverse half-width, cap 10 um throughout. F28 (.25,.5), T28 (.25,.25) isolate step size. U28 (.175,.375), X28 (.125,.25) resolve the transverse grid. Identical equal-length straight for each. X minus U latest-step absolute difference, independent of whether smaller or larger than in the original study. All 16 control pairs reported.",
+  "model": "Archived scalar symmetric Fourier split-step in transported frame, 7 um square, 1.5065/1.5000, 1310 nm. Lead/trailer 100 um. Launch fundamental, power with fundamental and 3 guided scalar modes. Embedded deterministic eigensolver seeds 711 and 712. Settings from frozen C/M/F field.LEVELS.",
+  "primary": "Primary metric unchanged (interaction minus isolated sum). For the two plateau lengths report F28 to T28, F28 to U28 and U28 to X28 changes and the absolute 0.005 dB screen. Secondary R15 height 450 at the same grids. No fitting, design ranking or replacement of the v3 nominal prices.",
+  "checks": "Retain final complex fields and traces of both sample and straight. Reproject saved fields by a separate reader. Check exact length, mode overlaps, launch normalization, mesh and mirror discrepancies, SHA256. Reject invalid power or geometry; retain every failure. Independent from RSoft software, reuses the project scalar propagation implementation.",
+  "trigger": "All four M-F interaction differences in the frozen primary test exceeded 0.005 dB. This new, separate grid check does not replace that finding.",
+  "initial_results_sha256": "f11ec15caa6c5a50bafbec5ee5e69ff838052b8e8c2191a4a9d0bb5407fbc19e"
+}

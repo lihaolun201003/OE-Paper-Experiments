@@ -1,0 +1,24 @@
+{
+  "id": "LIB-03",
+  "type": "Additional confirmatory solver replay of the post hoc proof. The two exact optima and the five two-transition options on net 741 are already known.",
+  "frozen_at": "2026-12-28T09:08:26.901230+00:00",
+  "arms": [
+    "F",
+    "C"
+  ],
+  "candidate_membership": "F = 9427 complete routes from 24 boards. C differs only by one forbidden column, hash in removed, route ID 741. Retain the column at upper bound zero. No other route fixed manually.",
+  "removed": "fb45a43d0b77cd38314bcda11d81455d235d603f17f6d26a2bc7f17a64fb5b34",
+  "inputs": {
+    "inputs.zip": "c017fad340b78afb408ad9c4f88ecb8065eb4d09aae2b6a3c6a3c761d23a24a5",
+    "protocol.json": "27915af47610278e64faa5c95360dec865dc5a8957a0ca6f0e907e134bdacd58",
+    "check/result.json": "96eade74e372f9e7bb0717584d2016ab6ccc74f7ffc4d7c183d1fb3f6c6dca11",
+    "check/candidate_membership.csv.gz": "c3d6e8cf14c99e9437d93229520d2297c5850504e1282c97ccb8736eb463adfd"
+  },
+  "objective": "Minimize total transition count with 1024 equalities and one inequality per archived pairwise conflict witness. Reassemble from domains, costs and conflicts only. No selected indices, no incumbent, no target value or bound passed to the solver. No length tie break.",
+  "solver": "scipy.optimize.milp (HiGHS), equal 18 s solver limit per arm, mip_rel_gap 0. No new route generation. HiGHS default random seed, no stochastic starts.",
+  "options": {
+    "mip_rel_gap": 0.0,
+    "time_limit": 18.0
+  },
+  "checks": "For any incumbent verify integrality, exclusive choices, all conflicts and full geometry against primary port map. Retain failures. Compare the counts only after both solver calls. Bound still rests on the integer certificates. No claim of unique optimum, timing speedup or length optimality."
+}

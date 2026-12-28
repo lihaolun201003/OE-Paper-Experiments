@@ -1,0 +1,33 @@
+[load] C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Angle\runs\G5\routes_l3d.json
+[load] routes=1024 sha256=7c60f9cdaa242aa30ec84bca2d34be9f1660020d357607796f7dff7ec21fdb22 (0.02s)
+[load] layer labels=20 derived from the routes document (process.plane_heights_mm / interface_planes)
+[build] routes=1024 heights=20 primitives=6120 skipped={'unknown_primitive_kind': 0, 'missing_z': 0} (0.02s)
+[grid] z=-0.325000 prims=254 cells=8700 pairs=1176 raw_hits=541 (0.03s)
+[grid] z=-0.275000 prims=306 cells=8080 pairs=1047 raw_hits=288 (0.04s)
+[grid] z=-0.225000 prims=356 cells=9662 pairs=1279 raw_hits=198 (0.04s)
+[grid] z=-0.175000 prims=465 cells=10294 pairs=1678 raw_hits=240 (0.04s)
+[grid] z=-0.125000 prims=175 cells=7006 pairs=372 raw_hits=107 (0.02s)
+[grid] z=-0.075000 prims=177 cells=7281 pairs=409 raw_hits=186 (0.02s)
+[grid] z=-0.025000 prims=210 cells=8416 pairs=583 raw_hits=301 (0.02s)
+[grid] z=0.025000 prims=1121 cells=7644 pairs=1694 raw_hits=81 (0.03s)
+[grid] z=0.075000 prims=164 cells=6982 pairs=454 raw_hits=261 (0.02s)
+[grid] z=0.125000 prims=182 cells=7981 pairs=657 raw_hits=315 (0.02s)
+[grid] z=0.175000 prims=191 cells=6776 pairs=350 raw_hits=168 (0.01s)
+[grid] z=0.225000 prims=130 cells=5663 pairs=184 raw_hits=100 (0.01s)
+[grid] z=0.275000 prims=221 cells=8853 pairs=493 raw_hits=134 (0.02s)
+[grid] z=0.325000 prims=239 cells=9199 pairs=674 raw_hits=158 (0.03s)
+[grid] z=0.375000 prims=160 cells=7058 pairs=495 raw_hits=211 (0.03s)
+[grid] z=0.425000 prims=195 cells=7633 pairs=591 raw_hits=263 (0.02s)
+[grid] z=0.475000 prims=136 cells=5997 pairs=269 raw_hits=77 (0.02s)
+[grid] z=0.525000 prims=1079 cells=7308 pairs=1614 raw_hits=89 (0.03s)
+[grid] z=0.575000 prims=185 cells=7448 pairs=489 raw_hits=160 (0.02s)
+[grid] z=0.625000 prims=174 cells=7564 pairs=578 raw_hits=255 (0.02s)
+[detect] candidate primitive pairs=15086 raw crossings=4133 overlaps=0 tangents=0 (0.52s)
+[dedupe] unique hit points=4109 (merged 20 duplicate groups) (0.53s)
+[filter] crossings=4109 endpoint_touches=0 (0.53s)
+[write] C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Angle\runs\G5\angle\g5_crossing_angles.csv (4109 rows)
+[write] C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Angle\runs\G5\angle\g5_angle_validation.json
+[write] C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Angle\runs\G5\angle\g5_angle_violations.json
+G5_ANGLE_SUMMARY {"routes": 1024, "heights": 20, "total_crossings": 4109, "unique_route_pairs": 3432, "routes_with_crossings": 998, "max_crossings_per_route": 99, "max_crossings_route_ids": [613], "min_angle_deg": 6.122694424423152, "min_angle_crossing_id": 2588, "n_lt_45": 51, "n_lt_5": 0, "D_theta_deg": 0.0, "D_max_deg": 0.0, "overlaps": 0, "endpoint_touches": 0, "tangent_or_near_tangent": 0, "clearance_violations": 0, "clearance_min_non_crossing_mm": 0.09048373817517262, "residual_max_mm": 3.375077994860476e-14, "pass_45": true, "theta_min_deg": 5.0, "sha256": "7c60f9cdaa242aa30ec84bca2d34be9f1660020d357607796f7dff7ec21fdb22", "runtime_s": 0.619}
+[done] runtime=0.62s out=C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Angle\runs\G5\angle
+[independence] PASS: only standard-library modules imported

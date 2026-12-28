@@ -1,0 +1,93 @@
+{
+  "passed": false,
+  "complete": true,
+  "routed": 1024,
+  "missing": 0,
+  "missing_ids": [],
+  "matched_port_poses": 2048,
+  "allowed_levels": 20,
+  "used_levels_um": [
+    -325,
+    -275,
+    -225,
+    -175,
+    -125,
+    -75,
+    -25,
+    25,
+    75,
+    125,
+    175,
+    225,
+    275,
+    325,
+    375,
+    425,
+    475,
+    525,
+    575,
+    625
+  ],
+  "crossings": null,
+  "violations": 1,
+  "unresolved": 0,
+  "min_3d_radius_mm": 15.0,
+  "flat_routes": 209,
+  "max_lifts": 4,
+  "length_mm": 126162.44022795388,
+  "lifts": 1778,
+  "total_abs_dz_mm": 274.49999999999926,
+  "turnbacks": 894,
+  "max_height_change_um": 450.0,
+  "max_position_error_mm": 4.107363338334835e-10,
+  "max_unit_tangent_error": 4.276792644564048e-13,
+  "clearance": {
+    "pass_": false,
+    "counts": {
+      "xy_pairs": 1024072,
+      "pieces": 18567,
+      "self_tests": 309,
+      "chord_tests": 107367,
+      "spatial_tests": 19068,
+      "subdivisions": 16008,
+      "coplanar_tests": 55974
+    },
+    "violations": 1,
+    "unresolved": 0,
+    "examples": [
+      {
+        "a": [
+          610,
+          4,
+          0,
+          "line"
+        ],
+        "b": [
+          679,
+          2,
+          2,
+          "line"
+        ],
+        "status": "violation",
+        "required_mm": 0.08,
+        "local_lower_mm": 0.0,
+        "witness_upper_mm": 1.0000909938682616e-09,
+        "xyz_a_mm": [
+          54.242162719917445,
+          63.12877323415731,
+          0.325
+        ],
+        "xyz_b_mm": [
+          54.242162719917374,
+          63.12877323415725,
+          0.325
+        ],
+        "sagitta_a_mm": 0.0,
+        "sagitta_b_mm": 0.0,
+        "node_limit_reached": false
+      }
+    ]
+  },
+  "source_sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "geometry_sha256": "df1740cce19128970389af5c8bc5a16105fd2e585527cee9255a4ec0a0f53a58"
+}

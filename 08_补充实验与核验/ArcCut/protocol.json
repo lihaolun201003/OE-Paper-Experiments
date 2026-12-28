@@ -1,0 +1,15 @@
+{
+  "type": "Retrospective reconstruction, separate from the original trial",
+  "known": "Terminal results and log-level cutoffs have been consulted. There is one post-budget accepted transaction in c1_on_20261116.",
+  "population": "All 12 archived 20-level runs. No extra seeds. No replacement of any archived observation.",
+  "cut": "Last complete transaction with cumulative D56 evaluations <=24000 for the primary group, or with elapsed search time <=900 s for auxiliary. No partial transaction or rollback credit. Do not interpolate.",
+  "geometry": "If later history has no accepted transition, use validated terminal routes only after checking terminal record equals last checkpoint routes. Otherwise recover all accepted moves from the preceding checkpoint using recorded operators and order. Verify each intermediate total and the geometry of the complete replay against the archived terminal. Independent geometry validator plus distinct route-level intersection and length implementation.",
+  "failure": "If equality fails, publish only log-level count for affected case. No imputed length. Preserve errors.",
+  "units": "events, unordered pairs, length_mm, per-seed pairs. Report means, relative difference of means, consumed calls, checkpoint IDs and timing. This cannot establish processor equivalence.",
+  "seed": [
+    20261104,
+    20261116,
+    20261130
+  ],
+  "budget": "Replay only steps 138, 139, 140 for the trace crossing the cutoff, 12 audits. Unchanged original budgets."
+}

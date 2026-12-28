@@ -1,0 +1,33 @@
+{
+  "arm": "biarc",
+  "source": "ROOT/experiments/direct_8204/study/B/planar/routes_spatial.json",
+  "source_sha256": "d43d3a6907f576d58d6f6e2d0bbcc35b96ecee788a39f9fd51b47281cd1b24a8",
+  "catalog": "ROOT/experiments/direct_8204/study/B/result/catalogue.json",
+  "selection": "ROOT/experiments/direct_8204/study/B/result/selection.json",
+  "selection_sha256": "a1235f77a07a5a756078978b9378e6914030d287ab154356402dc5e67d5b6743",
+  "selected": [
+    1,
+    4,
+    6,
+    8,
+    9,
+    12,
+    15,
+    17,
+    20,
+    24,
+    28,
+    35,
+    37,
+    40,
+    43,
+    44,
+    49,
+    50,
+    51,
+    54,
+    59,
+    63,
+    65
+  ]
+}

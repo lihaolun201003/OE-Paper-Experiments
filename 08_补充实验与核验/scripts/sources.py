@@ -1,0 +1,116 @@
+"""Explicit source locations and keys for the bilingual experiment registry."""
+from oe_data import *
+import urllib.parse
+E=R2/'experiments'
+g5,g6,g7=[next(E.glob('G%d_*'%n)) for n in (5,6,7)]
+h21=R1/'g4_xyz_joint_1024'
+n21=J/'native_3d_crossing_opt_1024'
+zero=P('experiments/zero_crossing_1024')
+early=P('experiments/elegant_3d_1024');ten=P('experiments/ten_ideas_1024')
+ctrl=sp/'11_loss_aware_milp'
+earlyOpt=T/'RSoft_FINAL';db=earlyOpt/'optical_database'
+p5=T/'RSoft_OPTICAL_VALIDATION_PHASE5';proj=R/'07_COMPLETE_ROUTE_PROPAGATION'
+prior=P('work/autorouter-upload-20261019');n3=P('OpticalWaveguideRouterNative3D')
+notes=P('OE_Paper/00_当前论文/03_逐图数据与核验')
+figcur=P('OE_Paper/00_当前论文/02_最新主图_新顺序/01_PDF插图')
+rootmap={'ROOT':root,'NEW':a,'GH119':R1,'GH1217':R3}
+source={}
+def add(base,**kw):
+ for k,v in kw.items():
+  assert k not in source,k
+  source[k]=base/v
+add(P('.'),net=raw,layer2d=D2/'four_side_1024/fanout1024/layer2d.py',note7=next(notes.rglob('Fig07_notes.md')),note2=next(notes.rglob('Fig02_data_notes.md')),noteGeom=next(notes.glob('Fig03*/provenance.json')),note8=next(notes.rglob('Fig08_notes.md')),oldAlternative=loc/'inputs/connectivity_1024.csv',thesis='OpticalWaveguideRouter3D/docs/reports/experimental_results_publication.md')
+add(q,netCheck='connections_audit.csv',top='topology.csv',topPairs='topology_by_pair.csv.gz',arcRun='arc_runs.csv',arcPairs='arc_pairs.csv',arcMean='arc_aggregate.csv',modelBoards='boards.csv',histReroute='rerouting_history.csv',fpResult='firstpass_results.csv',double='double_geometry.csv',repeat='repeat_hashes.csv',isolated='isolated_inputs.csv',factor='factor_contrasts.csv',warmRes='warm_results.csv',warmEffects='warm_effects.csv',turnAll='turns_20_arms.csv',libSteps='library_lineage_steps.csv',lib74='library_74.csv',libMap='library_75776.csv.gz',cadMap='transfer_pairs.csv',transCases='transfer_recount.csv',coverage='coverage_additional.csv',optLedger='optical_ledger.csv.gz',optState='optical_status.csv',optHash='optical_files_by_source.csv',optExcept='optical_file_exceptions.csv',readback='derived_readback.csv',deviceStatus='device_status.csv',scalarCheck='scalar_checks.csv',crossDiff='cross_solver.csv',matchedCalc='optical_matched.csv',scalarDiff='scalar_pair_contrasts.csv',scalarMesh='scalar_mesh.csv',meshData='mesh_checks.csv',meshDiff='mesh_pair_contrasts.csv',meshTable='mesh_mesh.csv',xtCounts='xt_counts.csv',geomIndex='geometry_ids.csv.gz',repairEvents='repaired_events.csv.gz',repriced='channels.csv.gz',angleSum='angle_replay.csv',leaveTwo='repair_leave_two_out.csv',pairSum='paired_summary.csv',objRows='historical_objectives.csv',objGroups='objective_groups.csv',objPairs='objective_pairs.csv',objScreen='objective_screen.csv',infeasible='infeasible_controls.csv',selRes='selector_results.csv',selDelta='selector_deltas.csv',selChannel='selector_channel_deltas.csv.gz',pairs='paired_channels.csv.gz',thresholds='loss_thresholds.csv',ecdf='loss_ecdf.csv.gz',sensEx='sensitivity_expanded.csv',wholeObs='whole_path_records.csv',wholeSum='whole_path_summary.csv',r610='route610_checks.csv',policySeeds='policy_runs.csv',policyLog='policy_cycles.csv',localHistory='local_angle_history.csv',nativeRecount='native_recount.csv',nativeStrat='native_strategies.csv',allHashes='optical_file_hashes.csv.gz',priceScope='coverage_by_channel.csv.gz',allPreOpt='historical_geometry_scan.csv',warmPrice='warm_pricing.csv.gz')
+add(b,paperNet='connections.csv',ports='ports.csv',geoLog='geometry_verification.log',zgeo='Z8204.json.gz',extrema='Z8204_extrema.csv',turnWindows='inclined_windows.csv',libSrc='library_sources.csv',libLin='library_lineage.csv',libCost='library_costs.csv.gz',libSwitch='library_switches.csv',cert='certificate_audit.py',reduced='reduced_certificate.json',bounds='bound_audit.json',boundCode='check_bounds.py',o0geo='O0.json.gz',o2geo='O2.json.gz',directV='direct_pairs_V2.csv',order='order_screen.csv',orderWitness='order_witnesses.csv',orderTri='order_triangles.csv',orderCode='order_check.py',deviceLib='device_library.csv.gz',crossNodes='crossing_nodes.csv',orig4='G4.json.gz',orig5='G5.json.gz',orig6='G6.json.gz',orig7='G7.json.gz',recipes='recipes.csv.gz',subsets='paired_subsets.csv',verifiedSel='replay_selection.py',sens='sensitivity.csv',ceiling0='peak_ceiling_control.csv',initialFix='initial_repair.csv',firstAssign='initial_assignment.csv',vArchive='V.json.gz')
+add(f,stack='F1_stack.json',levels='level_summary.csv',lines='longest_lines.csv',proj741='r741_intersections.csv',lev741='r741_levels.csv',raw741='r741_all_intersections.csv',chords='geo_chord_graph.csv',orbit='geo_orbit_stats.csv',orbitEvents='geo_orbit_events.csv',saStats='geo_sa_curves.csv',saSeed='geo_sa_seeds.csv',shortOff='F3_shortS_off.json',shortOn='F3_shortS_on.json',arcStats='geo_multiarc_stats.csv',xytrace='geo_xy_z_changes.csv',transSeeds='geo_transfer_seeds.csv',transArm='geo_transfer_arms.csv',modes='mode_indices.csv',vert='vertical_r15.csv',angleCurve='crossing_v3.csv',crossFDTD='crossing_fdtd.csv',matched11='matched_local_11.csv',spatial49='spatial_49.csv',spatialStatus='spatial_status.csv',shapeStress='shape_stress_summary.csv',xtControls='xt_local_controls.csv',xtLocal='xt_local_sections.csv',xtEnv='xt_envelope_50um.csv',xtStress='xt_receiver_stress.csv',oldContinuous='historical_continuous.csv',roots610='route610_roots.csv',recv610='route610_receiver.csv',stackTrace='geo_heights.csv',proxyDist='geo_proxy.csv',lead741='initial_741.csv')
+add(a/'scripts',topScript='algorithm_stats.py',turnScript='turns_complete.py',transCode='transfer.py',transCode2='transfer_cold_v2.py',repriceCode='reprice.py',sysCode='system_stats.py',wholeScript='optical_stats.py',nativeCode='native_recount.py',oldAuditCode='policy_seeds.py',routeCode='route_history.py',optHashCode='optical_provenance.py',libraryCode='more_boards.py',replayCode='isolated_repeat.py')
+add(a/'Topology',topRun='matched.py',topZip='frozen_backend.zip',topMeta='metadata.json',topVal='validation/H20_Family_ID/validation.json')
+add(a/'P0',p0rule='protocol.json',p0run='run.py',p0code='code/direct_8204/router.cpp',rawCode='raw.py',dpCode='code/optimize_1024/search.cpp',checkCode='check.py',p0res='cold/runs.csv',coldGeo='cold/H20_s8854/routes.json',coldValid='cold/H20_s8854/validation.json',coldCmd='cold/commands.jsonl',coldGen='cold/work/generated.csv',coldCsv='input/connectivity_1024.csv')
+add(a/'FirstPass',fpRule='protocol.json',fpCode='packing.cpp',fpRun='packing.py',fpCalls='runs/8854_Multiple/evaluations.csv')
+add(a/'P1',p1rule='protocol.json',p1code='factorial.cpp',p1run='factorial.py',p1res='runs/runs.csv')
+add(a/'Warm',warmRule='protocol.json',warmCode='sweep.cpp',warmRun='sweep.py',warmCheck='warmcheck.py',warmOld='runs/runs.csv',warmRead='recheck.py')
+add(a/'Transfer',transTests='test.log',transRule='router_v2/protocol.json',transDiff='adaptation_v2.diff',transV1='cold/runs.csv',transV2='cold_v2/runs.csv',transDriver='driver_v2.json',transferFirst='adaptation.diff')
+add(a/'Optics',scalarRule='protocol.json',scalarField='field.py',meshRule='protocol_mesh.json',meshVerify='check_mesh.py',scalarRun='run_field.py',meshRun='run_mesh.py',scalarVerify='check_field.py')
+add(a/'Angle',fixedRule='protocol.json',failedRule='invariant/attempts.csv',repairRule='protocol_recount.json',repairCode='recount.py',repairSel='runs/selected.csv',repairTry='runs/attempts.csv',repairValid='runs/G6/xyz/validation.json',repairMeta='runs/metadata_repair.json',repairFix='complete_metadata.py',repairValCode='validate.py')
+add(a/'Selectors',selRule='protocol.json',selCode='solve.py',selInput='options.csv',selChoices='selection.csv',selCheck='verify.py',selRadius='radius/V_M/validation.json',selWit='G4_witnesses.json',selVar='variable_check.py',selAlt='V_witnesses.json')
+add(a/'checks',boundsRun='check_bounds.log',fullCert='acceptance_74.log',fullReplay='reconstruct_74.log',orderRun='order_check.log',localRun='local_checks.log',selReplay='replay_selection.log',route610Log='replay.log')
+add(a/'audit',repos='repositories.csv',branches='branch_coverage.csv',archiveMd='report_index.csv.gz',branchMd='branch_reports.csv.gz',oldPaths='historical_paths.csv.gz',auditLocal='local_counts.csv',topic='topic_candidates.csv.gz',archiveZip='zip_catalogue.csv')
+add(a/'Turns',turnProtocol='protocol.json')
+add(H,hist20='README.md',stages='12_reports/stage_curve_20h.md',g4report='12_reports/EXPERIMENT_REPORT.md',saChoose='02_annealing/selection.json',saScreen='02_annealing/screening_annealing.json')
+add(h21,h21matrix='experiment_matrix.csv',h21arm='budget_ledger.csv',h21spec='SPEC_G4.md')
+add(J,h21assign='non_c4_crossing_opt_1024/report.md',h21abc='native_3d_crossing_opt_1024/report.md',h21def='native_3d_joint_opt_1024/report.md',h21batch='native_3d_crossing_opt_1024/experiment_B/batch_result.json',h21bgeo='native_3d_crossing_opt_1024/experiment_B/routes_l3d.json',old119='README.md',old7='z1_topology_global_7L/comparison.csv',old15='MANUAL_GROUP_15L_COMPARISON_FIXED/report.md',old20='manual_20l_fixed_assignment/README.md',old3d='MANUAL_FIRST_1024_FULL/report.md')
+add(M,arcProtocol='PROTOCOL.md',arcCode='tools/run_final.py',arcTable='tables/runs.csv',arcVerify='EXPERIMENT_REPORT.md')
+add(E,arc21='G4_MULTI_ARC_ABLATION_FINAL_1024/EXPERIMENT_SPEC.md',unmatched='20H_G4_MULTI_ARC_ABLATION_1024/REPORT.md',recovery='G4_CODE_RECOVERY_AUDIT/G4_CODE_RECOVERY_AUDIT.md',oldBend='R15_BENDING_MODE_MISMATCH_AUDIT/report.md',oldFeas='engineering_feasibility_audit/report.md',ctp1='CROSSTALK_PREDICTION_20H_1283_1024/README.md',ctp2='CROSSTALK_PREDICTION_CTP2_20H_1283_1024/reports/CTP2_REPORT.md')
+add(V,vSpec='SPEC.md',vCode='02_engine/vbr/router.py',vComparison='comparison.csv',vFinal='final_scheme.json',vGeom='routes_l3d.json',vCheck='validation.json')
+add(zero,legacyZero='README.md',oldZeroLog='evidence/u3.log',oldBound='frozen_pairs.csv',oldZeroDP='weave.cpp',legacyPaths='paths.py')
+add(early,elegant='README.md',elegantCmp='comparison.csv')
+add(ten,earlyChain='README.md',earlyCmp='comparison.csv',boxCheck='corridor/box/validation.json',sphereCheck='corridor/sphere/validation.json',excCheck='result/exclusions.json')
+add(D8,turnReport='README.md',turnRes='results.csv',turnAbl='study/A/result/ablation.json',turnBends='bends.csv',turnCode='router.cpp')
+add(OPT,optMethod='METHOD.md',theorem='proof/README.md',fullProof='result/proof.json')
+add(rb,transInputs='00_inputs/connectivity_real512_mapped.csv',transReport='07_reports/FINAL_REPORT.md',transCmp='comparison.csv',transMap='00_inputs/route_mapping.csv',transValid='00_inputs/topology_validation.json')
+add(earlyOpt,native14='evidence/native_run_ledger.csv',optIntro='EXECUTIVE_SUMMARY.md')
+add(db,modesDb='mode_properties.csv',planeRad='planar_bending_loss.csv',planeMismatch='local_mode_mismatch.csv',oldS='s_bend_loss_final.csv')
+add(p5,native5='archive/native_attempt_index.csv',stages5='STAGE_INDEX.md',phase5='EXECUTIVE_SUMMARY.md',p5Mode='E_mode_evolution/MODE_EVOLUTION_AND_RECOUPLING_REPORT.md',p5Power='G_fullwave_power_normalization/FULLWAVE_POWER_NORMALIZATION_REPORT.md',p5B='B_planar_single_arc/B_STAGE_SUMMARY.md',p5C='C_planar_composite_arc/PLANAR_COMPOSITE_ARC_REPORT.md',p5D='D_curvature_transition/CURVATURE_TRANSITION_REPORT.md',phase5J='J_real_geometry_crossing/REAL_GEOMETRY_CROSSING_REPORT.md',phase5K='K_multiple_crossing/MULTIPLE_CROSSING_INTERACTION_REPORT.md',phase5I='I_directional_crossing_crosstalk/DIRECTIONAL_CROSSING_CROSSTALK_REPORT.md',phase5L='L_interlayer_proximity/INTERLAYER_AND_PROXIMITY_REPORT.md',p5N='N_incoherent_multimode_network/INCOHERENT_MULTIMODE_NETWORK_REPORT.md',p5O='O_coherent_scattering_network/COHERENT_SCATTERING_NETWORK_REPORT.md')
+add(ra,rawAngle='evidence/native_attempts.csv',angleIntro='EXECUTIVE_SUMMARY.md',angleTrials='experiment_matrix.csv',angleFinal='FINAL_REPORT.md')
+add(sp,rawSp='native_simulation_ledger.csv',spSummary='EXECUTIVE_SUMMARY.md',localPairs='14_tables/local_pairs.csv',efSweep='04_parameter_sweep/README.md',efSite='04_parameter_sweep/installed_sites/site_feasibility.csv',efFoot='04_parameter_sweep/footprint/README.md',certAll='optimality_certificate.json',pareto='pareto_front.csv',v3doc='08_optical_database_v3/README.md',account='09_board_evaluation/README.md',distProof='evidence/audit/distance_validation.json')
+add(R,rawGpu='NATIVE_SIMULATION_LEDGER.csv',gpuPlan='EXPERIMENT_STATUS.csv',gpuFail='FAILED_CASES.csv',calGates='02_POWER_NORMALIZATION/calibration_gates.csv',calPower='02_POWER_NORMALIZATION/power_calibration.csv',gpuReport='FINAL_RESULTS_TABLE.md',joint699='09_MULTIPLE_CROSSINGS/route699_additivity.csv',joint699Native='09_MULTIPLE_CROSSINGS/joint_699_native.csv',directional='03_DIRECTIONAL_CROSSTALK/directional_gates.csv',reciprocity='03_DIRECTIONAL_CROSSTALK/S_reciprocity.csv',xtCross='04_INTERLAYER_COUPLING/cross_model.csv',xtNative='04_INTERLAYER_COUPLING/parallel_native.csv',xtCover='CROSSTALK_COVERAGE.csv',v4='BOARD_COMPARISON.csv')
+add(proj,efPose='equal_pose_summary.csv',wholeRaw='continuous_observations.csv',native610='direct_610.csv')
+add(T,xtData='CROSSTALK_ONLY_1024_20261219/串扰结果汇总.csv',inclined='INCLINED_TURNS_1024/README.md')
+add(g5,g5report='07_reports/G5_REPORT.md')
+add(g6,g6report='06_reports/G6_REPORT.md',g6abl='02_sa_runs/ablations/ablation_summary.json')
+add(g7,g7report='06_reports/G7_REPORT.md')
+add(L,oldObj='comparison.csv',oldOpt='FINAL_REPORT.md',oldBank='bank.py',oldOptCode='experiment.py')
+add(ctrl,milpRules='README.md',o1sol='O1/solution.json',o2sol='O2/solution.json',grid3='three_objectives/cap_grid.csv',sensModel='model_scenarios.csv',exclude='exclusion_results.csv',robust32='robust32/scenarios.csv',robustCmp='robust32/comparison.csv',robustSpec='ceilings/spec.json',sourceSel='selection_map.csv.gz',varCost='candidate_costs.csv',historicSel='all_statistics.csv',robustSelect='robust32/R4/per_route_loss.csv')
+add(prior,legacyRead='README.md',legacy15='docs/reports/four_side_1024_v2_r15_v01.md',legacyFix='docs/reports/four_side_1024_v2_l1l5_v01.md')
+add(n3,nativeRead='README.md',nativeIntegrated='docs/reports/native3d_v1_integrated_1024_router_report.md')
+for ix,g in enumerate(sorted(figcur.glob('*.pdf')),1):source['fig'+str(ix)]=g
+if __name__=='__main__':
+ print(len(source))
+ for key,p in source.items():
+  if not p.is_file():print('missing',key,ref(p))
+ print('Unknown',set(k for t in sorted((a/'registry').glob('*.txt')) for i in r(t).splitlines() if i.startswith('@') for k in i.split('|')[-1].split())-set(source))
+ print([x.name for x in figcur.glob('*.pdf')])
+fig5rev=next(P('OE_Paper/00_当前论文').rglob('Fig05_演进与界限核验.md'))
+source['fig5rev']=fig5rev
+add(fig5rev.parent,fig5steps='stages.csv',fig5inputs='O0_inputs.csv')
+add(P('OE_Paper/04_Supplementary/Geometry'),algoText='Algorithm_details.md',algoSources='algorithm_sources.csv',algoData='layouts.csv')
+add(P('work/1217-real-engineering-512/experiments/real_engineering_512_import'),cadOne='original/256图一11.30.dxf',cadTwo='original/256图二11.30.dxf',cadLinks='real_512_connections.csv')
+add(a/'Rebuild',rbPlan='protocol.json',rbMethod='recover.py',rbDiff='instrument.diff',rbResults='runs/replay.csv')
+add(D8,controlA='study/A/planar/routes_spatial.json',outputA='study/A/target/routes_ramp.json',logA='study/A/routing.log',oldRouter='run.py')
+add(P('experiments/zero_crossing_1024'),oldWarm='evidence/repeatability.json',frozenBound='frozen_bound.json')
+add(a/'audit'/'native_pinned',nativeGit='README.md',nativeGitReport='docs/reports/native3d_v02_multichannel_baseline_report.md',nativeGit16='artifacts/v020/metrics/crosswall_16_channels_metrics.json')
+add(a/'audit',localFiles='local_files.txt.gz')
+add(q,nativeVersions='native_versions.csv')
+add(a/'ArcCut',cutRule='protocol.json',cutExec='recover.py',cutProof='run1/replay.json',cutGeometry='run1/139/routes_l3d.json',cutValid='run1/validate139/validation.json',cutCheck='check.py',cutMeta='run1/invocation.json')
+add(q,cutTable='arc_cutoff.csv',cutPairs='arc_cutoff_pairs.csv')
+add(M,arcBase='common_start_off/routes_l3d.json',cutSnapshot='runs/on/c1_on_20261116/checkpoints/step_00137/routes_l3d.json')
+add(R2/'experiments/20H_G4_MULTI_ARC_ABLATION_1024/03_PER_STRUCTURE_CONTRIBUTION/04_code_changes/four_side_1024/fanout1024',layerExact='layer2d.py')
+add(source['note2'].parent,quartetFile='quartet/quartet.json',dp742='dp/dp742.json',dpProj='dp/projection_742.json',case741='joint/case.json',patch741='joint/patches.json')
+add(source['noteGeom'].parent,fig4routes='routes.json')
+add(OPT,parentBoard='master/slim/routes_ramp.json',mergedBoard='merge/slim/routes_ramp.json')
+add(q,witnesses='figure_witnesses.csv',traces4='figure4_pairs.csv')
+add(a/'scripts',caseCheck='figure_witnesses.py')
+curdata=out.parent/'03_逐图数据与核验'
+for prefix,file_map in [('Fig01_',{'portView':'checks.json','portRules':'stack.json'}),('Fig04_',{'gTrace':'stages.json','oldPair':'multiarc.json','xTrace':'transfer.json','oldTurns':'bends.json'}),('Fig05_',{'oldPlane':'planar.json','oldVertical':'vertical.json','oldAngles':'crossing.json','oldMode':'modes.json','oldFull':'routes.json','oldSolvers':'solvers.json'}),('Fig06_',{'angleArchive':'layouts.csv','countSteps':'G4_steps.csv','angleBins':'angle_bins.csv'}),('Fig07_',{'zAudit':'Fig07_data_audit.csv'}),('Fig08_',{'sysArchive':'layouts.csv','receiverArchive':'receiver610.csv'})]:
+    folder=next(curdata.glob(prefix+'*'))
+    for key,value in file_map.items():source[key]=next(folder.rglob(value))
+add(a/'Alignment',alignRule='protocol.json',alignCode='run.py',alignCheck='check.py')
+add(q,alignTable='alignment.csv',alignPairs='alignment_paired.csv',alignByPair='alignment_pairs.csv.gz')
+add(source['note8'].parent,profiles22='profiles.csv')
+add(q,libAll='finite_library_pools.csv',libInputs='finite_library_inputs.csv')
+add(a/'scripts',libReview='finite_library_audit.py',pack741='pack_741.py')
+add(OPT/'master',masterRead='README.md',masterFast='fast.py',masterCheck='check.py',masterSolve='solve.py',smallCases='test_master.py',wideProof='wide/proof.json')
+add(a/'checks/finite_libraries',smallPass='small_exhaustive.log')
+add(a/'Library',dropRule='protocol.json',dropInputs='inputs.zip',dropList='files.csv',dropArchive='archive.json',dropCode='verify.py')
+add(a/'Library/check',dropResult='result.json',dropCmd='invocation.json',dropChoices='selections.csv',dropMembers='candidate_membership.csv.gz',dropWitness='witnesses.csv',dropC='C/routes.json',dropCV='C/validation.json',dropF='F/routes.json',dropFV='F/validation.json',dropSel='selected/routes.json',dropSV='selected/validation.json',dropWLog='proof_W.log',dropFLog='proof_F.log')
+add(a/'Library',repRule='replay_protocol.json',repCode='replay.py',localRule='clique_protocol.json',localProof='local_proof.py')
+add(a/'Library/replay',repLib='result.json',repVars='variables.csv.gz',repMat='incidence.npz',repSel='chosen.csv',repC='C/routes.json',repCV='C/validation.json',repF='F/routes.json',repFV='F/validation.json')
+add(a/'Library/clique',local78='result.json',hits28='exclusions.csv',pricedMin='minima.csv',raw25='local_options.json')
+add(a/'scripts',libRepeatCode='repeat_library.py',pricePack='pack_input_costs.py',devicePack='pack_devices.py',repeatCostCode='repeat_selection.py')
+add(a/'Library',libRepeat='repeat/receipt.json',priceRule='pricing_protocol.json',priceInputs='pricing_inputs.zip',priceFail='attempt1/failure.log',sourceCode='price_sources.py',sourceDevices='devices.zip',deviceKeys='devices.json',compRule='compensation_protocol.json',compCode='compensation.py',checkComp='check_selection.py',repeatCost='selection_repeat/receipt.json')
+add(a/'Library/pricing',sourceMeans='boards.csv',sourceRanges='source_ranges.csv',sourcePairs='paired.csv',sourceDelta='deltas.csv.gz',sourceChannels='channels.csv.gz',sourceAdmission='admission.csv',sourceInvocation='run.json')
+add(a/'Library/compensation',compBoard='results.csv',compProof='summary.json',minRoute='floor.csv',compSearch='all_two_edit_trials.csv.gz',compThree='surviving_3.csv.gz',compRoutes='changed_routes.csv',compGeometry='Edit3_000/routes.json',compValid='Edit3_000/validation.json')
+add(a/'Library/selection_check',compCheck='verified.json',compExclude='exclusions185.csv',compCost='component_check.csv.gz')
+add(a/'Levels',levelRule='protocol.json',levelDriver='run.py',levelRun='runs/runs.csv',levelCmd='runs/commands.jsonl',levelRepeat='repeat/receipt.json',levelZip='repeat/raw.zip')
+add(a/'scripts',levelCode='level_sensitivity.py',levelReplay='repeat_levels.py')
+add(q,levelResults='levels_9.csv',levelPrice='levels_pricing.csv.gz')

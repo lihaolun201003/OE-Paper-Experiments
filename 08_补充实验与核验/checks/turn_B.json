@@ -1,0 +1,16 @@
+{
+  "name": "turn_B",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\experiments\\direct_8204",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "run.py",
+    "--out",
+    "study/B",
+    "--verify"
+  ],
+  "sha256": "689eb46499aa7a4220ec04fb92a60195ebfc2ba3ded1119cd50f048be274e754",
+  "started": "2026-12-28T06:59:48.764874+00:00",
+  "elapsed_s": 10.212,
+  "rc": 0
+}

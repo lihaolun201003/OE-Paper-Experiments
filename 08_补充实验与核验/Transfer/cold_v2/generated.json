@@ -1,0 +1,8 @@
+{
+  "exe_sha256": "b5e435515a59172f540b97694a131d4e5bb18474a6506ef49da3dbaf0f158975",
+  "generate_s": 2.5533520000753924,
+  "inputs": {
+    "board.in": "80723532cefed7ddc1555d078396ed4ebc0bdabbe3fd4081ce8011addbc8fc35",
+    "locks.in": "13bf7b3039c63bf5a50491fa3cfd8eb4e699d1ba1436315aef9cbe5711530354"
+  }
+}

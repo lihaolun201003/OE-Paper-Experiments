@@ -1,0 +1,48 @@
+{
+  "utc": "2026-12-28T09:21:57.692925+00:00",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/compensation.py",
+    "--jobs",
+    "2",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Library/compensation"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "protocol": "1b4be5be6d417ba0489b831ad82423709058bc4bff1f94451cabb09ff55893a2",
+  "script": "a94786c475bcced5d4004ccf518d889df5f6d8caf62d4f3e71a65c5272a02dac",
+  "jobs": 2,
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "peak_lower_db": {
+    "fund": 1.3944207920416587,
+    "guided": 1.299026378243307
+  },
+  "bottleneck": {
+    "fund": [
+      610
+    ],
+    "guided": [
+      610
+    ]
+  },
+  "one_change": {
+    "variant": 5,
+    "lifts": 1779,
+    "conflicts": [],
+    "eligible": false
+  },
+  "two_edit_trials": 8393,
+  "two_edit_after_count": 186,
+  "two_edit_after_peak_and_count": 185,
+  "two_edit_survivors": 0,
+  "three_edit_filters": {
+    "after_count_and_initial_filters": 428593,
+    "after_fixed_conflicts": 193
+  },
+  "three_edit_survivors": 2,
+  "three_edit_candidates": 5705,
+  "sparse_arm": "Edit3_000",
+  "minimum_changes": 3
+}

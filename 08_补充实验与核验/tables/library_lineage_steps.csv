@@ -1,0 +1,6 @@
+﻿master,boards,options,input_min,output,improvement
+master/core,4,3470,1842,1833,9
+master/hybrid,6,4788,1817,1802,15
+master/newest,8,4968,1788,1780,8
+master/slim,14,7011,1780,1779,1
+result,24,9427,1778,1778,0

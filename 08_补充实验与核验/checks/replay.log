@@ -1,0 +1,11 @@
+G4     C=1283, H=1950, mean=1.070815007 dB. Geometry, endpoints, components and both receivers agree.
+G5     C=4136, H=1954, mean=1.089928707 dB. Geometry, endpoints, components and both receivers agree.
+G6     C=4578, H=1954, mean=1.092930371 dB. Geometry, endpoints, components and both receivers agree.
+G7     C=4353, H=1954, mean=1.093385800 dB. Geometry, endpoints, components and both receivers agree.
+V      C=1266, H=1950, mean=1.039969918 dB. Geometry, endpoints, components and both receivers agree.
+Z8204  C=   0, H=8204, mean=1.320831766 dB. Geometry, endpoints, components and both receivers agree.
+O0     C=   0, H=1778, mean=0.804113091 dB. Geometry, endpoints, components and both receivers agree.
+O2     C=   0, H=1778, mean=0.795521828 dB. Geometry, endpoints, components and both receivers agree.
+Orders: {'O0 < V < Z8204': 698, 'O0 < Z8204 < V': 171, 'V < O0 < Z8204': 114, 'tie': 14, 'V < Z8204 < O0': 14, 'Z8204 < V < O0': 7, 'Z8204 < O0 < V': 6}
+O2 vs O0 on 452 changed paths (1e-9 dB tolerance): 336 lower, 109 higher, 7 tied.
+PASS. 22 unweighted profiles, 11 higher peaks. No new optimization or simulation.

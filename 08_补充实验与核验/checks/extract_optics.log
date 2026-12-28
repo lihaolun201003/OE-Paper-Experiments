@@ -1,0 +1,23 @@
+Historical checks: 9 um independent, v1 alpha slope 0.050059270749820695 v2 angle model separate, v3 catalogue and v4 snapshot hashes valid
+FemSIM: 3 single-core calculations, 18 flux maps. Main grid: [1.50374439 1.50374439 1.50038809 1.50038685 1.500383   1.50037866]
+Vertical: 10 device/straight pairs, 450 um flagged unconverged
+Crossing: 189 device/ref pairs, 75 M/F angles. Maximum M/F change 0.0009210151916424492 dB. Holdout maxima [0.003199039082926236, 0.0011650898949341626]
+FullWAVE: 12 pairs on 4 grids. Differences at 0.12 um: [0.0031458125159487087, 0.0035297726499435005, 0.0027205660827941645]
+BeamPROP: 609 frame pairs checked
+Independent scalar split-step: F-tier pairs checked 385
+fund mf_abs_db median/max/N>0.005 0.00019326841306924712 0.0008577716972190536 0
+fund fu_abs_db median/max/N>0.005 0.0011693547346256217 0.019062487721525356 8
+fund max_control_db median/max/N>0.005 0.00022153591684079266 0.01858767442675155 3
+fund fft_vs_adopted_abs_db median/max/N>0.005 0.006027579596727173 0.03865846592128189 27
+fund fft_vs_beam_F_abs_db median/max/N>0.005 0.005795619605457214 0.0452514737293032 25
+guided mf_abs_db median/max/N>0.005 5.6333238700523314e-05 0.0005217129742131899 0
+guided fu_abs_db median/max/N>0.005 0.000564701254988087 0.009196184766343124 2
+guided max_control_db median/max/N>0.005 0.00021967419041027392 0.018154501504164255 2
+guided fft_vs_adopted_abs_db median/max/N>0.005 0.002082598046521361 0.02207234704127048 10
+guided fft_vs_beam_F_abs_db median/max/N>0.005 0.0018683705188376545 0.029034845071512216 8
+Equal-loss eta M, F: [np.float64(0.9333980666513143), np.float64(0.9017275510865389)]
+Route 610: M and F differences O2 - O0, fundamental/three modes: [(-0.04347191611941126, 0.003079052302217944), (-0.0420340486882933, 0.0045472042939731505)]
+Whole-path checks: 15 historical route-grid pairs, two mixed-version comparisons, 36 model contrasts
+XT receiver stress model 1% odd, O2 minus O0, N >1 dB / <-1 dB: 68 84 receiver 387 full/masked: 13.48356150835454 0.001505861299548883
+50 um short pair, local source on/blank dB, unresolved: -110.81593223665291 -110.65035047510433
+All optical read-back checks passed. Data directory: C:\Users\lihao\Desktop\Graduation Project\tmp\oe_audit_1228\readback\data

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/P1/factorial.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/paired2",
+    "--zig",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "start_utc": "2026-12-28T07:03:31.868210+00:00",
+  "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\cold",
+  "p0_sha256": "797dc3de01af966b1680b764d9c808cae6f202f5a521a7adc11591e87a503c02",
+  "inputs": {
+    "board.in": "5e8760d5fa9f418b4b06aadd8bd0320bcc235cfbfedf81d8efb6df270658c84e",
+    "locks.in": "52e2a8cef15139effd7570b71adbd53fcd6f8554f32843bfe0748220cdc3e311"
+  },
+  "definitions": "f467a004f80153b2582e8508f26a8329cd7313b7a58d69d639b0581c08217468",
+  "code": "5f7aa9a604f42c7f8dd9252b44e3ab087eaf00b5a1ff1e50898dde0bcccfccb6",
+  "driver": "4ff539a3a444b7832ea4cb2c5bdc8555a93a92301e19a1dfb7d21e76c73f1e31"
+}

@@ -1,0 +1,17 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe",
+    "c++",
+    "-std=c++17",
+    "-O3",
+    "-DNDEBUG",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Rebuild\\code\\direct_8204\\router.cpp",
+    "-o",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\recovery\\router.exe"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\recovery",
+  "start": "2026-12-28T08:00:43.244860+00:00",
+  "finish": "2026-12-28T08:00:48.793501+00:00",
+  "rc": 0,
+  "stdin": null
+}

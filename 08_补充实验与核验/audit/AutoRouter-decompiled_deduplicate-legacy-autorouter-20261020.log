@@ -1,0 +1,8 @@
+e320024db0fb2ff9536f965048e1e38c717afafe	2026-10-20	Deduplicate legacy AutoRouter artifacts and document canonical locations
+09d60ace36bdd73bef68481f7b43d8091b2470cc	2026-10-20	Add V2 candidate / pure-90 / five-layer 2.5D rounds (2026-10-20)
+6c4c9e8637ba68b84f78d60434550d13f2253669	2026-10-19	Add V3-Huang 1024-channel same-side U/refold dual-height experiment
+e53cd38a998ecc0b958c69638ea0a49bcd2c3aa1	2026-10-19	Refresh authoritative 24-run strict audit and crosscheck evidence
+6ebb7789e0aa3b7981cb9c2345ded898cc3b0426	2026-10-19	Add ABCD algorithm matrix and FSLW R>=40 mm dual-height 2x16 experiments
+fdbfe3afddce4d40289e01d9aa4dace64de56f0f	2026-10-19	Add D56 optimized 1024-channel four-side single-layer routing (467/1024)
+aac8a414b821ef0dcc6e6a88ace64281008951e9	2026-10-19	Add 1024-channel four-side single-layer routing experiments
+c145c74b3410200c5bcb09d1d21ef7ba8dce5f9d	2026-10-19	Add malin docs reference materials

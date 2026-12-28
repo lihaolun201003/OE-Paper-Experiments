@@ -1,0 +1,1 @@
+FAILED. Run stopped on route 986, no candidate matched the full crossing signature after 30 split/plateau combinations across three boards. No candidate board exported.

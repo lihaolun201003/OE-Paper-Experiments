@@ -1,0 +1,23 @@
+{
+  "command": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/Warm/sweep.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/warm",
+    "--zig",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "start": "2026-12-28T07:46:26.470664+00:00",
+  "codes": {
+    "protocol.json": "ec6a76cba7e1ed33943d3eb0a557bf15db31e873038e6d6d9cd1eb128239ed2c",
+    "sweep.cpp": "b3977fe76169f674e0785858490a6ed007aa33e45242ee33e5cf7500c7ecf9b4",
+    "sweep.py": "ee0a17b566b73818c25acbf3e29399692d86a2616abc8a4da4c3ecbe15204f4e",
+    "search.cpp": "f6a685b3930caed6e7734f4329e030ba6754b08b3cb23dc76e963354f92a3ac6"
+  },
+  "inputs": {
+    "audit.json": "eb84fcb4b8ad1dd216b0a7992a3aa4dd5aa3c8b8755a52aca78d4f31a3de2c27",
+    "board.in": "e2e7756407d2d78d9d58a7e379e3307b3f7af51f166ad8089ceab1a57beb19a2",
+    "original.json": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+    "returns.in": "fb2986287d917b77f8974ffaf3989e9bb92eca5a8dd8e6c6b4585fb277be8bf6"
+  }
+}

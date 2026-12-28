@@ -1,0 +1,11 @@
+{
+  "start": "2026-12-28T09:08:59.118075+00:00",
+  "seconds": 0.5629999999655411,
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "success": true,
+  "objective": 1779.0,
+  "dual": 1779.0,
+  "relative_gap": 0.0,
+  "nodes": 1
+}

@@ -1,0 +1,6 @@
+{
+  "source_sha256": "ec3d594f6deddaa1165546a82e400842536b9b14b033b0ec174098c8dda712a5",
+  "stage": "First G7 preparation, before optimized outputs",
+  "failure": "Literal transition equality incorrectly compared the optional nongeometric tag fanout. E.g. ID 666. Compare every field except tag and recheck with the project frozen-payload validator.",
+  "line": 37
+}

@@ -1,0 +1,4 @@
+﻿seed,replica,baseline,Z1,ZG,XYZ1,XYZG,xy_given_single,xy_given_group,group_given_z,group_given_xyz,difference_of_differences
+8854,20261104,2781,19,95,117,126,98,31,76,9,-67
+1144,20261116,2792,26,131,141,159,115,28,105,18,-87
+261,20261130,2834,30,116,121,146,91,30,86,25,-61

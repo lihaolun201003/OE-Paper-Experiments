@@ -1,0 +1,7 @@
+{
+  "input": "Original 4 fixed window catalogs and published picks, no optimization or redrawing by hand.",
+  "aim": "Verify that both single-mechanism arms also meet the geometric contract. Failure of reconstruction is recorded and cannot be an accepted arm.",
+  "control": "ordinary changes, including long slopes on straight projections",
+  "supplement": "biarc and through only; control + unrestricted and target replayed from stored geometries",
+  "solver_seed": "None in this reconstruction. Original generation seeds retained."
+}

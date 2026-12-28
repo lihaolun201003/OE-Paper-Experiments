@@ -1,0 +1,96 @@
+@TURN-01|普通升降优化与平面重构的阶段核算|Accounting for planar reconstruction and conventional transition refinement|常规重构|Conventional refinement|B|主文|4c, 5h|turnReport turnRes turnWindows warmEffects earlyChain elegantCmp
+从原零交叉板到目标板，哪些收益在启用空间弯之前已获得？|How much is saved before turning transitions become available?
+分别记账投影与高度联合重建、多轮优化、常规局部合并。|Track joint projection and height rebuild, iterative refinement and conventional merging.
+8,204 次存档零交叉板|Archived zero-crossing board with 8,204 transitions
+重建后、平面优化后和普通窗口优化后|After rebuilding, planar refinement and conventional windows
+累计启用的搜索阶段|Cumulative search stage
+原连接、端位姿、20 高度和零交叉|Original netlist, end poses, 20 levels and zero crossings
+主组 8854、步长 0.286 mm、42 轮，另列 24/36/80 轮|Primary seed 8854, 0.286 mm step and 42 sweeps with separate 24/36/80-sweep runs
+各阶段升降数及相邻差|Transition counts and stage differences
+8,204→2,817→2,200→2,188。前两步合计节省 6,004，普通窗口另省 12 次。|8,204→2,817→2,200→2,188. Rebuild and refinement save 6,004 together and conventional windows save 12.
+多数数值变化早于弯中升降。|Most of the numerical reduction precedes turning transitions.
+串联账本不能分解重建中投影与高度的独立贡献，条件效应另见 ROU-07。|This sequence cannot isolate XY from Z in the rebuild. See ROU-07 for conditional effects.
+@TURN-02|固定窗口的倾斜双弧与穿弯长坡消融|Inclined biarcs and through-turn ramps in fixed windows|弯中升降|Turning transitions|B|主文|4c–e, 5h–i|turnRes turnAbl turnAll turnScript turnProtocol turnBends note2
+转向与换层同时进行能否进一步减少升降？|Does changing level during a turn save additional transitions?
+保持窗口两端位姿，比较普通升降、倾斜双弧和穿弯长坡的兼容组合。|Preserve boundary poses and select compatible conventional, inclined-biarc and through-turn options.
+平面转弯、普通 S 及直线投影长坡|Planar turns, ordinary S-bends and straight-projection ramps
+仅加倾斜双弧、仅加穿弯长坡、二者均可，另列达标解|Add inclined biarcs, through-turn ramps or both. Report the target-constrained solution separately
+允许的空间弯类型及选择目标|Allowed turning primitives and selection objective
+每组内固定原板、邻线、窗口、间距和位移上限|Same input, neighbors, windows, clearance and rise cap within each block
+4 组各 5 臂。主组 2,687 窗口、60 个候选，其他组 68/62/37 个候选|Four blocks of five arms. Main block 2,687 windows and 60 candidates. Others use 68/62/37 options
+升降、空间弯选中数、总长、累计位移、全板验收|Transitions, installed turns, length, travel and full-board validation
+主组 2,188/2,183/2,171/2,170。达标板 2,177，3 个双弧与 8 个穿弯。四组双开比普通少 18/17/22/20 次。|Main counts 2,188/2,183/2,171/2,170. The 2,177 target uses three biarcs and eight ramps. Both enabled save 18/17/22/20 across blocks.
+空间弯带来可分离的增量。单机制收益有重叠。|Turning transitions deliver an identifiable increment with overlapping gains.
+B 与加长运行共用种子。恢复的 8 个单机制几何是选择回放，达标目标不同于最少升降。|The longer run shares seed B. Eight single-mechanism boards are replays. Meeting the target differs from minimizing count.
+@TURN-03|高度可行域和连续直坡的局部检验|Local tests of clearance envelopes and extended straight ramps|间距与长坡|Clearance and ramps|A|补充|4c, S2|earlyChain earlyCmp boxCheck sphereCheck excCheck
+采用真实三维距离及可延长直坡能否发现额外可行路径？|Can 3D clearance and longer straight ramps reveal additional feasible paths?
+按水平间距扣除所需垂向净空，并在反向圆弧间插入斜直段。|Use lateral separation to compute required vertical clearance and insert a sloping tangent between arcs.
+统一预留 50 µm 高差或仅移动短 S|Uniform 50 µm vertical reserve or shifted short S only
+距离相关的保守包络或连续长坡|Distance-dependent conservative envelope or extended ramp
+净空建模或斜坡跨度，分别比较|Clearance model or ramp span, tested separately
+各自固定邻线及窗口端位姿，半径下限 15 mm|Fixed neighbors and window poses within each test, minimum radius 15 mm
+3,200 次母版，步长 0.25 mm 两轮。另一测试检查 16 个短 S 失败窗口|Two 0.25 mm-step sweeps on the 3,200 board. Separately inspect 16 failed short-S windows
+合法升降数、短弯连续区间排除证书|Legal transition count and continuous short-bend exclusion certificates
+矩形和距离包络为 3,164 与 3,159。16 个窗口中 15 个排除 R15 短 S 的全部平移，1 个未决。|Box and distance screens yield 3,164 and 3,159. Fifteen of 16 windows exclude all R15 short-S translations, one is unresolved.
+有效净空与坡长可以扩大局部选择。|Clearance and ramp span can expand local options.
+局部排除仅在指定边界下成立，两个试验不可相加。|Exclusion is conditional on fixed boundaries. The two tests are not additive.
+@LIB-01|多布局候选汇集与跨板路径选择|Pooling candidate paths across feasible layouts|候选汇集|Path pooling|B|主文|3g, 5j|libSrc libLin libSteps libCost libSwitch optMethod
+跨布局选择是否优于直接取最优输入板？|Can cross-layout selection beat the best whole input?
+按连接和路径去重，组合满足互斥约束的完整路径。|Deduplicate by connection and path and combine compatible whole routes.
+逐轮取该轮输入板最小升降数|Best intact input in each pool
+同轮逐通道联合选路|Joint per-channel selection in that pool
+候选来源和联合选择权限|Pool and permission to recombine
+每轮内部固定库及几何验收|Fixed library and geometric checks within each round
+17 份证书，16 个不同候选集合。原图取 4/6/8/14/24 板五例，末例 24,576 项去重为 9,427 项|17 certificates for 16 distinct sets. The five illustrated pools use 4/6/8/14/24 boards. The last has 9,427 distinct options among 24,576 entries
+相对当轮最优输入的升降差及等升降下长度|Gain over the best input and length at equal count
+16 个集合中 12 个优于各自最佳输入，4 个持平。五例节省 9/15/8/1/0 次。末例 1,778→1,778，变更 204 路，缩短 16.235 mm。|Of 16 sets, 12 beat their best input and four tie. The five examples save 9/15/8/1/0 transitions. The last stays at 1,778, changes 204 routes and saves 16.235 mm.
+重组在部分库产生新低值，最后一轮已有同升降输入。|Recombination improves some pools. The last already contains an equally low count.
+不同库共享输入，不是独立重复。跨库差值混入生成效应，未证明总长最优。|Shared inputs preclude independent replication. Between-pool changes include generation effects. Length optimality is unproved.
+@LIB-02|固定候选库的最少升降整数证书|Integer certificate for the fewest transitions in a fixed library|库内最少升降|Library minimum|A|主文|2a, 2d, 3g, 5j|libSrc cert reduced bounds boundsRun fullCert fullReplay lib74 o0geo
+给定 9,427 条路径，能否证明任何兼容组合都不能少于 1,778 次？|Can any compatible selection from 9,427 options beat 1,778 transitions?
+每通道恰选一条，冲突互斥。用 MILP 搜索可行解，再以团价格和整数算术独立核算下界。|Choose one route per net and exclude conflicts. Use MILP to search for feasible selections and verify a clique-price lower bound with integer arithmetic.
+忽略互斥的逐线路最小值和最优完整输入|Independent per-net minima and best intact input
+含互斥的整数选路与独立算术证书|Constrained integer selection and arithmetic certificate
+互斥约束和下界加价|Exclusions and clique prices
+固定库、1,024 条连接、零交叉|Fixed library, 1,024 connections and no crossings
+62,871 个互斥见证。精简证明用 1,708 边、77 个有价团。另核 60 个小库穷举|62,871 conflict witnesses. Reduced proof with 1,708 edges and 77 priced cliques. Separate exhaustive check on 60 small libraries
+可行上界、整数下界、库内差距|Feasible upper bound, integer lower bound and within-library gap
+忽略互斥为 1,723。加价后下界与实解均为 1,778，库内差距为零。|Ignoring exclusions gives 1,723. Pricing raises the bound to the feasible 1,778 with zero library gap.
+1,778 是该有限路径库内最少升降数。|1,778 is the minimum number of transitions in this finite library.
+不排除新投影、非库内曲线或新候选得到更少升降。|New projections or paths outside the library could do better.
+@BND-01|由端口交替与角点曲率得到的升降下界|A transition lower bound from port alternation and corner curvature|几何下界|Geometric bound|A|主文|2d–e, 5j|theorem bounds boundsRun boundCode net
+脱离候选库，零交叉至少需要多少升降？|How many transitions are necessary independently of the library?
+区间动态规划限制全程同高路径数，再用正交角点及曲率收紧上限。|Bound flat paths by interval DP and tighten the bound by corner curvature.
+仅按接口面循环端点顺序|Cyclic endpoint order alone
+再加入 609–612 号四线互斥|Add mutual exclusion among routes 609–612
+采用的必要条件|Necessary conditions imposed
+板内、固定端点和法向、同线两端同高、切向连续、曲率不超过 1/15 mm⁻¹、同高异路不交|In-board paths, fixed poses, equal end levels per net, continuous tangents, curvature ≤1/15 mm⁻¹ and no coplanar intersections
+两接口精确区间 DP，逐对检查四线的六个互斥条件|Exact interval DP on both interfaces and six pairwise checks within the quartet
+全程同高数上界、升降下界、实解到下界的距离|Upper bound on flat routes, transition lower bound and distance to the solution
+134+82→134+81，故 1,616→1,618。1,778 高出 160 次，按下界归一为 9.89%。|134+82→134+81 gives 1,616→1,618. The 1,778 solution is 160 above the bound, or 9.89% relative to it.
+满足条件的连续设计的最优值处于闭区间 [1618, 1778]。|The optimum under these conditions is bracketed by [1618, 1778].
+160 是已知上下界间距，真实次优差可更小。|160 is a bound gap. The actual suboptimality may be smaller.
+@BND-02|直接通道保留与高度极值的条件界|Conditional bounds on flat routes and retained height extrema|条件下界|Conditional bounds|A|补充|2e, S2|directV extrema boundsRun bounds
+为什么只给原交叉点加小跨桥或合并相邻升降不够？|Why can local bridges or adjacent merges be insufficient?
+固定直接走线子集或有序极值，分别分析端口交替和位移上限。|Condition on the direct subset or ordered extrema and use alternation or the step limit.
+可变半径参考的 92 条直通及早期零交叉的高度序列|92 flat reference routes and the legacy zero-board level sequences
+在各自约束下消除交叉或合并升降|Remove crossings or merge transitions under each restriction
+哪些结构必须保留|Structures held invariant
+相同连接、端点和 450 µm 位移上限|Same connections, endpoints and 450 µm step limit
+穷举直接子集与全板 6,280 段单调行程|Enumerate the direct subset and all 6,280 monotone runs
+强制相交对、必须变更的直通数、受限升降下界|Forced pairs, necessary changes to flat paths and constrained lower bound
+直通子集中有 165 次事件、143 对强制相遇，至少 41 路不能保持原直接形式。固定极值至少 6,416 次。|The subset has 165 events and 143 forced pairs. At least 41 flat routes must change. Retaining extrema needs ≥6,416 transitions.
+解锁高度和路径形态是有数学依据的搜索选择。|These bounds motivate changes to path and height structure.
+各界只适用于对应的保留条件，不能代替 1,618。|Both bounds are conditional and cannot replace 1,618.
+@BND-03|整路连续写入的先后顺序筛查|Precedence cycles under uninterrupted whole-route writing|写入顺序|Writing order|B|补充|1d, S4|orderRun order orderWitness orderTri orderCode
+零同层交叉能否保证存在全板逐路写入顺序？|Does a zero-crossing layout guarantee a whole-route writing order?
+对异高投影交点建立单侧写入的深浅优先关系，查找有向环。|Build depth precedence at projected intersections under one-sided writing and detect cycles.
+库内最少升降板|Library-minimum board
+固定次数的峰值优化板|Peak-optimized board at fixed count
+布局选择|Layout
+单侧、每路连续一次写完，按指定深度先后规则|One-sided uninterrupted writing under a specified depth-order rule
+分别筛查 125,388 和 122,861 个位置|125,388 and 122,861 sites
+双向冲突与互不相交三角环见证|Two-cycles and disjoint triangle witnesses
+两板各有 3 个二环，并找到 80/78 个互不重叠三角环。|Each board has three two-cycles and 80/78 disjoint triangle witnesses.
+在此规则下不能给出整路单次写入的全序。|This rule precludes a whole-route total order.
+未验证分段写入、反向入射、物理遮挡或实物可制造性。|Segmented writing, reverse access, physical shadowing and manufacturability remain untested.

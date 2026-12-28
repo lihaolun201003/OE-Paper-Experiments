@@ -1,0 +1,72 @@
+@ANG-05|角度搜索邻域与早停的种子复核|Neighborhoods and early stopping in angle-aware search|角度搜索邻域|Angle neighborhoods|B|补充|7b, S7|policySeeds policyLog localHistory g6abl g6report g7report
+增加多线与高度邻域是否帮助消除低角违规？|Do joint and vertical neighborhoods help remove acute-angle violations?
+由单线重建扩展到两线、换层和跨层联合提议。|Extend proposals from individual to paired, reheighted and cross-level moves.
+单线多弧退火|Single-route multi-arc annealing
+加双线、再加换层与过渡、完整邻域|Add paired moves, reheighting and transition changes, then the full neighborhood
+邻域集合|Neighborhood set
+同一局部修复板、相同四枚种子及原 45° 统计|Same local-repair start, four matched seeds and archived 45° screen
+4001–4004，每臂每种子至多 1,500 个提议，达标早停|4001–4004 with at most 1,500 proposals per arm per seed, early stop at target
+各种子的末状态违规数、实际提议数与几何门槛|Terminal violations, actual proposals and geometry gates by seed
+四臂达到零违规为 0/4、0/4、1/4、3/4。四次提前停止于 886、923、1,268、1,410 个提议。|Zero-violation frequencies are 0/4, 0/4, 1/4 and 3/4. Early stops at 886, 923, 1,268 and 1,410 proposals.
+更丰富的邻域在这些起点更常达到角度目标。|Expanded neighborhoods attain the angle target more often on these starts.
+角度单项结果，原冻结检查仍报切触或净距问题。四次不计完整合规成功。|These are angle-only outcomes. The frozen checker still reports contacts or clearance issues. Do not count them as admitted boards.
+@ROU-08|原生三维中途换层策略的几何重计|Geometry-based recount of mid-route level changes|中途换层|Mid-route changes|B|补充|3d–f, S2|h21abc h21def h21batch h21bgeo nativeRecount nativeStrat stages xytrace
+旧报告中的单线、批量及联合换层实际带来什么结果？|What did single, batch and joint mid-route changes actually achieve?
+以原始曲线重计解决摘要与原始记录冲突。|Reconstruct crossings from actual curves to resolve report conflicts.
+21 高度 2,606 次及 20 高度 3,275 次，各自为起点|Separate starts at 2,606 for 21 levels and 3,275 for 20
+单线、80 路批量、全板及后续邻域|Individual, 80-route batch, full-board and neighborhood stages
+重布范围和阶段|Rerouting scope and stage
+每个层栈保持自己的接口，重算同层事件|Respect each stack’s interfaces and recompute coplanar events
+21 高度 A–F 六份几何和 20 高度三个存档节点|Six 21-level A–F exports and three 20-level stages
+布通、事件、相交对、升降与超限|Completion, crossings, pairs, transitions and oversize steps
+21 高度 A–F 为 2,601/2,559/2,440/2,440/2,440/2,409。20 高度两轮局部换层为 3,103、3,061。|The 21-level A–F counts are 2,601/2,559/2,440/2,440/2,440/2,409. Two 20-level local stages give 3,103 and 3,061.
+21 高度批量试验处理 80 路、接受 14 路，少 47 次，原报告零值为错误。|The batch examined 80 routes and accepted 14, saving 47 events. Its zero in the narrative is erroneous.
+分支起点和搜索量不同，A、B、C 不能视作累计。|Different budgets and branches preclude a cumulative A–B–C interpretation.
+@ROU-09|自由高度序列与垂向代价的历史对照|Free level sequences and vertical penalties in archived searches|高度序列|Level sequences|B|补充|3d, S2|elegant elegantCmp earlyChain earlyCmp
+最少升降、最少反向与最短垂向行程是否同一目标？|Do minimum count, reversals and vertical travel imply the same objective?
+允许脱离锚点返回序列，分别设置升降、层距和反向权重。|Relax return-to-anchor grammar and weight transition count, vertical distance and reversals.
+锚点返回及轻升降惩罚|Anchored returns and a light count penalty
+自由序列及减少升降、平滑或低跨距目标|Free sequences with count, smoothness or distance emphasis
+序列语法及搜索权重|Sequence grammar and search weights
+权重试验固定同一个公切线起点和种子|Common tangent-layout start and seed in the weight test
+权重组各 28 轮。其他语法对照按原档分层|28 sweeps per weight setting. Other grammar tests are separate
+升降次数、反向次数、垂向行程|Transition count, reversals and vertical travel
+同 XY 锚点/自由序列为 8,084/5,998。28 轮四权重组为 4,395/4,026/4,211/4,805，平滑较少次组多 185 次但少 161 次反向。|Anchored/free on fixed XY give 8,084/5,998. Four weights give 4,395/4,026/4,211/4,805. Smoothing adds 185 transitions but removes 161 reversals.
+几何惩罚的取舍可单独量化。|The choice of geometric penalty changes the trade-off.
+旧损耗口径不进入当前排名，语法对照不能替代统一 DP 预算。|Legacy losses are excluded from ranking. Grammar tests do not replace matched DP counts.
+@HIS-01|旧版二维重建和早期多层模型|Legacy 2D reconstruction and early multilayer models|旧模型|Legacy models|E|排除|—|legacyRead legacy15 legacyFix thesis nativeRead nativeIntegrated repos branches
+早期路由器能否作为主实例的同条件基线？|Can early routers serve as matched baselines on this instance?
+检查二维恢复、二维代价、局部抬升及原生三维原型的输入与验收。|Check 2D reconstruction, 2D costs, local lifts and native prototypes for input and admission.
+早期原程序与直通族|Legacy program and straight-through family
+迁移程序、正交弧、五层与耦合族|Ported code, orthogonal bends, five-level and coupled families
+引擎、拓扑和工艺解释|Engine, topology and process interpretation
+仅各原实验内部保持输入，禁止与主表并列|Inputs fixed only within their original experiments
+按历史报告与失败清单审阅，不新跑|Archive and failure review, no rerun
+覆盖、拓扑、验收协议|Coverage, netlist and admission contract
+二维 512 重建匹配。旧 R15 的 943/515 是部分结果。五层修正后 985/723→963/621。Git 原生版穿越 16/16、交换 0/4 与 5/8。本地直通 1,024 通过，耦合 16 路有 11 路独立通过的失效记录及修正后 16/16，耦合 1,024 未运行。|The 512-route reconstruction matches. R15 counts 943/515 are partial. The corrected five-level model gives 963/621 versus 985/723. The Git prototype routed 16/16 on the crossing case and 0/4 and 5/8 on swap tests. Locally, 1,024 straight routes passed. A coupled run failed with 11/16 validated and a corrected run passed 16/16. The coupled 1,024 test was absent.
+保留软件谱系与失败信息。|Retain software provenance and failure history.
+非当前实例等价基线，不进入主图。|Exclude from the main comparison because the benchmarks differ.
+@HIS-02|旧分层与人工回折的失败记录|Failed early stacking and manual return assignments|历史失败|Archived failures|E|排除|—|old119 old7 old15 old20 old3d oldAlternative oldFeas
+哪些低交叉结果来自改变任务或漏线？|Which low counts arise from changed tasks or incomplete routing?
+检查不同层距、人工分组和连接表的边界。|Inspect changes to pitch, manual grouping and connectivity.
+旧分层规则|Early stacking rules
+开放层、邻边优化、人工回折和固定分配|Open levels, adjacent-side search, manual returns and fixed assignment
+旧模型及策略|Legacy model and policy
+保留原分母和原约束|Retain original denominators and rules
+按组汇总旧七层、十五层和人工二十层|Archive review of seven, fifteen and manually assigned twenty layers
+布通数、交叉对、阶段失败|Completion, crossing pairs and failed stages
+七层四臂均为 6,078 对。人工十五层 992/1,024，重建回折只完成 66/256，旧固定层分配 673/1,024。|All four seven-layer arms give 6,078 pairs. Manual fifteen-layer routing gives 992/1,024, return reconstruction 66/256 and fixed stacking 673/1,024.
+旧任务不能支持当前全通布局的效果量。|The early tasks cannot quantify gains for the complete present board.
+含部分覆盖、层距及连接差异。保留失败但不计入主对照。|Coverage, pitch and netlists differ. Archive the failures outside the primary comparison.
+@HIS-03|不同起点消融和失效试跑|Unmatched ablations and superseded pilot runs|不等起点|Unmatched starts|E|排除|—|unmatched recovery policySeeds localHistory oldBend elegant archiveMd branchMd
+哪些看似有利的结果不具备可比性？|Which apparently favorable results lack comparability?
+核对初始哈希、层面编号、芯径与求解器口径。|Check starting hashes, level indexing, core size and solver convention.
+正确的共同起点与 7 µm 方芯|Matched starts and 7 µm core
+旧消融、错误层面试跑、旧 9 µm 方芯与未清零试排|Old ablation, wrong-plane pilots, 9 µm core and failed initial packings
+原始协议差异|Original protocol changes
+不作跨协议汇总|Never pool protocols
+完整保留 37 项错层试跑及五次旧冷启动截点|Keep 37 wrong-plane runs and five early cold-start cutoffs
+起点、几何资格与残余离散冲突|Starting state, admission and remaining discrete conflicts
+旧短 S 开关起点 1,395 与 4,548 不等。五次旧初排在迭代 250 内最低冲突单元对为 42/10/1,205/68/97。|Earlier short-S starts differ at 1,395 and 4,548. Five initial trials retain minima of 42/10/1,205/68/97 conflicting cell pairs through iteration 250.
+只保留可追溯的排除原因。|Retain exclusion reasons for traceability.
+离散冲突单元对不可写成真实交叉，旧芯径结果不能替代当前模型。|Discrete cell pairs are not actual crossings. Old core dimensions cannot substantiate the current model.

@@ -1,0 +1,49 @@
+{
+  "protocol": "ROU-04 blocked follow-up / 不改变原探索结果的配对补测",
+  "source": "OpticalWaveguideRouter2D/outputs/manual_c4_new_connectivity/NEW_MANUAL_CSV_1024_FULL_CAMPAIGN/inputs/connectivity_1024.csv",
+  "sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "geometry": "150 x 150 mm. 5.625 mm first slot, 9 mm connector pitch, 0.25 mm column pitch, interface heights 25/525 um, inward/outward normals. R>=15 mm, dz<=450 um, coplanar 80 um, other 50 um. The 20 heights are -325:50:625 um. Nested subsets remove one/two levels at each end (interfaces retained).",
+  "inputs": "Only the exact CSV and declared rules. No prior layout, height assignment, group table, optical costs or solution library.",
+  "generator": "Interval DP for nonalternating same-side returns. 93 slots including common tangents, offsets and neutral generated fallback. Zero previous spans. Search ends at first complete feasible packing, no post-sweeps. Missing routes at the cap are failures. Do not compare partial costs.",
+  "primary": "all four scheduled runs",
+  "runs": [
+    [
+      18,
+      1144
+    ],
+    [
+      16,
+      1144
+    ],
+    [
+      18,
+      261
+    ],
+    [
+      16,
+      261
+    ]
+  ],
+  "step_mm": 0.286,
+  "sweeps": 0,
+  "attempts": 35,
+  "feeZ": 0.003,
+  "feeLength": 0.008,
+  "temperature": 0.016,
+  "threshold": 0,
+  "slots": 93,
+  "metrics": [
+    "complete and independently valid",
+    "crossings",
+    "lifts",
+    "length_mm",
+    "violations",
+    "unresolved",
+    "time_s",
+    "missing"
+  ],
+  "failure": "Retain logs and partial checkpoint if any. No change of definitions or replacement seeds.",
+  "parent": "ead0362df6cae2a00126073f429366252d47ac427f8a4dc336840227f5670b06",
+  "planned_at": "2026-12-28T09:31:21.802764+00:00",
+  "design": "After viewing the original single-seed comparison (8854: 2781,3156,3680) and the three 20-level runs, apply the same pre-existing seeds 1144 and 261 to 18 and 16 levels. Do not alter the first protocol. Combine only by matching the three seeds. Keep all starts and failures. Report transition count, total length and total absolute vertical distance on complete boards. No tests of minimum levels, unrestricted causality, physical loss, or timing superiority. No extension beyond these four runs."
+}

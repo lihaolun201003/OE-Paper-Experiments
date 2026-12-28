@@ -1,0 +1,120 @@
+@NET-01|连接拓扑与几何准入核验|Netlist identity and geometric admission|端口与约束|Ports and constraints|B|主文|1a–d, 3a|net paperNet netCheck p0rule stack ports geoLog
+各布局是否实现相同连接并满足同一制造几何约束？|Do the layouts realize identical connections under the same geometric rules?
+由端口编号恢复位置、方向和层面，按实际曲线检查。|Recover port poses and interface levels, then check the curves.
+锁定的主连接表及端口规则|Frozen primary netlist and port rules
+提交版、冷启动输入、同名旧表和各候选板|Submission copy, cold input, legacy namesake and candidate boards
+数据来源与实际几何|Input provenance and realized geometry
+150 mm 方板，20 高度，最小半径 15 mm，单次垂直位移不超过 450 µm|150 mm square, 20 levels, radius ≥15 mm and vertical steps ≤450 µm
+穷举 1,024 对连接、2,048 个端口，逐板验收|All 1,024 pairs and 2,048 ports, then board-level checks
+哈希、无向端口对、方向、曲率、间距、完整率|Hashes, unordered pairs, orientation, curvature, clearance and completion
+主表、提交版与冷启动输入字节相同，旧表仅 76 对相同。|Primary, submission and cold inputs match byte for byte. The legacy table shares only 76 pairs.
+拓扑一致且完整合法才能进入主对照。|Only complete valid boards on the same netlist qualify for the primary comparison.
+几何准入不含工艺良率或实测光学性能。|Geometric admission gives no yield or measured performance.
+@NET-02|投影拥塞与固定邻线高度排除|Projected congestion and level exclusion with fixed neighbors|高度占用|Blocked levels|B|主文|2b–c, 3d|levels lines proj741 lev741 note7
+为何一次选定全程高度难以绕开所有邻线？|Why can one constant level be too restrictive?
+把最长直段与固定邻线投影相交的位置映射到禁用高度。|Map intersections along the longest straight to levels occupied by fixed neighbors.
+保留直段两端，统计其他 19 高度|Full straight with 19 alternative levels
+两端各缩进 1 至 5 mm，另解剖 741 号|Trim 1–5 mm per end and inspect route 741
+端部排除距离|End margin
+同一 1,778 次布局，固定其余 1,023 条路径|Same 1,778-transition layout with 1,023 paths held fixed
+全板每路一段，741 号逐交点核查|One straight per route and each intersection on the selected witness
+排除全部备选高度的通道数、投影交点与真交叉|Fully blocked channels, projected intersections and actual crossings
+零缩进时 551/1,024，缩进 5 mm 时 469/1,024。741 号该直段有 374 个原始交点，端部净余量大于 1 mm 的有 367 个。|551/1,024 at zero margin and 469/1,024 with 5 mm removed. The straight on 741 has 374 raw intersections, 367 with end margins above 1 mm.
+同一投影内部沿程换层有明确几何动机。|The geometry motivates transitions within a projection.
+固定邻线的局部阻塞不证明换投影或重布后不可行。|Local blockage does not establish infeasibility after rerouting.
+@TOP-01|端口交替图对真实交叉的预测能力|Predictive value of the endpoint alternation graph|拓扑代理|Chord proxy|B|主文|3b–c, 5a|top topPairs chords orbit orbitEvents topScript note2
+同层交替弦对数能否替代真实交叉事件数？|Can coplanar alternating chords stand in for actual crossings?
+分开统计交替对、真实相交线路对和重复事件。|Separate alternating pairs, intersecting route pairs and repeated events.
+旋转对称分配|Rotationally symmetric assignment
+按族连续分配、跨族冲突共享、族内退火|Contiguous family blocks, mixed-family sharing and within-family annealing
+高度分配规则|Assignment policy
+主拓扑、20 高度及同一事件定义，按布通集计数|Primary netlist, 20 levels and common event definition on routed paths
+在 656 条非回折线路中枚举 114,180 个交替端口对，并复核各分配的曲线|Enumerate 114,180 alternating pairs on 656 non-returns and inspect realized curves
+代理分、相交对、交叉次数、缺线|Proxy score, intersecting pairs, events and missing routes
+对称分配 8,084 分对应 10,133 对、12,338 次。混合共享 746 分却有 9,372 次且缺 3 路。|Symmetry gives 8,084 proxy conflicts, 10,133 pairs and 12,338 events. Mixed sharing scores 746 yet has 9,372 events and three omissions.
+冲突图适于初始分配，需回到连续曲线验收。|Use the graph for initialization and verify on realized geometry.
+含缺线结果只诊断代理失配，不能参与完整板排名。|Partial solutions diagnose mismatch only and are excluded from board rankings.
+@TOP-02|固定布线后端的族内高度分配对照|Within-family height assignment with a fixed routing backend|族内退火|Family annealing|B|主文|5a–b|top topRun topZip topMeta topVal hist20 saStats saSeed
+在同一布线次序下，族内退火与确定性分配有何差别？|What changes when annealing replaces deterministic blocks at fixed routing order?
+按端口族分组，在族内交换高度以降低同层端点交替。|Exchange levels within route families to reduce same-level alternation.
+确定性分配按线路编号布线，另列历史端口顺序|Deterministic allocation in ID order, with archived port order shown separately
+退火种子 11、23、37、51|Annealing seeds 11, 23, 37 and 51
+初始分配器与随机种子|Assignment rule and random seed
+656 条可分配线，368 条固定回折，20 高度，共用曲线后端|656 assignable routes, 368 frozen returns, 20 levels and a shared geometry backend
+后端 600/1,200 两档，退火每族上限 10 次重启、40,000 步、60 s|Backend limits 600/1,200. Family SA settings use 10 restarts, 40,000 steps and a 60 s cap
+代理、已布通几何合规性、完整率、真实事件|Proxy, geometry of routed paths, completion and actual events
+编号对照 4,923 分、1,023 路、5,865 次。退火均 2,273 分，依次布通 1,024/1,022/1,023/1,024 路，事件 3,275/3,353/3,346/3,500。|ID control scores 4,923 with 1,023 routes and 5,865 events. SA scores 2,273 in all runs, routing 1,024/1,022/1,023/1,024 with 3,275/3,353/3,346/3,500 events.
+相同代理分也可生成不同几何和布通率。|The same proxy score can yield different geometry and completion.
+新增对照只匹配后端。分配计算量不同，只有两次退火完整。|Only the backend is matched. Assignment effort differs and two SA runs finish complete.
+@TOP-03|独立 21 高度分配与修复复核|Assignment and repair on a separate 21-level stack|21 高度复核|21-level check|B|补充|5a, S1|top h21assign h21matrix h21arm
+旧层栈是否也显示代理与修复的差别？|Does the legacy stack show the same proxy and repair limitations?
+调整高度分配，再对漏线做联合修复。|Reassign levels and repair missing routes.
+21 高度对称重放|21-level symmetric replay
+共享、族内优化和联合修复|Sharing, family optimization and joint repair
+分配和修复策略|Assignment and repair policy
+−350 至 650 µm，步距 50 µm，接口 0/500 µm|−350 to 650 µm in 50 µm steps, interfaces 0/500 µm
+复核 7 条分配记录，缺几何者只计代理|Seven assignment records, proxy only where geometry is absent
+布通数、代理、事件|Coverage, proxy and events
+对称 11,890 次，共享 8,000 次，族内 1,022 路有 2,586 次，修复后 1,024 路有 2,606 次。|Symmetry yields 11,890 events and sharing 8,000. The family run has 2,586 on 1,022 routes, repair 2,606 on 1,024.
+补齐缺线可能提高事件数。|Repair may increase the event count.
+不同层栈和接口，不能作为 20 高度的重复样本。|The stack and interfaces differ from the 20-level experiment.
+@GEO-01|切向连续短偏移与变半径几何检验|Tangent-continuous offsets and radius-dependent shortening|短 S 弯|Short S-bend|A|主文|4a–b|shortOff shortOn layer2d noteGeom arcStats
+增加弧段或增大半径如何改变相同端位姿间的长度？|How do extra arcs or a larger radius change length at fixed end poses?
+反向等半径相切双弧实现短横移，圆角扩大时相邻直段同步缩短。|Tangent arcs of opposite curvature realize an offset. Larger fillets shorten the leads.
+存档绕行及 15 mm 圆角|Archived detour and 15 mm fillet
+短 S 弯及 25 mm 圆角|Short S-bend and 25 mm fillet
+允许的平面原语和圆角半径|Planar primitive and fillet radius
+各示例内部固定端位姿，短 S 横移 8.75 mm|Fixed end poses within each example and 8.75 mm offset
+当前图 128 号三对存档、旧例 10 号三对追溯与 741 号一对圆角|Three pairs for route 128, three archive checks for route 10 and a radius pair on route 741
+投影跨度、路径长度、切向与曲率|Span, length, tangency and curvature
+R15 的跨度 21.18 mm，示例缩短 47.587 mm。直角由 R15 改 R25 缩短 4.292 mm。|At R15 the span is 21.18 mm and the example saves 47.587 mm. A right angle saves 4.292 mm from R15 to R25.
+弧长增加时总长仍可缩短。|A longer arc can yield a shorter route.
+128 号三对均复现。旧 10 号只在一对出现该差额，单路不代表整板平均。|All three pairs match route 128. The old route-10 example matches one pair. Neither estimates the board average.
+@GEO-02|候选评价额度下的短 S 弯消融|Short S-bend ablation at a candidate-evaluation budget|候选额度|Evaluation budget|B|主文|5c|arcProtocol arcRun arcPairs arcMean arcStats layer2d arcCode
+增加连续反曲双弧能否在相同名义候选额度内减少交叉并缩短路径？|Do adjacent opposite-turn arcs reduce events and length at the same nominal evaluation budget?
+开关局部连续短 S 候选的生成和后筛，保留分离弯、U 形拆弧与竖直换层。|Toggle generation and filtering of contiguous short S-bends while retaining separated corners, split returns and vertical transitions.
+禁用短 S 候选|Short S options disabled
+启用短 S 候选|Short S options enabled
+同一几何开关|One geometry switch
+20 高度，共同转换起点 4,548 次，种子 20261104、20261116、20261130|20 levels, shared converted start at 4,548 events and seeds 20261104, 20261116 and 20261130
+每臂名义 24,000 次 D56，防护上限 9,000 次三维检查及 5,400 s|24,000 nominal D56 evaluations per arm with 9,000 3D checks and 5,400 s as guards
+验收终点的交叉均值比、全长、逐对差和截止点|Ratio of terminal mean counts, full length, paired differences and cutoff diagnostics
+24,000 上限内 4,064.0→2,131.67 次，降 47.55%。164.916→157.240 m，短 4.65%。原批末 2,126.33 次，降 47.68%，157.178 m，短 4.69%。|Within 24,000 evaluations, 4,064.0→2,131.67 events (−47.55%) and 164.916→157.240 m (−4.65%). Original batch endpoints give 2,126.33 (−47.68%) and 157.178 m (−4.69%).
+三对完整合法布局的两个指标均改善。|All three valid pairs improve on both endpoints.
+原批末实际 24,015–24,351 次。限额复算取最后完整事务，非恰好耗尽。1 份恢复几何通过验收和终态重放，其他 5 份无越界提交。|Batches ended at 24,015–24,351 evaluations. The last complete transaction may leave unused budget. One state passed reconstruction, validation and terminal replay. Five had no later commit.
+@GEO-03|限时搜索下的短 S 弯消融|Short S-bend ablation under a time limit|限时搜索|Time budget|B|主文|5d|arcProtocol arcRun arcPairs arcMean arcCode
+在约束运行时间时，短 S 的效应是否保持？|Does the short S effect persist under a time limit?
+用相同开关检验吞吐代价与搜索质量。|Use the same switch to include throughput effects.
+禁用短 S|Short S disabled
+启用短 S|Short S enabled
+短 S 可用性|Short S availability
+与 GEO-02 共用起点、约束和三枚种子|Same start, rules and three seeds as GEO-02
+每臂名义 900 s，共 6 次运行|Nominal 900 s per arm, six runs
+事件均值比、总长、实际时间|Ratio of mean events, length and elapsed time
+4,125.0→2,643.33 次，下降 35.92%。164.948→158.681 m，缩短 3.80%。|4,125.0→2,643.33 events, down 35.92%. Length 164.948→158.681 m, down 3.80%.
+三对同向，限时下效应仍在。|All three pairs retain the effect.
+原终点记时 955.59–988.31 s。900 s 内最后完整事务的布局与验收终态相同。相同上限不保证相同计算量。|Recorded totals were 955.59–988.31 s. The last complete states by 900 s match the verified endpoints. A common time cap does not fix evaluation count.
+@GEO-04|不同层栈下的短 S 弯复核|Short S-bend replication on a different stack|21 高度短弯|21-level bends|B|补充|5c–d, S1|arc21 arcRun arcMean
+原有 21 高度结果是否支持同一方向？|Does the 21-level archive support the same direction?
+短 S 机制在另一层栈独立开关。|Toggle the same mechanism on a separate stack.
+关闭|Disabled
+开启|Enabled
+短 S 与两类预算|Short S and budget type
+21 高度，共同起点 3,967 次|21 levels, common start of 3,967 events
+两种预算各 3 对，实际消耗逐条见原表|Three pairs per budget with actual usage in the run table
+交叉次数、总长与合规性|Events, length and validity
+候选额度下降 38.82%，时间额度下降 39.88%，长度分别下降 4.73% 与 4.51%。|Events decrease 38.82% and 39.88% for evaluation and time budgets. Length decreases 4.73% and 4.51%.
+方向在第二层栈重现。|The direction replicates on a second stack.
+不得与 20 高度样本合并或解释为层数的净效应。|Do not pool stacks or attribute differences solely to level count.
+@TOP-04|族内高度负载匹配的拓扑对应关系消融|Ablation of topology alignment at matched per-family level loads|等负载置乱对照|Matched-load permutation|D|主文|3c, 5b|alignRule alignCode alignCheck alignTable alignPairs alignByPair topZip top
+固定每个端口族在各高度的线路数后，保留具体线路与高度的对应关系还能减少交叉吗？|With the number of routes at each level fixed within each family, does retaining the assignment of individual routes reduce crossings?
+置乱只破坏线路与高度的对应。各组共享同一次族内退火给出的高度直方图。|Permuting level labels disrupts the connection-specific assignment while preserving each annealed family histogram.
+按线路编号排序，在每个族内置乱一次，置乱种子为原种子加 700,000|Sort by route ID and permute once per family with the assignment seed plus 700,000
+保留原分配，在同一后端重新布线|Rebuild the intact assignment with the same routing backend
+族内线路与高度的对应关系|Connection-to-level correspondence within each family
+同一 20 高度主表、368 条回折逐段不变、6 族负载、输入顺序、后端与修复门槛|Same 20-level netlist, 368 unchanged returns, six family loads, ordering, backend and repair rules
+种子 11、23、37、51 各一对，600/1,200 两档，每档按原程序最多两轮，禁止换种子重试|One pair each at seeds 11, 23, 37 and 51. Use the same 600/1,200 budgets and a two-iteration repair limit, with no replacement seeds
+代理分、全通与违规、两臂共同布通 ID 间的实际交叉、双完整子集|Proxy score, completeness, violations, actual events among IDs routed by both arms and pairs with two complete boards
+共同布通 1,023/1,022/1,021/1,024 路。交叉均值 4,319→3,364.25，降 22.11%。全通均为 2/4，唯一双完整对 4,254→3,500。|Common coverage was 1,023/1,022/1,021/1,024 routes. Mean events fell from 4,319 to 3,364.25 (22.11%). Both arms completed 2/4 boards. The sole fully paired comparison gave 4,254 versus 3,500.
+四对共同子集交叉均下降。负载相同仍可观察到拓扑对应的贡献。|All four common subsets have fewer events with the intact assignment at the same loads.
+共同线路为各自环境内已布通的交集，缺线可能改变邻域。每个原分配只做一次置乱，未观察到全通率提高。|Common IDs were routed in their respective environments. Missing routes may affect neighbors. Each assignment had one permutation and completion frequency did not improve.

@@ -1,0 +1,23 @@
+In file included from C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204\router.cpp:2:
+In file included from C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204/../optimize_1024/chain.cpp:4:
+In file included from C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204/../optimize_1024/search.cpp:4:
+C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204/../optimize_1024/../ten_ideas_1024/corridor/bands.cpp:66:60: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   66 |     bins[ix][iy].push_back(int(obs.size())); obs.push_back(move(c));
+      |                                                            ^
+      |                                                            std::
+C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204/../optimize_1024/../ten_ideas_1024/corridor/bands.cpp:74:44: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   74 |         if(track)board[id].cells.push_back(move(c));else put(move(c));
+      |                                            ^
+      |                                            std::
+C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204/../optimize_1024/../ten_ideas_1024/corridor/bands.cpp:74:62: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+   74 |         if(track)board[id].cells.push_back(move(c));else put(move(c));
+      |                                                              ^
+      |                                                              std::
+C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204/../optimize_1024/../ten_ideas_1024/corridor/bands.cpp:168:25: warning: unqualified call to 'std::move' [-Wunqualified-std-cast-call]
+  168 |                     put(move(pad));
+      |                         ^
+      |                         std::
+C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Transfer\router_v2\code\direct_8204/../optimize_1024/../ten_ideas_1024/corridor/bands.cpp:220:1: warning: non-void function does not return a value in all control paths [-Wreturn-type]
+  220 | }
+      | ^
+5 warnings generated.

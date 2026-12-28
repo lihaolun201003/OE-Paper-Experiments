@@ -1,0 +1,33 @@
+{
+  "actions": [
+    {
+      "step": 138,
+      "record": 266,
+      "budget_after": 18867,
+      "crossings": 2111,
+      "expected": 2111,
+      "order_equal": true
+    },
+    {
+      "step": 139,
+      "record": 284,
+      "budget_after": 21862,
+      "crossings": 2109,
+      "expected": 2109,
+      "order_equal": true
+    },
+    {
+      "step": 140,
+      "record": 297,
+      "budget_after": 24030,
+      "crossings": 2093,
+      "expected": 2093,
+      "order_equal": true
+    }
+  ],
+  "expected_routes": 1024,
+  "terminal_object_matches": 1024,
+  "terminal_parts_matches": 1024,
+  "terminal_src": "ROOT/work/1130-report-materials/experiments/20H_G4_MULTI_ARC_ABLATION_FINAL_1024/runs/on/c1_on_20261116/best_valid/routes_l3d.json",
+  "sha256": "1569d3c156783f40deb2457b86358ac7ccb7624d672c4ee43d0fcb532612dc33"
+}

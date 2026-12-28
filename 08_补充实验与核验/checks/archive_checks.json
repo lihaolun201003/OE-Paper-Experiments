@@ -1,0 +1,170 @@
+[
+  {
+    "name": "library_complete",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\experiments\\optimize_1024",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "verify.py"
+    ],
+    "sha256": "cab5d12427c9adb86b7b25a31d3eb71c6f16e1264ed6e520cc5ff9a2f22cde4b",
+    "started": "2026-12-28T06:59:42.906414+00:00",
+    "elapsed_s": 28.312,
+    "rc": 0
+  },
+  {
+    "name": "replay",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "replay.py"
+    ],
+    "sha256": "36e23781e9f1bdbabd7fb0b776223d663fbf802bf9991c2edfb23e67ffd1049c",
+    "started": "2026-12-28T06:59:42.906414+00:00",
+    "elapsed_s": 3.527,
+    "rc": 0
+  },
+  {
+    "name": "comparisons",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "comparisons.py"
+    ],
+    "sha256": "04028aa87fd015e3249c174ac37523b52be04882d1bb4b3cdf0223a7e3d09835",
+    "started": "2026-12-28T06:59:42.906414+00:00",
+    "elapsed_s": 0.983,
+    "rc": 0
+  },
+  {
+    "name": "check_bounds",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "check_bounds.py"
+    ],
+    "sha256": "bc01693a30f65a7e89143e79e93bf4dde515c06bda2be8d1863bd33bf5b06a2b",
+    "started": "2026-12-28T06:59:43.889530+00:00",
+    "elapsed_s": 0.585,
+    "rc": 0
+  },
+  {
+    "name": "replay_selection",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "replay_selection.py"
+    ],
+    "sha256": "d4f20f90928953db2087e95d486071d12f3e71babcf29575fe3b0b91b7cf38fa",
+    "started": "2026-12-28T06:59:44.474487+00:00",
+    "elapsed_s": 1.526,
+    "rc": 0
+  },
+  {
+    "name": "local_checks",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "local_checks.py"
+    ],
+    "sha256": "eb8011a7b63c946fb49a865cecd91a1aed4f34e5fe254d4456d46e3ce9eaa306",
+    "started": "2026-12-28T06:59:46.001692+00:00",
+    "elapsed_s": 0.984,
+    "rc": 0
+  },
+  {
+    "name": "order_check",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\03_Supplementary\\Supporting_Data",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "order_check.py"
+    ],
+    "sha256": "5ad2901c3eb14fa4bcc7b361960884cf5390499fe27fe6d42c4978d3c1cff532",
+    "started": "2026-12-28T06:59:46.433776+00:00",
+    "elapsed_s": 0.888,
+    "rc": 0
+  },
+  {
+    "name": "heights",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\02_Figures\\code",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "level_exclusion.py"
+    ],
+    "sha256": "ddfac4ea647bf2381fc3089e192c8ef2fb87dd77367daf6892d5b5601fc9499d",
+    "started": "2026-12-28T06:59:46.985636+00:00",
+    "elapsed_s": 1.779,
+    "rc": 0
+  },
+  {
+    "name": "turn_A",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\experiments\\direct_8204",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "run.py",
+      "--out",
+      "study/A",
+      "--verify"
+    ],
+    "sha256": "689eb46499aa7a4220ec04fb92a60195ebfc2ba3ded1119cd50f048be274e754",
+    "started": "2026-12-28T06:59:47.321334+00:00",
+    "elapsed_s": 10.028,
+    "rc": 0
+  },
+  {
+    "name": "turn_B",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\experiments\\direct_8204",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "run.py",
+      "--out",
+      "study/B",
+      "--verify"
+    ],
+    "sha256": "689eb46499aa7a4220ec04fb92a60195ebfc2ba3ded1119cd50f048be274e754",
+    "started": "2026-12-28T06:59:48.764874+00:00",
+    "elapsed_s": 10.212,
+    "rc": 0
+  },
+  {
+    "name": "turn_C",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\experiments\\direct_8204",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "run.py",
+      "--out",
+      "study/C",
+      "--verify"
+    ],
+    "sha256": "689eb46499aa7a4220ec04fb92a60195ebfc2ba3ded1119cd50f048be274e754",
+    "started": "2026-12-28T06:59:57.350677+00:00",
+    "elapsed_s": 10.354,
+    "rc": 0
+  },
+  {
+    "name": "turn_B80",
+    "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\experiments\\direct_8204",
+    "command": [
+      "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+      "-B",
+      "run.py",
+      "--out",
+      "study/B80",
+      "--verify"
+    ],
+    "sha256": "689eb46499aa7a4220ec04fb92a60195ebfc2ba3ded1119cd50f048be274e754",
+    "started": "2026-12-28T06:59:58.977432+00:00",
+    "elapsed_s": 9.91,
+    "rc": 0
+  }
+]

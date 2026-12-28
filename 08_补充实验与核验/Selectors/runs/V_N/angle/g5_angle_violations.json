@@ -1,0 +1,21 @@
+{
+  "schema": "g5_angle_violations_v1",
+  "generator": "g5/validate_g5_angle.py",
+  "generator_version": "1.0.0",
+  "routes_file": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Selectors\\runs\\V_N\\routes_l3d.json",
+  "routes_sha256": "4c69113886906719ad6745bac0f85e52c6c92567822467b6644c4918a209af7c",
+  "theta_min_deg": 5.0,
+  "primary_category": "crossings with angle_deg < theta_min",
+  "counts": {
+    "angle_violations": 0,
+    "overlap_events": 0,
+    "endpoint_touches": 0,
+    "tangent_or_near_tangent_events": 0,
+    "clearance_violations": 0
+  },
+  "angle_violations": [],
+  "overlap_events": [],
+  "endpoint_touch_events": [],
+  "tangent_or_near_tangent_events": [],
+  "clearance_violations": []
+}

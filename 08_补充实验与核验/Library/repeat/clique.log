@@ -1,0 +1,1 @@
+{'priced': 77, 'conflicts': 1708, 'minima_sum': 18570000000, 'debit': 790000000, 'scale': 10000000, 'lower': 1778} {'priced': 78, 'conflicts': 1736, 'minima_sum': 18590000000, 'debit': 800000000, 'scale': 10000000, 'lower': 1779} 28 7.105427357601002e-15

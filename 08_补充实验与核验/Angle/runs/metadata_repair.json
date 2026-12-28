@@ -1,0 +1,18 @@
+{
+  "cmd": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_\u5f53\u524d\u8bba\u6587\\03_\u5b9e\u9a8c\u4f53\u7cfb\u91cd\u6784\\08_\u8865\u5145\u5b9e\u9a8c\u4e0e\u6838\u9a8c/Angle/complete_metadata.py",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/angle2",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_\u5f53\u524d\u8bba\u6587\\03_\u5b9e\u9a8c\u4f53\u7cfb\u91cd\u6784\\08_\u8865\u5145\u5b9e\u9a8c\u4e0e\u6838\u9a8c/Angle/runs"
+  ],
+  "parts": {
+    "G5": {
+      "geometry_before_after": "3a6f8f99cacfcfc257cf6ad321ab894c7458109397ea5fe0eef8377f83856f71"
+    },
+    "G6": {
+      "geometry_before_after": "e2026e2c141a16f81dce47e289fa2c21b73042e87fc6c84d466f5dbf081c7451"
+    },
+    "G7": {
+      "geometry_before_after": "b31e6d5b99ce5ecf4f7e542c39fca239fbd985b206f7598062849b7cf6f6f8db"
+    }
+  }
+}

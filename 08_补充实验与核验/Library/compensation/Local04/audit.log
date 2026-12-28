@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Warm\warmcheck.py", line 57, in <module>
+    path=Path(sys.argv[1]);print(json.dumps(check(path,path.parent,int(sys.argv[2]),path.name=='partial.json')))
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\Warm\warmcheck.py", line 54, in check
+    assert c['pass_'] and v['min_3d_radius_mm']>=15-1e-7 and v['max_height_change_um']<=450+1e-6
+AssertionError

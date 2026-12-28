@@ -1,0 +1,13 @@
+{
+  "name": "heights",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\Rev\\02_Figures\\code",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "level_exclusion.py"
+  ],
+  "sha256": "ddfac4ea647bf2381fc3089e192c8ef2fb87dd77367daf6892d5b5601fc9499d",
+  "started": "2026-12-28T06:59:46.985636+00:00",
+  "elapsed_s": 1.779,
+  "rc": 0
+}

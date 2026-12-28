@@ -1,0 +1,28 @@
+a126185ffbc610d494368a7a914739bc673230d7	2026-12-04	Complete P0 FullWAVE convergence handoff
+27c5833e9307a1aefb935c9cb7206dac8fc926b3	2026-12-04	Archive rejected P0 0.30 micron measurements
+052a29d91ecc7dc7839335879c2f97ccae3b1897	2026-12-04	Publish verified P0 quarter-micron pair results
+92f77eeb9e20c558b67a6efec610b891dca741df	2026-12-04	Complete matched P0 0.10 micron angle comparisons
+979398f60a6da5b8b04fea06596d9170b6f3eda2	2026-12-04	Record P0 Windows resume and serial fallback
+3058f19175881a7aed837eb64db1bfae3842a79c	2026-12-04	Complete four-angle matched 0.20 um comparisons
+ab8873e1e152afa8fa75609649ab601f6f1457c8	2026-12-04	Archive four native dispatch checks at 0.08 um
+65ad3b32ec84580779891725dd4790263ff047a7	2026-12-04	Record the 90-degree memory-pressure cancellation
+03cc75e263bfa78286486734fc190ef19728835e	2026-12-03	Checkpoint the interrupted and resumed 90-degree native run
+f313fed4a8b0221a382365a78e5274a9038f375f	2026-12-03	Record 45-degree 0.10 um pair and port sensitivity
+a3dd3478ae23a8b8102f57c87e9c3260258e5f90	2026-12-03	Complete four-angle matched 0.12 um comparisons
+c7e8cd9218261cba9e88883ee2d783c45ceb5e0b	2026-12-03	Record 45-degree 0.12 um pair and through-plane sensitivity
+2fc7baafba719075f7896efd1a5a8cfdc399aa43	2026-12-03	Complete four-angle matched 0.15 um comparisons
+86ed823c4ab4e2286ecce54697df1fbe3e24d20c	2026-12-03	Complete four-angle matched 0.18 um comparisons
+14622c1ee6b6985f139130f6bab9d3f7c201052e	2026-12-03	Record 0.08 um resource deferrals and port diagnostics
+bccaa099cc7efdf54139899689cefbad4128dbfd	2026-12-03	Compare 0.10 um crossings and record shared host load
+a538e3f3a7c30bc6d0cc05b752bc5e8108f6ca50	2026-12-03	Record 60-degree native screening at 0.10 um
+86c907f158b0b42dd6afe873d762cdf02c7d1d86	2026-12-03	Compare matched 60 and 75 degree results at 0.12 um
+435fc7d04ca0115a9feb0c71a893f9a3a57dd02c	2026-12-03	Record the native 60-degree 0.12 um pair
+527e7a0805c373a89634869896b18fe45f207130	2026-12-03	Validate coarse FullWAVE concurrency and the 90-degree pair
+e7a74b9a1bbd8838fef0df9b9b11fc6fa3f0665b	2026-12-03	Record matched 45-degree crossing and MPI benchmark baseline
+887c1905fbfb66d4541e6f3b17b8b3d0fe23f74d	2026-12-03	Compare matched crossings at 0.15 um
+ee3ce877deb03da460f5771b126b5b1572d32b2f	2026-12-03	Record the 60-degree 0.15 um native pair
+cf6fc80a3bf2a3fe94b2007a0803988cc4832ebf	2026-12-03	Compare native 60 and 75 degree crossings at 0.18 um
+ebd266cf9b3302d77a99bad2f4717232281c9245	2026-12-03	Record native 60-degree FullWAVE mesh sensitivity
+b7fa0216d8b95d8ffc6835e28d90ce7d706c37dd	2026-12-03	Start matched FullWAVE crossing mesh study
+922eb87d3aa174afe2ff72b4132c88d77dbf3cf3	2026-12-02	Add validated Chapter 2 thesis figures
+59e30412fbfdf730a8437e83feb40879c1111c1c	2026-12-02	Finalize RSoft optical database and 1024-channel research archive

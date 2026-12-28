@@ -1,0 +1,39 @@
+{
+  "registered_utc": "2026-12-28T07:45:46.174669+00:00",
+  "id": "Warm",
+  "source": "ROOT/experiments/zero_crossing_1024/result/routes_l3d.json",
+  "sha256": "be0e5e2557f6112ce7fe34983a1f6de20a672d51d5283d1708d72d6df4ce8aec",
+  "board": "complete 8204 zero layout, all geometry retained until a legal strictly better individual replacement is made",
+  "question": "Separate rescheduling, projected-path choice and freeing return routes in a single matched sweep. Not a reconstruction of historical savings.",
+  "seeds": [
+    20261104,
+    20261116,
+    20261130
+  ],
+  "arms": {
+    "ZF": [
+      0,
+      0
+    ],
+    "ZU": [
+      0,
+      1
+    ],
+    "XYZF": [
+      1,
+      0
+    ],
+    "XYZU": [
+      1,
+      1
+    ]
+  },
+  "factors": [
+    "permit common-tangent alternative in addition to current projection",
+    "permit changes on all 368 same-side returns"
+  ],
+  "budget": "One common shuffled order per seed, two hard DPs per route for all 1024 routes (2048 per arm). Score both the current XY and one generated common-tangent projection. Calculate masked options too and report both offered and eligible calls. No retries, stochastic acceptance or soft prices. Fixed-return and fixed-XY arms mask eligibility. Different legal replacements change later obstacles.",
+  "rules": "P0 DP 20 levels, step .286, cap 33, R>=15, vertical step<=450 um, lex score (transition count, .003*vertical steps+.008*length_mm). Ignore self as in archived DP. No inherited 208 locks.",
+  "primary": "Transition count of a complete and independently legal zero board. With the 8204 start as reference, ZF/ZU are vertical rescheduling with fixed XY. XYZ minus Z estimates incremental XY permission given rescheduling. U minus F estimates freeing returns conditional on XY policy. Do not apportion total historical gain.",
+  "validation": "Independent port, curve and spacing checks. Verify identity of all frozen U routes and preserved projection of every Z-only replacement including collinear subdivisions. Retain all outputs and failed attempts."
+}

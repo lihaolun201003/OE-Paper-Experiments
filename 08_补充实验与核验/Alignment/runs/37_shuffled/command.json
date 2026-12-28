@@ -1,0 +1,30 @@
+{
+  "seed": 37,
+  "arm": "shuffled",
+  "perm_seed": 700037,
+  "utc": "2026-12-28T08:23:08.796483+00:00",
+  "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\alignment1\\37_shuffled",
+  "cmd": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "-u",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Alignment\\run.py",
+    "worker",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\alignment1\\37_shuffled",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\Alignment\\runs\\37_shuffled",
+    "37",
+    "shuffled"
+  ],
+  "backend_sha256": "77e08414e4ccf12d7d7c98ad91e2707b44601f08cf8c4879d34f3727800d414d",
+  "source_sha256": "bfa22435f09ac0e4a1c730de5c83db3eb8f31fb2f6645c6770a4d2c521ccf961",
+  "protocol_sha256": "0c5eb690c7143df53ab8b8fa0399afe5e9d93d8b8dfcad0e9af20906fa821c06",
+  "env": {
+    "PYTHONHASHSEED": "0",
+    "OPENBLAS_NUM_THREADS": "1",
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1"
+  },
+  "rc": 0,
+  "elapsed": 146.17752729996573
+}

@@ -1,0 +1,84 @@
+@TRF-01|真实双侧连接的跨拓扑迁移审计|Transfer to an independent two-sided engineering netlist|双侧 512 路|Two-sided 512|B|补充|2f, S3|cadMap transInputs transReport transCmp transCases transSeeds transArm transCode transTests
+独立工程连接能否沿用同一几何框架？|Can the geometric framework be applied to independent engineering connections?
+从两份 256 路 CAD 提取配对，用可逆端口映射建立双侧模型。|Extract pairs from two 256-route CAD drawings and map ports reversibly to a two-sided layout.
+两接口 R15，原 R8 CAD 仅作拓扑参照|R15 two-interface control with R8 CAD as a topology reference only
+20 高度初排、局部优化、多弧两臂|20-level packing, local optimization and two multi-arc arms
+层栈和重排机制|Stack and rerouting policy
+保持原 512 对关系，统一比较重映射后的 R15 曲线|Preserve all 512 pairs and compare remapped R15 curves
+历史 51201–51205 五个种子，另复核 6 个输出和 7 项测试|Five seeds 51201–51205 plus checks on six outputs and seven tests
+配对一致性、真实交叉、升降、违规|Pair fidelity, crossings, transitions and violations
+配对 512/512。两接口 30,266 次，20 高度保留板 977 次，局部 317 次，两臂 317/316，末板升降 1,784 次。|512/512 pairs match. Counts are 30,266 on two interfaces, 977 on the retained 20-level board, 317 after refinement and 317/316 in the final arms, with 1,784 transitions.
+另一连接拓扑上可生成合法三维走线。|Valid 3D layouts are feasible on a second topology.
+初排五次有三次三维违规。原 CAD 无物理 Z，不作同条件性能对照。|Three of five initial trials have 3D violations. The source CAD lacks physical Z and cannot be ranked as a matched layout.
+@TRF-02|独立 512 连接表的零交叉冷启动|Netlist-only zero-crossing transfer to 512 connections|512 路冷启动|512-route start|D|主文|2f, 5e, S3|cadMap transRule transDiff transV1 transV2 transDriver transCases transCode2 coverage
+不借用历史 512 路几何，能否达到零同层交叉？|Can the transferred netlist be solved without the earlier 512-route geometry?
+只调整连接数和空回折集合的处理，复用冷启动策略。|Adapt board size and empty-return handling while retaining the cold search policy.
+同一迁移映射的历史最优可行板，作为背景|Best archived geometry under the same mapping for context
+从映射后的 512 对连接独立构造|Independent construction from the 512 mapped pairs
+输入拓扑与种子|Netlist and seed
+20 高度、R≥15 mm、单步≤450 µm，沿用主协议|20 levels, R≥15 mm and step ≤450 µm under the primary protocol
+8854、1144、261，最多 35 轮，首次完整即停|8854, 1144 and 261 with up to 35 passes, stop at first complete packing
+几何验收、完整率、交叉、升降|Admission, completion, crossings and transitions
+三个种子均 512/512 且零交叉，升降 1,442/1,441/1,449。原驱动因无同侧回折在搜索前拒绝三次。|All three route 512/512 with zero crossings and 1,442/1,441/1,449 transitions. The original driver rejected empty return sets before search in all three trials.
+同一构造可处理第二套非主板连接。|The construction also handles this distinct netlist.
+双侧重映射，非原 CAD 复刻，未证明其他拓扑或整板光学性能。|This is a two-sided remapping. No claim about original CAD fabrication, other netlists or board optical performance.
+@OPT-01|原生光学运行与证据覆盖审计|Native optical run and evidence coverage audit|数值证据覆盖|Numerical coverage|B|补充|6a, S5|native14 native5 stages5 phase5 rawAngle rawSp rawGpu gpuPlan gpuFail optLedger optState optHash optExcept readback
+哪些求解记录可用于物理推断？|Which solver records support physical inference?
+区分进程、有效场、对照、重复、未启动和数值通过。|Distinguish processes, usable fields, controls, repeats, unstarted jobs and numerical passes.
+原生账本、输入和状态表|Native ledgers, inputs and status tables
+去混淆的分类计数、文件指纹和派生数据回读|Stratified counts, file fingerprints and derived readback
+来源、求解器和科学判据|Source, solver and scientific gate
+按证据层保留原始主键，不跨重叠账本相加|Keep original keys by evidence level without summing overlapping ledgers
+前四阶段 1,130，第五阶段 584，专项角度 604，空间弯 2,583，新版原生 1,123 条|1,130 initial, 584 phase-five, 604 angle, 2,583 spatial and 1,123 later native records
+哈希一致、失败与中断、数值状态|Hash matches, failures, interruptions and numerical status
+54,590 个被列文件全部通过哈希复核。后期 1,091 次原生完成中仅 12 项在限定量上标为收敛。|All 54,590 indexed files match their hashes. Only 12 of 1,091 later completed native processes are marked converged for specific observables.
+计算结束和可用于模型标定需要分开判定。|Completion and qualification for calibration require separate checks.
+哈希一致只验证来源，重复与计划记录不增加独立样本量。|Hashes verify provenance. Repeats and schedules do not increase independent sample size.
+@OPT-02|直波导归一化与接收模式定义|Straight-guide normalization and receiver mode definition|接收口径|Receiver modes|A|主文|6a, S5|optIntro modes modesDb calGates calPower p5Mode p5Power
+不同损耗数值是否使用同一输入功率和接收定义？|Do loss figures share launch power and receiver definitions?
+比较矢量本征模、同偏振标量子空间及等长直参考。|Compare vector eigenstates, a co-polarized scalar subspace and equal-length straight references.
+同长直波导及空白监视器|Matched straight guide and blank monitor
+基模、三标量导模和计算窗口内功率读出|Fundamental, three scalar guided modes and power in the numerical window
+接收投影、参考和网格|Receiver projection, reference and mesh
+1310 nm，7×7 µm，折射率 1.5065/1.5000|1310 nm, 7×7 µm and indices 1.5065/1.5000
+存档本征模及 16 个 7 µm 无损相对归一化对照|Archived eigenmodes and 16 relative lossless controls for the 7 µm guide
+有效折射率、直导附加损耗、功率比|Effective indices, straight excess loss and power ratios
+六支矢量态含两支基模偏振。标量取三支。直导损耗率复现 0.050059 dB/cm，名义设定为 0.05。|Six vector states include two fundamental polarizations. Three modes enter the scalar readout. The simulated slope is 0.050059 dB/cm for a 0.05 setting.
+统一报告基模，并保留三模读出作为接收敏感性。|Report the fundamental and use the three-mode readout for receiver sensitivity.
+复现输入系数不构成材料衰减实测。窗口功率不等于接收功率。|Recovering the input slope is not a material measurement. Window power differs from collected modal power.
+@OPT-03|圆弧辐射、曲率接头与组合弯传输|Arc radiation, curvature junctions and composite-bend transmission|弯曲与失配|Bends and mismatch|B|主文|4b, 6b, S5|planeRad planeMismatch p5B p5C p5D optIntro deviceStatus
+增大半径时，纯辐射能否代表端口到端口附加损耗？|Can pure radiation stand in for end-to-end bend loss when radius changes?
+把弯曲本征辐射、接头投影和连续传播的输出模式分开。|Separate bend eigenmode radiation, junction projection and continuous modal transmission.
+同长度直导与孤立单弧|Matched straight and isolated arc
+变半径、曲率反转和组合弧|Radius variation, curvature reversal and composite arcs
+半径、圆心角和接头顺序|Radius, sweep and junction order
+固定材料、波长和各自参考面|Same material, wavelength and within-test reference planes
+档案半径扫描、单弧六组细化、27 个组合弧对照及 100 个定向接头矩阵|Archived radius sweep, six refined single-arc settings, 27 composite tests and 100 directional junction matrices
+PML 包络、基模及三模附加 dB|PML envelope and fundamental and three-mode excess dB
+R15 直角的辐射数值包络约 7.28×10⁻⁶ dB。含接头的单弧基模 0.031947，三模 0.016494 dB。|An R15 quarter turn has a radiation envelope near 7.28×10⁻⁶ dB. The arc including junctions gives 0.031947 dB fundamental and 0.016494 dB three-mode excess.
+单一辐射系数不足以代表完整器件。|A radiation coefficient alone misses device-level modal effects.
+测量定义和边界不同，不能相减得到精确接头系数。平面弧组多为工程近似。|Different observables and boundaries prevent extracting exact junction costs by subtraction. Planar blocks mostly use proxies.
+@OPT-04|双圆弧升降的高度依赖与半径敏感性|Height dependence and radius sensitivity of elevation S-bends|升降损耗|Transition loss|B|主文|4c, 6c, S5|vert oldS deviceLib scalarCheck scalarRule
+单次升降损耗是否随高度单调增大？|Does transition loss increase monotonically with step height?
+等长直导去嵌整个反向双弧，区分基模与三导模。|De-embed the entire opposing-arc pair against a matched straight for both receivers.
+同长度直参考与 R15 高度扫描|Matched straights and R15 height sweep
+不同高度的双弧及 350 µm 的 R20/R25 标量对照|Various elevation steps and scalar R20/R25 controls at 350 µm
+净高差与半径|Net offset and radius
+固定横截面、入射和端切向，升降器件只计一次|Fixed section, launch and end tangents, count the whole device once
+50–450 µm 每 50 µm 一点，700 µm 仅作历史诊断，附两档半径检查|50–450 µm in 50 µm steps, historical 700 µm diagnostic and two mesh tiers for radius checks
+附加损耗及原网格状态|Excess loss and archived grid status
+R15 基模在 50/100/200/350/450 µm 为 0.05717/0.04173/0.13905/0.08208/0.12983 dB。|R15 fundamental excess at 50/100/200/350/450 µm is 0.05717/0.04173/0.13905/0.08208/0.12983 dB.
+给定模式与模型下存在非单调响应。|The modeled modal response is nonmonotonic.
+450 µm 的 v3 条目未收敛。不同求解器的半径结果单列。|The 450 µm v3 entry is unconverged. Report other solver radius tests separately.
+@OPT-05|隔离交叉的角度响应与跨求解器核查|Angle response and cross-solver checks for isolated crossings|交叉角响应|Angle response|B|主文|6d–e, 7a, S5|angleCurve crossNodes crossFDTD crossDiff angleIntro angleTrials angleFinal
+单次交叉的损耗随锐角如何变化，数值误差多大？|How does single-crossing loss vary with acute angle and solver choice?
+BeamPROP 节点与 FullWAVE 的固定网格、偏移、端口和时长对照。|Compare BeamPROP nodes with FullWAVE controls on mesh, shifts, ports and duration.
+等长直导、统一节点插值|Matched straight and common node interpolation
+改变角度并在重叠角度换求解器|Vary angle and change solver at shared angles
+角度及数值设置|Angle and numerical settings
+同层孤立直线、同一基模及三模定义|Isolated coplanar straights with fixed modal definitions
+每口径 75 个 5°–90° 节点，另核查 604 次尝试和 40°/60°/90° 配对|75 nodes from 5° to 90° per receiver, 604 attempts and paired checks at 40°/60°/90°
+穿越臂附加损耗、网格与求解器差|Through-arm excess loss and mesh/solver differences
+5°/45°/90° 名义基模 0.536018/0.020532/0.010579 dB。0.12 µm FDTD 在三个配对点分别高 3.146/3.530/2.721 mdB。|Nominal values at 5°/45°/90° are 0.536018/0.020532/0.010579 dB. FDTD at 0.12 µm is higher by 3.146/3.530/2.721 mdB at the paired points.
+小角度单次损耗大，数值协议对高角度精细差异重要。|Acute crossings are costly per event. Protocol matters for small high-angle differences.
+三点交叉核查不证明全角度一致，不将混合网格峰当作物理峰。|Three checks do not validate the full curve. Mixed-grid peaks are not evidence of physical resonances.

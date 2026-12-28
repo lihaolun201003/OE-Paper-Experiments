@@ -1,0 +1,11 @@
+64ad2e87641dd8160ef9b24ac520ebca159e862a	2026-11-30	Refine the E2 strategy conclusion and refresh the manifest
+e34a8df477e48c1a97161e40b20fde1458bb8257	2026-11-30	Ignore python caches in the variable-bend-radius experiment
+d74cceec7caf5618870f34e4026b31042b2d183b	2026-11-30	Record the enriched final-scheme validation and refresh the experiment manifest
+5aab9e6d538b79b5906f6823cd157e7fc2eb4e08	2026-11-30	Add 1024-channel variable bend radius and combination-arc experiment
+902d1787141a84fd90bcaeb6251c52f798d1327d	2026-11-30	Normalize archived routing script byte fingerprint
+cdcb6ea077d428365eb70f0ecb6a734a6c690193	2026-11-30	Record local evidence commit and verify final artifact manifest
+5d898a92078276109dedf2968a0340246f892108	2026-11-30	Complete fixed two-layer coverage and replay both circular-arc controls
+c6edf2ead9efaf908679b992e7f94c27b9b79522	2026-11-30	Run and validate real 512-channel 20-height routing experiments
+7d146574c213435b68bccb15a53fcf41578f54dc	2026-11-30	Package the pinned router dependencies for independent reproduction
+aa637d997b5edf89cff45a1d1ca727afb3663c6a	2026-11-30	Import and verify original 512-channel engineering waveguide layout
+e89d40e11ea80505c13c67e293321f0654782eee	2026-11-30	Add two patent novelty review reports

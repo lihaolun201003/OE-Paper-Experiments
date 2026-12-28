@@ -1,0 +1,20 @@
+{
+  "command": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验/FirstPass/packing.py",
+    "--out",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/first",
+    "--zig",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228/cc/ziglang/zig.exe"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project",
+  "start_utc": "2026-12-28T07:42:51.598583+00:00",
+  "source": "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\P0\\cold",
+  "p0_sha256": "797dc3de01af966b1680b764d9c808cae6f202f5a521a7adc11591e87a503c02",
+  "inputs": {
+    "board.in": "5e8760d5fa9f418b4b06aadd8bd0320bcc235cfbfedf81d8efb6df270658c84e",
+    "locks.in": "52e2a8cef15139effd7570b71adbd53fcd6f8554f32843bfe0748220cdc3e311"
+  },
+  "definitions": "068628569742c8787caa406fd1642c07c10b320f05db5207e9d70331b1cda17c",
+  "code": "cb38665cdb7c89599a821eeee77ed0ec4f4cd056a91e1125e2c91a707338f69f",
+  "driver": "b396be3890604067b6eb867fec3a959874b2d19cd1c8a425cc3f37d255567b0c"
+}

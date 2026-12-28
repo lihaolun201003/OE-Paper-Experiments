@@ -1,0 +1,29 @@
+{
+  "id": "LIB-03",
+  "kind": "post hoc necessity check after complete archived-domain inspection, not a prospective search or a new seed",
+  "timestamp": "2026-12-28T09:02:51.947399+00:00",
+  "question": "Is the unique whole route present in F but absent in W required for any 1778-transition selection in F?",
+  "discovery": "All archived domains were inspected. W has 11049 options, F 9427, exactly 9426 shared. The sole difference in F is a route for ID 741. Report this choice of comparison explicitly.",
+  "sets": {
+    "W": "master/wide",
+    "F": "result",
+    "C": "F intersection W, equivalent to F except the sole route missing in W"
+  },
+  "identity": "route ID + SHA-256 of the complete canonical JSON object as in master/solve.py. Also compare route parts. Validate every chosen route and all reference hashes.",
+  "comparison": "C versus F. Same ports, height stack, physical checks, incompatibility rule and transition-count objective. No candidate generation and no new solver budget. W is used for a superset bound only.",
+  "witnesses": {
+    "C": "master/slim",
+    "F": "merge/slim",
+    "selected": "result"
+  },
+  "acceptance": "Recheck both integer certificates. Prove that the intact master/slim input lies in C and attains W lower bound, and merge/slim lies in F and attains F lower bound. Check that exactly one route changes. Match its object to the final choice. Insufficient evidence if any condition fails. Do not infer necessity in continuous space.",
+  "inputs": {
+    "ROOT/experiments/optimize_1024/master/wide/proof.json": "82d123dfb9cce16bd8296d073f7afc551cd7e6c5ceec06a388b9e565dd8cbccf",
+    "ROOT/experiments/optimize_1024/result/proof.json": "ba07754ba90c74519099e794993b133b79b7699eeff2ad7a3fe468f30234cc38",
+    "ROOT/experiments/optimize_1024/master/slim/routes_ramp.json": "76e2c3df813cedc7cfbbe1f23cabdbffc19e5c27f143b7a2bd92f73ff95b5712",
+    "ROOT/experiments/optimize_1024/merge/slim/routes_ramp.json": "07c1020e6a200dcce1725e961cae8d127163f1c1e67f34964a48b1a21205eee1",
+    "ROOT/experiments/optimize_1024/result/routes_ramp.json": "2085cb2507fa1202e3116ccbefea6fbcb6d74416edb3a10d66e3b21960f5d624",
+    "ROOT/experiments/optimize_1024/master/check.py": "052863640d5088202f17def587b0eeb8ed61e07914c0bf01d3f6d23ea03ca86a",
+    "ROOT/experiments/optimize_1024/master/solve.py": "228b3012035753994016d4c142cf369258629e967ce40ac461d2de6551b6e333"
+  }
+}

@@ -1,0 +1,71 @@
+--- P0/raw.py
++++ Transfer/router/raw.py
+@@ -6,7 +6,7 @@
+ import board as b
+ from paths import simple,length,line
+ from tangents import INWARD,tangent
+-CSV=HERE/'input/connectivity_1024.csv'
++CSV=HERE/'input/connectivity_real512_mapped.csv'
+ cfg=json.loads((HERE/'protocol.json').read_text(encoding='utf-8-sig'))
+ def sha(p):
+     return hashlib.sha256(p.read_bytes()).hexdigest()
+@@ -38,7 +38,7 @@
+             # A fresh geometric option for slot 17 and collinear endpoints. Never load an earlier board.
+             r['parts'][0]['primitives']=tangent(r,7.,7.) if rel=='same' else simple(r)
+             data.append(r)
+-    assert len(used)==2048 and len(data)==1024
++    assert len(used)==1024 and len(data)==512
+     return data
+ def prepare(w):
+     w.mkdir(exist_ok=False,parents=True)
+@@ -72,7 +72,7 @@
+                 dx,dy=(v-u for u,v in zip(p['start'],p['end']))
+                 p['direction']=[dx/math.hypot(dx,dy),dy/math.hypot(dx,dy)]
+         result.append(dict(r,parts=parts))
+-    if not partial:assert len(result)==1024
++    if not partial:assert len(result)==512
+     (folder/('partial.json' if partial else 'routes.json')).write_text(json.dumps(dict(schema='inclined_biarc_board_v1',units='mm',routes=result),allow_nan=False,separators=(',',':')),encoding='utf8')
+ def pack(w):
+     for name in ('board.in','locks.in'):
+--- P0/check.py
++++ Transfer/router/check.py
+@@ -18,7 +18,7 @@
+     def lead(u,v,h):return dict(kind='flat',z_mm=h,primitives=[dict(kind='line',p0=u,p1=v)])
+     return dict(route_id=int(t['route_id']),source_side=t['source_side'],target_side=t['target_side'],start_z_mm=z,end_z_mm=y,plane='z'+t['source_row'],source_row=int(t['source_row']),target_row=int(t['target_row']),relation=t['relation'],source_endpoint=s,target_endpoint=d,manual_group='',parts=[lead(p0,p1,z),lead(q0,q1,y)])
+ def check(path,out,h=20,partial=False):
+-    csvpath=HERE/'input/connectivity_1024.csv'
++    csvpath=HERE/'input/connectivity_real512_mapped.csv'
+     expected=json.loads((HERE/'protocol.json').read_text(encoding='utf8'))['sha256']
+     assert hashlib.sha256(csvpath.read_bytes()).hexdigest()==expected
+     src={int(x['route_id']):ref(x) for x in csv.DictReader(csvpath.open(encoding='utf-8-sig'))}
+@@ -38,7 +38,7 @@
+     with (out/'channel_metrics.csv').open('w',encoding='utf-8-sig',newline='') as f:
+         wr=csv.DictWriter(f,fieldnames=list(rows[0]));wr.writeheader();wr.writerows(rows)
+     c=g.clearance(spans)
+-    v=dict(passed=bool(c['pass_'] and len(rs)==1024),complete=len(rs)==1024,routed=len(rs),missing=len(src)-len(rs),missing_ids=sorted(set(src)-used),matched_port_poses=2*len(rs),allowed_levels=h,used_levels_um=sorted(round(x*1000) for x in seen),crossings=0 if c['pass_'] else None,violations=c['violations'],unresolved=c['unresolved'],min_3d_radius_mm=min(x.arc.radius for x in spans if x.arc.center),flat_routes=sum(x['lifts']==0 for x in rows),max_lifts=max(x['lifts'] for x in rows),**{k:sum(x[k] for x in rows) for k in ['length_mm','lifts','total_abs_dz_mm','turnbacks']},**{k:max(x[k] for x in rows) for k in ['max_height_change_um','max_position_error_mm','max_unit_tangent_error']},clearance=c,source_sha256=expected,geometry_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
++    v=dict(passed=bool(c['pass_'] and len(rs)==512),complete=len(rs)==512,routed=len(rs),missing=len(src)-len(rs),missing_ids=sorted(set(src)-used),matched_port_poses=2*len(rs),allowed_levels=h,used_levels_um=sorted(round(x*1000) for x in seen),crossings=0 if c['pass_'] else None,violations=c['violations'],unresolved=c['unresolved'],min_3d_radius_mm=min(x.arc.radius for x in spans if x.arc.center),flat_routes=sum(x['lifts']==0 for x in rows),max_lifts=max(x['lifts'] for x in rows),**{k:sum(x[k] for x in rows) for k in ['length_mm','lifts','total_abs_dz_mm','turnbacks']},**{k:max(x[k] for x in rows) for k in ['max_height_change_um','max_position_error_mm','max_unit_tangent_error']},clearance=c,source_sha256=expected,geometry_sha256=hashlib.sha256(path.read_bytes()).hexdigest())
+     (out/'validation.json').write_text(json.dumps(v,indent=2),encoding='utf8')
+     assert c['pass_'] and v['min_3d_radius_mm']>=15-1e-7 and v['max_height_change_um']<=450+1e-6
+     return v
+--- P0/code/ten_ideas_1024/corridor/bands.cpp
++++ Transfer/router/code/ten_ideas_1024/corridor/bands.cpp
+@@ -49,7 +49,7 @@
+ };
+ vector<Cell> obs;
+ vector<int> bins[310][310];
+-constexpr int N=1024;
++constexpr int N=512;
+ struct Route{
+     int src,lifts,travel;
+     double extra;
+--- P0/code/direct_8204/router.cpp
++++ Transfer/router/code/direct_8204/router.cpp
+@@ -25,7 +25,7 @@
+     for(int i=1;i<=N;i++){initial+=nets[i].start.n;eraseNet(i);}
+     cout<<"baseline lifts "<<initial<<endl;
+     ifstream f("work/locks.in");int m;f>>m;
+-    if(!f||m<=0||m>N)throw runtime_error("locks");
++    if(!f||m<0||m>N)throw runtime_error("locks");
+     for(int t=0;t<m;t++){
+         int id,n;f>>id>>n;Net &r=nets[id];
+         XY xy;xy.s.resize(n);

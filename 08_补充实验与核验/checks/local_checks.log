@@ -1,0 +1,9 @@
+primary crossing reduction 47.6788%, length reduction 4.6919%
+auxiliary crossing reduction 35.9192%, length reduction 3.7994%
+Paired runs, strict cutoffs, channel 128 and CAD transfer checked.
+Grid tests, independent checks, matched replacements and the conditional transfer curve checked.
+V, route 741 12 crossings, 0.191979 dB
+V, route 426 6 crossings, 1.137937 dB
+610 M O2 - O0 in dB, fundamental -0.0434719, three modes 0.0030791, equal power at eta=0.9333981
+610 F O2 - O0 in dB, fundamental -0.0420340, three modes 0.0045472, equal power at eta=0.9017276
+Matched guide powers and both retained fine-grid windows checked.

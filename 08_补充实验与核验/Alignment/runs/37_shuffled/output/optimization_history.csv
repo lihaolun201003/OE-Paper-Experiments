@@ -1,0 +1,4 @@
+﻿stage,iteration,routed_2d,assembled,world_valid,violations,assembly_failures,budget,seconds,failed_route_ids
+pipeline,1,653,1021,1021,0,3,600,8.322,"[161, 207, 486]"
+pipeline,2,653,1021,1021,0,3,1200,5.417,"[163, 438, 878]"
+joint_repair,,,,1022,,,,,

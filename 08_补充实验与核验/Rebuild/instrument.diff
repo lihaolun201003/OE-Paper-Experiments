@@ -1,0 +1,10 @@
+--- archive/router.cpp
++++ replay/router.cpp
+@@ -82,6 +82,7 @@
+         }
+     }
+     if(!missing.empty())return 2;
++    checkpoint(path+"/first_moves.txt"); // observational export before any sweep
+     maxWidth=6;tries=3;
+     int best=100000;double record2=1.e12;
+     for(int pass=-1;pass<rounds;pass++){

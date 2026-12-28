@@ -1,0 +1,3 @@
+{'run': 'H20_s8854', 'heights': 20, 'seed': 8854, 'search_s': 3.6486254000337794, 'returncode': 3221226505, 'passed': False}
+{'run': 'H20_s1144', 'heights': 20, 'seed': 1144, 'search_s': 3.3379806999582797, 'returncode': 3221226505, 'passed': False}
+{'run': 'H20_s261', 'heights': 20, 'seed': 261, 'search_s': 3.373418099945411, 'returncode': 3221226505, 'passed': False}

@@ -1,0 +1,10 @@
+Traceback (most recent call last):
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\P0\check.py", line 46, in <module>
+    path=Path(sys.argv[1]);print(json.dumps(check(path,path.parent,int(sys.argv[2]),path.name=='partial.json')))
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\P0\check.py", line 32, in check
+    stats=profile(r,group,src[rid])
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\P0\code\optimize_1024\master\solve.py", line 104, in profile
+    require(all(route[k]==ref[k] for k in g.IDENTITY),'net identity')
+  File "C:\Users\lihao\Desktop\Graduation Project\OE_Paper\00_当前论文\03_实验体系重构\08_补充实验与核验\P0\code\zero_crossing_1024\certify.py", line 36, in require
+    raise ValueError(msg)
+ValueError: net identity

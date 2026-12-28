@@ -1,0 +1,3 @@
+E1 structural and strict D56 done 30266
+E1 world and sampled clearance done
+E1 512 30266 {'coverage': True, 'structure': True, 'metadata': True, 'radius': True, 'glass': True, 'model': True, 'export_checkpoint_consistency': True, 'strict_D56': True, 'clearance': True, 'independent_events': True, 'exact_xy_bounds': True}

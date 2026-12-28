@@ -1,0 +1,11 @@
+{
+  "input": "c017fad340b78afb408ad9c4f88ecb8065eb4d09aae2b6a3c6a3c761d23a24a5",
+  "manifest": "458bd5822f88c48aeff30d9092a9e652b8db6194454a4d3a1f42718de25e08cc",
+  "script": "11fd8e397d67dac2ba847144b1a5701dd5f76f7564840e73f2c144c430e34df6",
+  "command": [
+    "C:\\Users\\lihao\\AppData\\Local\\Programs\\Python\\Python310\\python.exe",
+    "-B",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\OE_Paper\\00_当前论文\\03_实验体系重构\\08_补充实验与核验\\scripts/pack_741.py"
+  ],
+  "cwd": "C:\\Users\\lihao\\Desktop\\Graduation Project"
+}
