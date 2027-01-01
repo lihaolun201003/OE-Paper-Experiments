@@ -1,0 +1,944 @@
+{"utc": "2026-12-31T08:09:26.916777+00:00", "event": "queue_start", "available_mb": 5545, "active": 0, "jobs": 467, "skip": 0, "workers": 5}
+{"utc": "2026-12-31T08:09:26.929021+00:00", "event": "start", "available_mb": 5544, "active": 0, "task": "shared/c0"}
+{"utc": "2026-12-31T08:09:26.931021+00:00", "event": "start", "available_mb": 5544, "active": 1, "task": "shared/c1"}
+{"utc": "2026-12-31T08:09:26.934025+00:00", "event": "start", "available_mb": 5544, "active": 2, "task": "shared/c2"}
+{"utc": "2026-12-31T08:09:26.935042+00:00", "event": "start", "available_mb": 5543, "active": 3, "task": "shared/c3"}
+{"utc": "2026-12-31T08:09:26.937050+00:00", "event": "start", "available_mb": 5542, "active": 4, "task": "shared/raw"}
+{"utc": "2026-12-31T08:09:28.403697+00:00", "event": "finish", "available_mb": 5109, "active": 4, "task": "shared/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 1.4644296000005852, "reason": ""}
+{"utc": "2026-12-31T08:09:28.404696+00:00", "event": "start", "available_mb": 5109, "active": 4, "task": "shared/symmetric"}
+{"utc": "2026-12-31T08:09:28.842777+00:00", "event": "finish", "available_mb": 5093, "active": 4, "task": "shared/symmetric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.43669020000015735, "reason": ""}
+{"utc": "2026-12-31T08:09:28.844890+00:00", "event": "start", "available_mb": 5093, "active": 4, "task": "8854/random"}
+{"utc": "2026-12-31T08:09:28.936794+00:00", "event": "finish", "available_mb": 5167, "active": 4, "task": "shared/c0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 2.0038256000007095, "reason": ""}
+{"utc": "2026-12-31T08:09:28.937794+00:00", "event": "start", "available_mb": 5167, "active": 4, "task": "8854/greedy"}
+{"utc": "2026-12-31T08:09:29.224791+00:00", "event": "finish", "available_mb": 5137, "active": 4, "task": "8854/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.3771928999994998, "reason": ""}
+{"utc": "2026-12-31T08:09:29.226293+00:00", "event": "start", "available_mb": 5137, "active": 4, "task": "8854/sa"}
+{"utc": "2026-12-31T08:09:29.285376+00:00", "event": "finish", "available_mb": 5227, "active": 4, "task": "shared/c1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 2.352320800000598, "reason": ""}
+{"utc": "2026-12-31T08:09:29.287356+00:00", "event": "start", "available_mb": 5227, "active": 4, "task": "1144/random"}
+{"utc": "2026-12-31T08:09:29.339481+00:00", "event": "finish", "available_mb": 5236, "active": 4, "task": "8854/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.40050630000041565, "reason": ""}
+{"utc": "2026-12-31T08:09:29.341480+00:00", "event": "start", "available_mb": 5236, "active": 4, "task": "1144/greedy"}
+{"utc": "2026-12-31T08:09:29.702897+00:00", "event": "finish", "available_mb": 5191, "active": 4, "task": "1144/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.41395159999956377, "reason": ""}
+{"utc": "2026-12-31T08:09:29.703899+00:00", "event": "start", "available_mb": 5190, "active": 4, "task": "1144/sa"}
+{"utc": "2026-12-31T08:09:29.767117+00:00", "event": "finish", "available_mb": 5191, "active": 4, "task": "1144/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.4245969999992667, "reason": ""}
+{"utc": "2026-12-31T08:09:29.769119+00:00", "event": "start", "available_mb": 5190, "active": 4, "task": "261/random"}
+{"utc": "2026-12-31T08:09:30.148938+00:00", "event": "finish", "available_mb": 5262, "active": 4, "task": "shared/c2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 3.214059300000372, "reason": ""}
+{"utc": "2026-12-31T08:09:30.150934+00:00", "event": "start", "available_mb": 5262, "active": 4, "task": "261/greedy"}
+{"utc": "2026-12-31T08:09:30.189153+00:00", "event": "finish", "available_mb": 5296, "active": 4, "task": "261/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.4178546000002825, "reason": ""}
+{"utc": "2026-12-31T08:09:30.191164+00:00", "event": "start", "available_mb": 5296, "active": 4, "task": "261/sa"}
+{"utc": "2026-12-31T08:09:30.192501+00:00", "event": "finish", "available_mb": 5295, "active": 4, "task": "8854/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.9631790000003093, "reason": ""}
+{"utc": "2026-12-31T08:09:30.194507+00:00", "event": "start", "available_mb": 5292, "active": 4, "task": "11/random"}
+{"utc": "2026-12-31T08:09:30.413801+00:00", "event": "finish", "available_mb": 5335, "active": 4, "task": "shared/c3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 3.4770313999997597, "reason": ""}
+{"utc": "2026-12-31T08:09:30.415802+00:00", "event": "start", "available_mb": 5334, "active": 4, "task": "11/greedy"}
+{"utc": "2026-12-31T08:09:30.556863+00:00", "event": "finish", "available_mb": 5322, "active": 4, "task": "261/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.40411409999978787, "reason": ""}
+{"utc": "2026-12-31T08:09:30.558886+00:00", "event": "start", "available_mb": 5321, "active": 4, "task": "11/sa"}
+{"utc": "2026-12-31T08:09:30.610095+00:00", "event": "finish", "available_mb": 5334, "active": 4, "task": "11/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.41337209999983315, "reason": ""}
+{"utc": "2026-12-31T08:09:30.611095+00:00", "event": "start", "available_mb": 5334, "active": 4, "task": "51/random"}
+{"utc": "2026-12-31T08:09:30.662854+00:00", "event": "finish", "available_mb": 5331, "active": 4, "task": "1144/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.9565973000007943, "reason": ""}
+{"utc": "2026-12-31T08:09:30.663833+00:00", "event": "start", "available_mb": 5335, "active": 4, "task": "51/greedy"}
+{"utc": "2026-12-31T08:09:30.801314+00:00", "event": "finish", "available_mb": 5291, "active": 4, "task": "11/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.3840052999985346, "reason": ""}
+{"utc": "2026-12-31T08:09:30.802314+00:00", "event": "start", "available_mb": 5289, "active": 4, "task": "51/sa"}
+{"utc": "2026-12-31T08:09:31.078969+00:00", "event": "finish", "available_mb": 5287, "active": 4, "task": "51/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.4647575999988476, "reason": ""}
+{"utc": "2026-12-31T08:09:31.079971+00:00", "event": "start", "available_mb": 5286, "active": 4, "task": "104729/random"}
+{"utc": "2026-12-31T08:09:31.132362+00:00", "event": "finish", "available_mb": 5288, "active": 4, "task": "51/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.4662477999991097, "reason": ""}
+{"utc": "2026-12-31T08:09:31.133361+00:00", "event": "start", "available_mb": 5289, "active": 4, "task": "104729/greedy"}
+{"utc": "2026-12-31T08:09:31.170382+00:00", "event": "finish", "available_mb": 5312, "active": 4, "task": "261/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.9778965999994398, "reason": ""}
+{"utc": "2026-12-31T08:09:31.172381+00:00", "event": "start", "available_mb": 5312, "active": 4, "task": "104729/sa"}
+{"utc": "2026-12-31T08:09:31.476506+00:00", "event": "finish", "available_mb": 5260, "active": 4, "task": "104729/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.39372720000028494, "reason": ""}
+{"utc": "2026-12-31T08:09:31.477503+00:00", "event": "start", "available_mb": 5259, "active": 4, "task": "130363/random"}
+{"utc": "2026-12-31T08:09:31.550799+00:00", "event": "finish", "available_mb": 5289, "active": 4, "task": "104729/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.41497489999892423, "reason": ""}
+{"utc": "2026-12-31T08:09:31.551799+00:00", "event": "start", "available_mb": 5289, "active": 4, "task": "130363/greedy"}
+{"utc": "2026-12-31T08:09:31.639597+00:00", "event": "finish", "available_mb": 5292, "active": 4, "task": "11/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 1.0792473000001337, "reason": ""}
+{"utc": "2026-12-31T08:09:31.640599+00:00", "event": "start", "available_mb": 5295, "active": 4, "task": "130363/sa"}
+{"utc": "2026-12-31T08:09:31.816008+00:00", "event": "finish", "available_mb": 5292, "active": 4, "task": "51/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 1.0115381000014168, "reason": ""}
+{"utc": "2026-12-31T08:09:31.817010+00:00", "event": "start", "available_mb": 5292, "active": 4, "task": "155921/random"}
+{"utc": "2026-12-31T08:09:31.867381+00:00", "event": "finish", "available_mb": 5290, "active": 4, "task": "130363/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.38733610000053886, "reason": ""}
+{"utc": "2026-12-31T08:09:31.868402+00:00", "event": "start", "available_mb": 5288, "active": 4, "task": "155921/greedy"}
+{"utc": "2026-12-31T08:09:31.945908+00:00", "event": "finish", "available_mb": 5302, "active": 4, "task": "130363/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.391849400000865, "reason": ""}
+{"utc": "2026-12-31T08:09:31.946907+00:00", "event": "start", "available_mb": 5300, "active": 4, "task": "155921/sa"}
+{"utc": "2026-12-31T08:09:32.155121+00:00", "event": "finish", "available_mb": 5292, "active": 4, "task": "104729/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.9817106999998941, "reason": ""}
+{"utc": "2026-12-31T08:09:32.157121+00:00", "event": "start", "available_mb": 5291, "active": 4, "task": "181081/random"}
+{"utc": "2026-12-31T08:09:32.193122+00:00", "event": "finish", "available_mb": 5314, "active": 4, "task": "155921/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.3737293000012869, "reason": ""}
+{"utc": "2026-12-31T08:09:32.195135+00:00", "event": "start", "available_mb": 5312, "active": 4, "task": "181081/greedy"}
+{"utc": "2026-12-31T08:09:32.253792+00:00", "event": "finish", "available_mb": 5303, "active": 4, "task": "155921/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.3832646000009845, "reason": ""}
+{"utc": "2026-12-31T08:09:32.254791+00:00", "event": "start", "available_mb": 5306, "active": 4, "task": "181081/sa"}
+{"utc": "2026-12-31T08:09:32.578244+00:00", "event": "finish", "available_mb": 5292, "active": 4, "task": "181081/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.41945969999869703, "reason": ""}
+{"utc": "2026-12-31T08:09:32.579237+00:00", "event": "start", "available_mb": 5292, "active": 4, "task": "205019/random"}
+{"utc": "2026-12-31T08:09:32.614614+00:00", "event": "finish", "available_mb": 5307, "active": 4, "task": "181081/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.4184264000014082, "reason": ""}
+{"utc": "2026-12-31T08:09:32.615936+00:00", "event": "start", "available_mb": 5306, "active": 4, "task": "205019/greedy"}
+{"utc": "2026-12-31T08:09:32.657629+00:00", "event": "finish", "available_mb": 5312, "active": 4, "task": "130363/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 1.014782500000365, "reason": ""}
+{"utc": "2026-12-31T08:09:32.658629+00:00", "event": "start", "available_mb": 5312, "active": 4, "task": "205019/sa"}
+{"utc": "2026-12-31T08:09:32.934708+00:00", "event": "finish", "available_mb": 5285, "active": 4, "task": "155921/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.9857295999991038, "reason": ""}
+{"utc": "2026-12-31T08:09:32.935698+00:00", "event": "start", "available_mb": 5284, "active": 4, "task": "frozen"}
+{"utc": "2026-12-31T08:09:32.997960+00:00", "event": "finish", "available_mb": 5286, "active": 4, "task": "205019/random", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.4165045999998256, "reason": ""}
+{"utc": "2026-12-31T08:09:32.998960+00:00", "event": "start", "available_mb": 5286, "active": 4, "task": "8854/Z_C3"}
+{"utc": "2026-12-31T08:09:33.039375+00:00", "event": "finish", "available_mb": 5311, "active": 4, "task": "205019/greedy", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.4212404999998398, "reason": ""}
+{"utc": "2026-12-31T08:09:33.040375+00:00", "event": "start", "available_mb": 5311, "active": 4, "task": "1144/Z_C3"}
+{"utc": "2026-12-31T08:09:33.188692+00:00", "event": "finish", "available_mb": 5316, "active": 4, "task": "181081/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.9317350999990595, "reason": ""}
+{"utc": "2026-12-31T08:09:33.190690+00:00", "event": "start", "available_mb": 5317, "active": 4, "task": "261/Z_C3"}
+{"utc": "2026-12-31T08:09:33.641910+00:00", "event": "finish", "available_mb": 5021, "active": 4, "task": "205019/sa", "attempt": 1, "state": "ok", "rc": 0, "seconds": 0.9810618000010436, "reason": ""}
+{"utc": "2026-12-31T08:09:33.642910+00:00", "event": "start", "available_mb": 5018, "active": 4, "task": "11/Z_C3"}
+{"utc": "2026-12-31T08:09:41.264274+00:00", "event": "finish", "available_mb": 4729, "active": 4, "task": "8854/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.263358000000153, "reason": ""}
+{"utc": "2026-12-31T08:09:41.265274+00:00", "event": "start", "available_mb": 4729, "active": 4, "task": "8854/D3"}
+{"utc": "2026-12-31T08:09:41.837343+00:00", "event": "finish", "available_mb": 4784, "active": 4, "task": "1144/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.795118500000171, "reason": ""}
+{"utc": "2026-12-31T08:09:41.838861+00:00", "event": "start", "available_mb": 4784, "active": 4, "task": "1144/D3"}
+{"utc": "2026-12-31T08:09:42.272379+00:00", "event": "finish", "available_mb": 4868, "active": 4, "task": "261/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.080239099999744, "reason": ""}
+{"utc": "2026-12-31T08:09:42.274377+00:00", "event": "start", "available_mb": 4868, "active": 4, "task": "261/D3"}
+{"utc": "2026-12-31T08:09:42.431458+00:00", "event": "finish", "available_mb": 4962, "active": 4, "task": "11/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.786392899999555, "reason": ""}
+{"utc": "2026-12-31T08:09:42.432460+00:00", "event": "start", "available_mb": 4959, "active": 4, "task": "11/D3"}
+{"utc": "2026-12-31T08:10:06.370314+00:00", "event": "finish", "available_mb": 4696, "active": 4, "task": "frozen", "attempt": 1, "state": "ok", "rc": 0, "seconds": 33.43269499999951, "reason": ""}
+{"utc": "2026-12-31T08:10:06.372336+00:00", "event": "start", "available_mb": 4697, "active": 4, "task": "51/Z_C3"}
+{"utc": "2026-12-31T08:10:08.675043+00:00", "event": "finish", "available_mb": 4737, "active": 4, "task": "8854/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 27.40748429999985, "reason": ""}
+{"utc": "2026-12-31T08:10:08.677042+00:00", "event": "start", "available_mb": 4739, "active": 4, "task": "8854/R1"}
+{"utc": "2026-12-31T08:10:10.068573+00:00", "event": "finish", "available_mb": 4691, "active": 4, "task": "1144/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 28.227922500000204, "reason": ""}
+{"utc": "2026-12-31T08:10:10.069572+00:00", "event": "start", "available_mb": 4691, "active": 4, "task": "1144/R1"}
+{"utc": "2026-12-31T08:10:10.134817+00:00", "event": "finish", "available_mb": 4834, "active": 4, "task": "261/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 27.858671900001355, "reason": ""}
+{"utc": "2026-12-31T08:10:10.136818+00:00", "event": "start", "available_mb": 4834, "active": 4, "task": "261/R1"}
+{"utc": "2026-12-31T08:10:11.913995+00:00", "event": "finish", "available_mb": 4588, "active": 4, "task": "11/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 29.479267299999265, "reason": ""}
+{"utc": "2026-12-31T08:10:11.914995+00:00", "event": "start", "available_mb": 4588, "active": 4, "task": "11/R1"}
+{"utc": "2026-12-31T08:10:14.842604+00:00", "event": "finish", "available_mb": 4548, "active": 4, "task": "51/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.468508899999506, "reason": ""}
+{"utc": "2026-12-31T08:10:14.843603+00:00", "event": "start", "available_mb": 4548, "active": 4, "task": "51/D3"}
+{"utc": "2026-12-31T08:10:43.744714+00:00", "event": "finish", "available_mb": 4693, "active": 4, "task": "51/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 28.8992343000009, "reason": ""}
+{"utc": "2026-12-31T08:10:43.746619+00:00", "event": "start", "available_mb": 4693, "active": 4, "task": "51/R1"}
+{"utc": "2026-12-31T08:11:56.344774+00:00", "event": "finish", "available_mb": 5351, "active": 4, "task": "8854/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 107.66593269999976, "reason": ""}
+{"utc": "2026-12-31T08:11:56.345770+00:00", "event": "start", "available_mb": 5350, "active": 4, "task": "8854/bank2"}
+{"utc": "2026-12-31T08:11:58.561958+00:00", "event": "finish", "available_mb": 5244, "active": 4, "task": "1144/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 108.49045330000081, "reason": ""}
+{"utc": "2026-12-31T08:11:58.563898+00:00", "event": "start", "available_mb": 5244, "active": 4, "task": "1144/bank2"}
+{"utc": "2026-12-31T08:11:59.461437+00:00", "event": "finish", "available_mb": 5258, "active": 4, "task": "261/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 109.32275570000093, "reason": ""}
+{"utc": "2026-12-31T08:11:59.462438+00:00", "event": "start", "available_mb": 5258, "active": 4, "task": "261/bank2"}
+{"utc": "2026-12-31T08:12:01.863628+00:00", "event": "finish", "available_mb": 5179, "active": 4, "task": "8854/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.515517600000749, "reason": ""}
+{"utc": "2026-12-31T08:12:01.864625+00:00", "event": "start", "available_mb": 5179, "active": 4, "task": "8854/R2"}
+{"utc": "2026-12-31T08:12:04.057134+00:00", "event": "finish", "available_mb": 5044, "active": 4, "task": "1144/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.492022300000826, "reason": ""}
+{"utc": "2026-12-31T08:12:04.059212+00:00", "event": "start", "available_mb": 5044, "active": 4, "task": "1144/R2"}
+{"utc": "2026-12-31T08:12:04.980078+00:00", "event": "finish", "available_mb": 5178, "active": 4, "task": "261/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.515514200000325, "reason": ""}
+{"utc": "2026-12-31T08:12:04.982103+00:00", "event": "start", "available_mb": 5180, "active": 4, "task": "261/R2"}
+{"utc": "2026-12-31T08:12:07.457330+00:00", "event": "finish", "available_mb": 4916, "active": 4, "task": "11/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 115.54044430000067, "reason": ""}
+{"utc": "2026-12-31T08:12:07.459329+00:00", "event": "start", "available_mb": 4916, "active": 4, "task": "11/bank2"}
+{"utc": "2026-12-31T08:12:12.809639+00:00", "event": "finish", "available_mb": 4879, "active": 4, "task": "11/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.3485361999992165, "reason": ""}
+{"utc": "2026-12-31T08:12:12.810639+00:00", "event": "start", "available_mb": 4879, "active": 4, "task": "11/R2"}
+{"utc": "2026-12-31T08:12:27.516849+00:00", "event": "finish", "available_mb": 4869, "active": 4, "task": "51/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 103.76870459999918, "reason": ""}
+{"utc": "2026-12-31T08:12:27.518848+00:00", "event": "start", "available_mb": 4869, "active": 4, "task": "51/bank2"}
+{"utc": "2026-12-31T08:12:32.859874+00:00", "event": "finish", "available_mb": 4841, "active": 4, "task": "51/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.339643100000103, "reason": ""}
+{"utc": "2026-12-31T08:12:32.861875+00:00", "event": "start", "available_mb": 4843, "active": 4, "task": "51/R2"}
+{"utc": "2026-12-31T08:15:11.115969+00:00", "event": "finish", "available_mb": 5065, "active": 4, "task": "8854/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 189.24905780000154, "reason": ""}
+{"utc": "2026-12-31T08:15:11.116970+00:00", "event": "start", "available_mb": 5065, "active": 4, "task": "8854/P2"}
+{"utc": "2026-12-31T08:15:13.761422+00:00", "event": "finish", "available_mb": 4867, "active": 4, "task": "261/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 188.7771692999995, "reason": ""}
+{"utc": "2026-12-31T08:15:13.762406+00:00", "event": "start", "available_mb": 4867, "active": 4, "task": "8854/bank3"}
+{"utc": "2026-12-31T08:15:21.110282+00:00", "event": "finish", "available_mb": 4954, "active": 4, "task": "8854/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 7.3456872000006115, "reason": ""}
+{"utc": "2026-12-31T08:15:21.111274+00:00", "event": "start", "available_mb": 4954, "active": 4, "task": "8854/R3"}
+{"utc": "2026-12-31T08:15:22.193560+00:00", "event": "finish", "available_mb": 5169, "active": 4, "task": "1144/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 198.1327283999999, "reason": ""}
+{"utc": "2026-12-31T08:15:22.195553+00:00", "event": "start", "available_mb": 5178, "active": 4, "task": "1144/P2"}
+{"utc": "2026-12-31T08:15:22.225153+00:00", "event": "finish", "available_mb": 5232, "active": 4, "task": "8854/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.10663939999904, "reason": ""}
+{"utc": "2026-12-31T08:15:22.227201+00:00", "event": "start", "available_mb": 5232, "active": 4, "task": "1144/bank3"}
+{"utc": "2026-12-31T08:15:28.851463+00:00", "event": "finish", "available_mb": 4855, "active": 4, "task": "11/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 196.03777460000128, "reason": ""}
+{"utc": "2026-12-31T08:15:28.852470+00:00", "event": "start", "available_mb": 4855, "active": 4, "task": "261/P2"}
+{"utc": "2026-12-31T08:15:29.686039+00:00", "event": "finish", "available_mb": 4931, "active": 4, "task": "1144/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 7.457103999999163, "reason": ""}
+{"utc": "2026-12-31T08:15:29.688061+00:00", "event": "start", "available_mb": 4931, "active": 4, "task": "1144/R3"}
+{"utc": "2026-12-31T08:15:33.765233+00:00", "event": "finish", "available_mb": 4868, "active": 4, "task": "1144/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.568163599999025, "reason": ""}
+{"utc": "2026-12-31T08:15:33.766233+00:00", "event": "start", "available_mb": 4868, "active": 4, "task": "261/bank3"}
+{"utc": "2026-12-31T08:15:36.721039+00:00", "event": "finish", "available_mb": 4802, "active": 4, "task": "51/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 183.8570464000004, "reason": ""}
+{"utc": "2026-12-31T08:15:36.722034+00:00", "event": "start", "available_mb": 4802, "active": 4, "task": "11/P2"}
+{"utc": "2026-12-31T08:15:39.991138+00:00", "event": "finish", "available_mb": 4758, "active": 4, "task": "261/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.13693179999973, "reason": ""}
+{"utc": "2026-12-31T08:15:39.993146+00:00", "event": "start", "available_mb": 4757, "active": 4, "task": "11/bank3"}
+{"utc": "2026-12-31T08:15:41.366027+00:00", "event": "finish", "available_mb": 4794, "active": 4, "task": "261/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 7.5971009000004415, "reason": ""}
+{"utc": "2026-12-31T08:15:41.367056+00:00", "event": "start", "available_mb": 4794, "active": 4, "task": "261/R3"}
+{"utc": "2026-12-31T08:15:47.360659+00:00", "event": "finish", "available_mb": 4599, "active": 4, "task": "11/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 7.365851099999418, "reason": ""}
+{"utc": "2026-12-31T08:15:47.362660+00:00", "event": "start", "available_mb": 4599, "active": 4, "task": "11/R3"}
+{"utc": "2026-12-31T08:15:48.058558+00:00", "event": "finish", "available_mb": 4739, "active": 4, "task": "11/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.333583399999043, "reason": ""}
+{"utc": "2026-12-31T08:15:48.059559+00:00", "event": "start", "available_mb": 4741, "active": 4, "task": "51/P2"}
+{"utc": "2026-12-31T08:15:58.950192+00:00", "event": "finish", "available_mb": 4633, "active": 4, "task": "51/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.888635199999044, "reason": ""}
+{"utc": "2026-12-31T08:15:58.952199+00:00", "event": "start", "available_mb": 4634, "active": 4, "task": "51/bank3"}
+{"utc": "2026-12-31T08:16:06.301090+00:00", "event": "finish", "available_mb": 4583, "active": 4, "task": "51/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 7.346684699999969, "reason": ""}
+{"utc": "2026-12-31T08:16:06.301998+00:00", "event": "start", "available_mb": 4583, "active": 4, "task": "51/R3"}
+{"utc": "2026-12-31T08:19:53.602062+00:00", "event": "finish", "available_mb": 3916, "active": 4, "task": "8854/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 272.487436899999, "reason": ""}
+{"utc": "2026-12-31T08:19:53.604061+00:00", "event": "start", "available_mb": 3915, "active": 4, "task": "8854/P3"}
+{"utc": "2026-12-31T08:19:59.528368+00:00", "event": "finish", "available_mb": 3968, "active": 4, "task": "261/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 258.15931699999965, "reason": ""}
+{"utc": "2026-12-31T08:19:59.530368+00:00", "event": "start", "available_mb": 3968, "active": 4, "task": "261/P3"}
+{"utc": "2026-12-31T08:20:13.408805+00:00", "event": "finish", "available_mb": 3940, "active": 4, "task": "1144/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 283.7189940999997, "reason": ""}
+{"utc": "2026-12-31T08:20:13.410922+00:00", "event": "start", "available_mb": 3938, "active": 4, "task": "1144/P3"}
+{"utc": "2026-12-31T08:20:13.479804+00:00", "event": "finish", "available_mb": 4017, "active": 4, "task": "8854/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 19.872915100000682, "reason": ""}
+{"utc": "2026-12-31T08:20:13.481343+00:00", "event": "start", "available_mb": 4017, "active": 4, "task": "8854/library"}
+{"utc": "2026-12-31T08:20:19.237439+00:00", "event": "finish", "available_mb": 3952, "active": 4, "task": "261/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 19.70499259999997, "reason": ""}
+{"utc": "2026-12-31T08:20:19.239437+00:00", "event": "start", "available_mb": 3952, "active": 4, "task": "261/library"}
+{"utc": "2026-12-31T08:20:29.711386+00:00", "event": "finish", "available_mb": 3637, "active": 4, "task": "11/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 282.34626729999945, "reason": ""}
+{"utc": "2026-12-31T08:20:29.713386+00:00", "event": "start", "available_mb": 3637, "active": 4, "task": "11/P3"}
+{"utc": "2026-12-31T08:20:33.324843+00:00", "event": "finish", "available_mb": 3772, "active": 4, "task": "1144/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 19.91146049999952, "reason": ""}
+{"utc": "2026-12-31T08:20:33.327187+00:00", "event": "start", "available_mb": 3772, "active": 4, "task": "104729/Z_C3"}
+{"utc": "2026-12-31T08:20:36.589838+00:00", "event": "finish", "available_mb": 3695, "active": 4, "task": "51/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 270.2833843999997, "reason": ""}
+{"utc": "2026-12-31T08:20:36.591443+00:00", "event": "start", "available_mb": 3695, "active": 4, "task": "51/P3"}
+{"utc": "2026-12-31T08:20:44.715354+00:00", "event": "finish", "available_mb": 3482, "active": 4, "task": "104729/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.386128999998618, "reason": ""}
+{"utc": "2026-12-31T08:20:44.717354+00:00", "event": "start", "available_mb": 3482, "active": 4, "task": "104729/D3"}
+{"utc": "2026-12-31T08:20:49.944285+00:00", "event": "finish", "available_mb": 3643, "active": 4, "task": "11/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 20.22781229999964, "reason": ""}
+{"utc": "2026-12-31T08:20:49.946330+00:00", "event": "start", "available_mb": 3643, "active": 4, "task": "130363/Z_C3"}
+{"utc": "2026-12-31T08:20:56.466450+00:00", "event": "finish", "available_mb": 3686, "active": 4, "task": "51/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 19.872031999999308, "reason": ""}
+{"utc": "2026-12-31T08:20:56.468173+00:00", "event": "start", "available_mb": 3685, "active": 4, "task": "155921/Z_C3"}
+{"utc": "2026-12-31T08:21:01.177759+00:00", "event": "finish", "available_mb": 4188, "active": 4, "task": "130363/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.229635300000155, "reason": ""}
+{"utc": "2026-12-31T08:21:01.178758+00:00", "event": "start", "available_mb": 4188, "active": 4, "task": "130363/D3"}
+{"utc": "2026-12-31T08:21:06.066115+00:00", "event": "finish", "available_mb": 4147, "active": 4, "task": "155921/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.596724600000016, "reason": ""}
+{"utc": "2026-12-31T08:21:06.068065+00:00", "event": "start", "available_mb": 4144, "active": 4, "task": "155921/D3"}
+{"utc": "2026-12-31T08:21:17.447518+00:00", "event": "finish", "available_mb": 4170, "active": 4, "task": "104729/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.7286038000002, "reason": ""}
+{"utc": "2026-12-31T08:21:17.449518+00:00", "event": "start", "available_mb": 4163, "active": 4, "task": "104729/R1"}
+{"utc": "2026-12-31T08:21:28.690257+00:00", "event": "finish", "available_mb": 4540, "active": 4, "task": "8854/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 75.20732759999919, "reason": ""}
+{"utc": "2026-12-31T08:21:28.692266+00:00", "event": "start", "available_mb": 4540, "active": 4, "task": "8854/fresh"}
+{"utc": "2026-12-31T08:21:32.605679+00:00", "event": "finish", "available_mb": 4407, "active": 4, "task": "130363/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.42391459999999, "reason": ""}
+{"utc": "2026-12-31T08:21:32.606685+00:00", "event": "start", "available_mb": 4404, "active": 4, "task": "130363/R1"}
+{"utc": "2026-12-31T08:21:36.009346+00:00", "event": "finish", "available_mb": 4817, "active": 4, "task": "261/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 76.76722299999892, "reason": ""}
+{"utc": "2026-12-31T08:21:36.011136+00:00", "event": "start", "available_mb": 4816, "active": 4, "task": "1144/library"}
+{"utc": "2026-12-31T08:21:36.773488+00:00", "event": "finish", "available_mb": 4957, "active": 4, "task": "155921/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.703381499999523, "reason": ""}
+{"utc": "2026-12-31T08:21:36.774544+00:00", "event": "start", "available_mb": 4957, "active": 4, "task": "155921/R1"}
+{"utc": "2026-12-31T08:21:51.314055+00:00", "event": "finish", "available_mb": 4512, "active": 4, "task": "8854/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 22.619645000000673, "reason": ""}
+{"utc": "2026-12-31T08:21:51.315070+00:00", "event": "start", "available_mb": 4512, "active": 4, "task": "261/fresh"}
+{"utc": "2026-12-31T08:22:21.532665+00:00", "event": "finish", "available_mb": 4629, "active": 4, "task": "261/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.216024699999252, "reason": ""}
+{"utc": "2026-12-31T08:22:21.534660+00:00", "event": "start", "available_mb": 4629, "active": 4, "task": "11/library"}
+{"utc": "2026-12-31T08:22:43.952328+00:00", "event": "finish", "available_mb": 4605, "active": 4, "task": "1144/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 67.93887050000012, "reason": ""}
+{"utc": "2026-12-31T08:22:43.953321+00:00", "event": "start", "available_mb": 4605, "active": 4, "task": "1144/fresh"}
+{"utc": "2026-12-31T08:23:09.010730+00:00", "event": "finish", "available_mb": 4708, "active": 4, "task": "104729/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 111.5596858000008, "reason": ""}
+{"utc": "2026-12-31T08:23:09.012731+00:00", "event": "start", "available_mb": 4711, "active": 4, "task": "104729/bank2"}
+{"utc": "2026-12-31T08:23:09.015841+00:00", "event": "finish", "available_mb": 4711, "active": 4, "task": "1144/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 25.049282800000583, "reason": ""}
+{"utc": "2026-12-31T08:23:09.016730+00:00", "event": "start", "available_mb": 4710, "active": 4, "task": "51/library"}
+{"utc": "2026-12-31T08:23:14.935841+00:00", "event": "finish", "available_mb": 4067, "active": 4, "task": "104729/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.921420399999988, "reason": ""}
+{"utc": "2026-12-31T08:23:14.937840+00:00", "event": "start", "available_mb": 4067, "active": 4, "task": "104729/R2"}
+{"utc": "2026-12-31T08:23:32.113611+00:00", "event": "finish", "available_mb": 4276, "active": 4, "task": "155921/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 115.33707139999933, "reason": ""}
+{"utc": "2026-12-31T08:23:32.115627+00:00", "event": "start", "available_mb": 4295, "active": 4, "task": "155921/bank2"}
+{"utc": "2026-12-31T08:23:32.368189+00:00", "event": "finish", "available_mb": 4421, "active": 4, "task": "130363/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 119.75994919999903, "reason": ""}
+{"utc": "2026-12-31T08:23:32.370331+00:00", "event": "start", "available_mb": 4421, "active": 4, "task": "130363/bank2"}
+{"utc": "2026-12-31T08:23:33.008727+00:00", "event": "finish", "available_mb": 4748, "active": 4, "task": "11/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 71.47256460000062, "reason": ""}
+{"utc": "2026-12-31T08:23:33.010729+00:00", "event": "start", "available_mb": 4740, "active": 4, "task": "11/fresh"}
+{"utc": "2026-12-31T08:23:37.844652+00:00", "event": "finish", "available_mb": 4416, "active": 4, "task": "155921/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.727252399999998, "reason": ""}
+{"utc": "2026-12-31T08:23:37.845647+00:00", "event": "start", "available_mb": 4416, "active": 4, "task": "155921/R2"}
+{"utc": "2026-12-31T08:23:38.073803+00:00", "event": "finish", "available_mb": 4551, "active": 4, "task": "130363/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.702227799998582, "reason": ""}
+{"utc": "2026-12-31T08:23:38.075794+00:00", "event": "start", "available_mb": 4555, "active": 4, "task": "130363/R2"}
+{"utc": "2026-12-31T08:23:58.681135+00:00", "event": "finish", "available_mb": 4397, "active": 4, "task": "11/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 25.668671200000972, "reason": ""}
+{"utc": "2026-12-31T08:23:58.682135+00:00", "event": "start", "available_mb": 4397, "active": 4, "task": "181081/Z_C3"}
+{"utc": "2026-12-31T08:24:08.153221+00:00", "event": "finish", "available_mb": 4362, "active": 4, "task": "181081/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.468842500000392, "reason": ""}
+{"utc": "2026-12-31T08:24:08.155217+00:00", "event": "start", "available_mb": 4362, "active": 4, "task": "181081/D3"}
+{"utc": "2026-12-31T08:24:22.916353+00:00", "event": "finish", "available_mb": 4775, "active": 4, "task": "51/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 73.89738610000131, "reason": ""}
+{"utc": "2026-12-31T08:24:22.917350+00:00", "event": "start", "available_mb": 4775, "active": 4, "task": "51/fresh"}
+{"utc": "2026-12-31T08:24:38.847648+00:00", "event": "finish", "available_mb": 4603, "active": 4, "task": "181081/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.6910826000003, "reason": ""}
+{"utc": "2026-12-31T08:24:38.849648+00:00", "event": "start", "available_mb": 4603, "active": 4, "task": "181081/R1"}
+{"utc": "2026-12-31T08:24:44.525064+00:00", "event": "finish", "available_mb": 4755, "active": 4, "task": "51/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 21.605260199999975, "reason": ""}
+{"utc": "2026-12-31T08:24:44.525976+00:00", "event": "start", "available_mb": 4755, "active": 4, "task": "205019/Z_C3"}
+{"utc": "2026-12-31T08:24:53.484624+00:00", "event": "finish", "available_mb": 4734, "active": 4, "task": "205019/Z_C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.95611420000023, "reason": ""}
+{"utc": "2026-12-31T08:24:53.485616+00:00", "event": "start", "available_mb": 4739, "active": 4, "task": "205019/D3"}
+{"utc": "2026-12-31T08:25:21.996157+00:00", "event": "finish", "available_mb": 4771, "active": 4, "task": "205019/D3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 28.508453200000076, "reason": ""}
+{"utc": "2026-12-31T08:25:21.997151+00:00", "event": "start", "available_mb": 4771, "active": 4, "task": "205019/R1"}
+{"utc": "2026-12-31T08:26:32.523792+00:00", "event": "finish", "available_mb": 4116, "active": 4, "task": "181081/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 113.67241279999871, "reason": ""}
+{"utc": "2026-12-31T08:26:32.525771+00:00", "event": "start", "available_mb": 4116, "active": 4, "task": "181081/bank2"}
+{"utc": "2026-12-31T08:26:36.791881+00:00", "event": "finish", "available_mb": 4398, "active": 4, "task": "104729/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 201.85167360000014, "reason": ""}
+{"utc": "2026-12-31T08:26:36.792882+00:00", "event": "start", "available_mb": 4398, "active": 4, "task": "104729/P2"}
+{"utc": "2026-12-31T08:26:38.709661+00:00", "event": "finish", "available_mb": 4400, "active": 4, "task": "181081/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 6.171301599999424, "reason": ""}
+{"utc": "2026-12-31T08:26:38.711660+00:00", "event": "start", "available_mb": 4400, "active": 4, "task": "104729/bank3"}
+{"utc": "2026-12-31T08:26:47.151118+00:00", "event": "finish", "available_mb": 3991, "active": 4, "task": "104729/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.43741079999927, "reason": ""}
+{"utc": "2026-12-31T08:26:47.154133+00:00", "event": "start", "available_mb": 3991, "active": 4, "task": "104729/R3"}
+{"utc": "2026-12-31T08:26:49.654468+00:00", "event": "finish", "available_mb": 4081, "active": 4, "task": "104729/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.858151500000531, "reason": ""}
+{"utc": "2026-12-31T08:26:49.656468+00:00", "event": "start", "available_mb": 4080, "active": 4, "task": "181081/R2"}
+{"utc": "2026-12-31T08:26:58.144613+00:00", "event": "finish", "available_mb": 4193, "active": 4, "task": "155921/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 200.29575589999877, "reason": ""}
+{"utc": "2026-12-31T08:26:58.145614+00:00", "event": "start", "available_mb": 4193, "active": 4, "task": "155921/P2"}
+{"utc": "2026-12-31T08:27:11.103899+00:00", "event": "finish", "available_mb": 4248, "active": 4, "task": "155921/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.955174900000202, "reason": ""}
+{"utc": "2026-12-31T08:27:11.104899+00:00", "event": "start", "available_mb": 4248, "active": 4, "task": "155921/bank3"}
+{"utc": "2026-12-31T08:27:12.029492+00:00", "event": "finish", "available_mb": 4277, "active": 4, "task": "130363/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 213.95112489999883, "reason": ""}
+{"utc": "2026-12-31T08:27:12.031007+00:00", "event": "start", "available_mb": 4276, "active": 4, "task": "130363/P2"}
+{"utc": "2026-12-31T08:27:19.548730+00:00", "event": "finish", "available_mb": 4318, "active": 4, "task": "155921/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.441136299999926, "reason": ""}
+{"utc": "2026-12-31T08:27:19.549729+00:00", "event": "start", "available_mb": 4318, "active": 4, "task": "130363/bank3"}
+{"utc": "2026-12-31T08:27:23.687890+00:00", "event": "finish", "available_mb": 4355, "active": 4, "task": "205019/R1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 121.68724010000005, "reason": ""}
+{"utc": "2026-12-31T08:27:23.689796+00:00", "event": "start", "available_mb": 4351, "active": 4, "task": "155921/R3"}
+{"utc": "2026-12-31T08:27:24.698234+00:00", "event": "finish", "available_mb": 4511, "active": 4, "task": "130363/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.66512000000148, "reason": ""}
+{"utc": "2026-12-31T08:27:24.700234+00:00", "event": "start", "available_mb": 4510, "active": 4, "task": "205019/bank2"}
+{"utc": "2026-12-31T08:27:27.625748+00:00", "event": "finish", "available_mb": 4373, "active": 4, "task": "130363/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.074033000000782, "reason": ""}
+{"utc": "2026-12-31T08:27:27.626748+00:00", "event": "start", "available_mb": 4373, "active": 4, "task": "130363/R3"}
+{"utc": "2026-12-31T08:27:30.516961+00:00", "event": "finish", "available_mb": 4222, "active": 4, "task": "205019/bank2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 5.814872600001763, "reason": ""}
+{"utc": "2026-12-31T08:27:30.517927+00:00", "event": "start", "available_mb": 4222, "active": 4, "task": "205019/R2"}
+{"utc": "2026-12-31T08:30:22.260975+00:00", "event": "finish", "available_mb": 4091, "active": 4, "task": "181081/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 212.60156789999928, "reason": ""}
+{"utc": "2026-12-31T08:30:22.261965+00:00", "event": "start", "available_mb": 4091, "active": 4, "task": "181081/P2"}
+{"utc": "2026-12-31T08:30:34.229817+00:00", "event": "finish", "available_mb": 4099, "active": 4, "task": "181081/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.965423099998588, "reason": ""}
+{"utc": "2026-12-31T08:30:34.231819+00:00", "event": "start", "available_mb": 4099, "active": 4, "task": "181081/bank3"}
+{"utc": "2026-12-31T08:30:42.361484+00:00", "event": "finish", "available_mb": 4085, "active": 4, "task": "181081/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.127577499999461, "reason": ""}
+{"utc": "2026-12-31T08:30:42.362488+00:00", "event": "start", "available_mb": 4085, "active": 4, "task": "181081/R3"}
+{"utc": "2026-12-31T08:31:09.193461+00:00", "event": "finish", "available_mb": 3732, "active": 4, "task": "205019/R2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 218.67314199999964, "reason": ""}
+{"utc": "2026-12-31T08:31:09.195463+00:00", "event": "start", "available_mb": 3733, "active": 4, "task": "205019/P2"}
+{"utc": "2026-12-31T08:31:21.833017+00:00", "event": "finish", "available_mb": 3929, "active": 4, "task": "205019/P2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.634202799999912, "reason": ""}
+{"utc": "2026-12-31T08:31:21.833925+00:00", "event": "start", "available_mb": 3929, "active": 4, "task": "205019/bank3"}
+{"utc": "2026-12-31T08:31:29.972611+00:00", "event": "finish", "available_mb": 3940, "active": 4, "task": "205019/bank3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.135304100000212, "reason": ""}
+{"utc": "2026-12-31T08:31:29.973611+00:00", "event": "start", "available_mb": 3940, "active": 4, "task": "205019/R3"}
+{"utc": "2026-12-31T08:31:46.095077+00:00", "event": "finish", "available_mb": 3957, "active": 4, "task": "104729/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 298.93809879999935, "reason": ""}
+{"utc": "2026-12-31T08:31:46.096077+00:00", "event": "start", "available_mb": 3957, "active": 4, "task": "104729/P3"}
+{"utc": "2026-12-31T08:32:04.801202+00:00", "event": "finish", "available_mb": 3971, "active": 4, "task": "104729/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 18.70188810000036, "reason": ""}
+{"utc": "2026-12-31T08:32:04.803201+00:00", "event": "start", "available_mb": 3971, "active": 4, "task": "104729/library"}
+{"utc": "2026-12-31T08:32:15.886547+00:00", "event": "finish", "available_mb": 3805, "active": 4, "task": "155921/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 292.1925174000007, "reason": ""}
+{"utc": "2026-12-31T08:32:15.888548+00:00", "event": "start", "available_mb": 3805, "active": 4, "task": "155921/P3"}
+{"utc": "2026-12-31T08:32:35.958463+00:00", "event": "finish", "available_mb": 3506, "active": 4, "task": "155921/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 20.066555999999764, "reason": ""}
+{"utc": "2026-12-31T08:32:35.960463+00:00", "event": "start", "available_mb": 3507, "active": 4, "task": "155921/library"}
+{"utc": "2026-12-31T08:32:43.000006+00:00", "event": "finish", "available_mb": 3407, "active": 4, "task": "130363/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 315.3698053999997, "reason": ""}
+{"utc": "2026-12-31T08:32:43.002006+00:00", "event": "start", "available_mb": 3407, "active": 4, "task": "130363/P3"}
+{"utc": "2026-12-31T08:33:04.478529+00:00", "event": "finish", "available_mb": 3251, "active": 4, "task": "130363/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 21.472993600000336, "reason": ""}
+{"utc": "2026-12-31T08:33:04.480529+00:00", "event": "start", "available_mb": 3251, "active": 4, "task": "8854/raw"}
+{"utc": "2026-12-31T08:33:12.488289+00:00", "event": "finish", "available_mb": 3277, "active": 4, "task": "8854/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.005377499999668, "reason": ""}
+{"utc": "2026-12-31T08:33:12.490288+00:00", "event": "start", "available_mb": 3277, "active": 4, "task": "8854/B0"}
+{"utc": "2026-12-31T08:33:27.324960+00:00", "event": "finish", "available_mb": 3248, "active": 4, "task": "8854/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.829611600000135, "reason": ""}
+{"utc": "2026-12-31T08:33:27.326960+00:00", "event": "start", "available_mb": 3252, "active": 4, "task": "8854/B3"}
+{"utc": "2026-12-31T08:33:29.782771+00:00", "event": "finish", "available_mb": 3706, "active": 4, "task": "104729/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 84.9775411999999, "reason": ""}
+{"utc": "2026-12-31T08:33:29.783772+00:00", "event": "start", "available_mb": 3705, "active": 4, "task": "104729/fresh"}
+{"utc": "2026-12-31T08:33:40.694868+00:00", "event": "finish", "available_mb": 3510, "active": 4, "task": "8854/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.364967800000159, "reason": ""}
+{"utc": "2026-12-31T08:33:40.695868+00:00", "event": "start", "available_mb": 3510, "active": 4, "task": "8854/Z_B3"}
+{"utc": "2026-12-31T08:33:52.751263+00:00", "event": "finish", "available_mb": 3499, "active": 4, "task": "8854/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.052089299999352, "reason": ""}
+{"utc": "2026-12-31T08:33:52.754263+00:00", "event": "start", "available_mb": 3499, "active": 4, "task": "8854/C3"}
+{"utc": "2026-12-31T08:33:59.913707+00:00", "event": "finish", "available_mb": 3580, "active": 4, "task": "104729/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.126836499999627, "reason": ""}
+{"utc": "2026-12-31T08:33:59.916707+00:00", "event": "start", "available_mb": 3579, "active": 4, "task": "130363/library"}
+{"utc": "2026-12-31T08:34:05.656945+00:00", "event": "finish", "available_mb": 3812, "active": 4, "task": "155921/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 89.69382589999987, "reason": ""}
+{"utc": "2026-12-31T08:34:05.658946+00:00", "event": "start", "available_mb": 3812, "active": 4, "task": "155921/fresh"}
+{"utc": "2026-12-31T08:34:11.012342+00:00", "event": "finish", "available_mb": 3744, "active": 4, "task": "8854/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 18.25471440000001, "reason": ""}
+{"utc": "2026-12-31T08:34:11.013989+00:00", "event": "start", "available_mb": 3744, "active": 4, "task": "8854/D0"}
+{"utc": "2026-12-31T08:34:36.631236+00:00", "event": "finish", "available_mb": 3349, "active": 4, "task": "8854/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 25.612576400000762, "reason": ""}
+{"utc": "2026-12-31T08:34:36.632446+00:00", "event": "start", "available_mb": 3349, "active": 4, "task": "8854/D1"}
+{"utc": "2026-12-31T08:34:37.017376+00:00", "event": "finish", "available_mb": 3495, "active": 4, "task": "155921/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.35513180000089, "reason": ""}
+{"utc": "2026-12-31T08:34:37.019376+00:00", "event": "start", "available_mb": 3495, "active": 4, "task": "8854/D2"}
+{"utc": "2026-12-31T08:34:59.365271+00:00", "event": "finish", "available_mb": 3415, "active": 4, "task": "8854/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 22.34293439999965, "reason": ""}
+{"utc": "2026-12-31T08:34:59.367272+00:00", "event": "start", "available_mb": 3415, "active": 4, "task": "1144/raw"}
+{"utc": "2026-12-31T08:35:07.419490+00:00", "event": "finish", "available_mb": 3379, "active": 4, "task": "1144/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.04744440000104, "reason": ""}
+{"utc": "2026-12-31T08:35:07.420490+00:00", "event": "start", "available_mb": 3379, "active": 4, "task": "1144/B0"}
+{"utc": "2026-12-31T08:35:20.147756+00:00", "event": "finish", "available_mb": 3769, "active": 4, "task": "8854/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 43.5116352999994, "reason": ""}
+{"utc": "2026-12-31T08:35:20.150756+00:00", "event": "start", "available_mb": 3769, "active": 4, "task": "1144/B3"}
+{"utc": "2026-12-31T08:35:23.465648+00:00", "event": "finish", "available_mb": 3809, "active": 4, "task": "1144/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.04262209999979, "reason": ""}
+{"utc": "2026-12-31T08:35:23.467648+00:00", "event": "start", "available_mb": 3811, "active": 4, "task": "1144/Z_B3"}
+{"utc": "2026-12-31T08:35:27.101028+00:00", "event": "finish", "available_mb": 4231, "active": 4, "task": "130363/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 87.18219449999924, "reason": ""}
+{"utc": "2026-12-31T08:35:27.103028+00:00", "event": "start", "available_mb": 4231, "active": 4, "task": "130363/fresh"}
+{"utc": "2026-12-31T08:35:34.203517+00:00", "event": "finish", "available_mb": 3990, "active": 4, "task": "1144/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.050035199999911, "reason": ""}
+{"utc": "2026-12-31T08:35:34.205516+00:00", "event": "start", "available_mb": 3990, "active": 4, "task": "1144/C3"}
+{"utc": "2026-12-31T08:35:34.889186+00:00", "event": "finish", "available_mb": 3971, "active": 4, "task": "1144/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.418496400001459, "reason": ""}
+{"utc": "2026-12-31T08:35:34.890697+00:00", "event": "start", "available_mb": 3971, "active": 4, "task": "1144/D0"}
+{"utc": "2026-12-31T08:35:50.073827+00:00", "event": "finish", "available_mb": 3717, "active": 4, "task": "1144/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.865967300000193, "reason": ""}
+{"utc": "2026-12-31T08:35:50.075827+00:00", "event": "start", "available_mb": 3717, "active": 4, "task": "1144/D1"}
+{"utc": "2026-12-31T08:35:53.189386+00:00", "event": "finish", "available_mb": 3875, "active": 4, "task": "130363/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.083671300000788, "reason": ""}
+{"utc": "2026-12-31T08:35:53.191385+00:00", "event": "start", "available_mb": 3875, "active": 4, "task": "1144/D2"}
+{"utc": "2026-12-31T08:36:00.606378+00:00", "event": "finish", "available_mb": 3869, "active": 4, "task": "1144/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 25.71237910000127, "reason": ""}
+{"utc": "2026-12-31T08:36:00.608377+00:00", "event": "start", "available_mb": 3869, "active": 4, "task": "261/raw"}
+{"utc": "2026-12-31T08:36:08.237421+00:00", "event": "finish", "available_mb": 4045, "active": 4, "task": "261/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 7.625757899999371, "reason": ""}
+{"utc": "2026-12-31T08:36:08.238422+00:00", "event": "start", "available_mb": 4045, "active": 4, "task": "261/B0"}
+{"utc": "2026-12-31T08:36:10.016147+00:00", "event": "finish", "available_mb": 4067, "active": 4, "task": "181081/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 327.65107030000036, "reason": ""}
+{"utc": "2026-12-31T08:36:10.018147+00:00", "event": "start", "available_mb": 4067, "active": 4, "task": "181081/P3"}
+{"utc": "2026-12-31T08:36:14.697531+00:00", "event": "finish", "available_mb": 3999, "active": 4, "task": "1144/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 21.50299670000095, "reason": ""}
+{"utc": "2026-12-31T08:36:14.699530+00:00", "event": "start", "available_mb": 3999, "active": 4, "task": "261/B3"}
+{"utc": "2026-12-31T08:36:22.985142+00:00", "event": "finish", "available_mb": 3903, "active": 4, "task": "261/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.743775400000231, "reason": ""}
+{"utc": "2026-12-31T08:36:22.986142+00:00", "event": "start", "available_mb": 3903, "active": 4, "task": "261/Z_B3"}
+{"utc": "2026-12-31T08:36:28.263775+00:00", "event": "finish", "available_mb": 3976, "active": 4, "task": "261/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.56150659999912, "reason": ""}
+{"utc": "2026-12-31T08:36:28.264774+00:00", "event": "start", "available_mb": 3976, "active": 4, "task": "261/C3"}
+{"utc": "2026-12-31T08:36:30.326836+00:00", "event": "finish", "available_mb": 4208, "active": 4, "task": "181081/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 20.30444119999993, "reason": ""}
+{"utc": "2026-12-31T08:36:30.329834+00:00", "event": "start", "available_mb": 4208, "active": 4, "task": "181081/library"}
+{"utc": "2026-12-31T08:36:33.157105+00:00", "event": "finish", "available_mb": 4017, "active": 4, "task": "1144/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 43.07694139999876, "reason": ""}
+{"utc": "2026-12-31T08:36:33.159106+00:00", "event": "start", "available_mb": 4017, "active": 4, "task": "261/D0"}
+{"utc": "2026-12-31T08:36:33.879896+00:00", "event": "finish", "available_mb": 4060, "active": 4, "task": "261/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.890066200001456, "reason": ""}
+{"utc": "2026-12-31T08:36:33.882894+00:00", "event": "start", "available_mb": 4061, "active": 4, "task": "261/D1"}
+{"utc": "2026-12-31T08:36:45.145503+00:00", "event": "finish", "available_mb": 3704, "active": 4, "task": "261/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.877716099999816, "reason": ""}
+{"utc": "2026-12-31T08:36:45.147507+00:00", "event": "start", "available_mb": 3704, "active": 4, "task": "261/D2"}
+{"utc": "2026-12-31T08:36:59.458704+00:00", "event": "finish", "available_mb": 3984, "active": 4, "task": "261/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.297123700000157, "reason": ""}
+{"utc": "2026-12-31T08:36:59.460711+00:00", "event": "start", "available_mb": 3984, "active": 4, "task": "11/raw"}
+{"utc": "2026-12-31T08:37:02.519286+00:00", "event": "finish", "available_mb": 4144, "active": 4, "task": "205019/R3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 332.5427050999988, "reason": ""}
+{"utc": "2026-12-31T08:37:02.521287+00:00", "event": "start", "available_mb": 4143, "active": 4, "task": "205019/P3"}
+{"utc": "2026-12-31T08:37:06.336835+00:00", "event": "finish", "available_mb": 3859, "active": 4, "task": "261/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 21.185841799999253, "reason": ""}
+{"utc": "2026-12-31T08:37:06.337836+00:00", "event": "start", "available_mb": 3861, "active": 4, "task": "11/B0"}
+{"utc": "2026-12-31T08:37:08.572347+00:00", "event": "finish", "available_mb": 3769, "active": 4, "task": "11/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.108081200000015, "reason": ""}
+{"utc": "2026-12-31T08:37:08.574347+00:00", "event": "start", "available_mb": 3770, "active": 4, "task": "11/B3"}
+{"utc": "2026-12-31T08:37:18.227727+00:00", "event": "finish", "available_mb": 3462, "active": 4, "task": "261/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 44.34203290000005, "reason": ""}
+{"utc": "2026-12-31T08:37:18.230727+00:00", "event": "start", "available_mb": 3467, "active": 4, "task": "11/Z_B3"}
+{"utc": "2026-12-31T08:37:23.291676+00:00", "event": "finish", "available_mb": 3478, "active": 4, "task": "11/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.950580900000205, "reason": ""}
+{"utc": "2026-12-31T08:37:23.294676+00:00", "event": "start", "available_mb": 3478, "active": 4, "task": "11/C3"}
+{"utc": "2026-12-31T08:37:24.214678+00:00", "event": "finish", "available_mb": 3520, "active": 4, "task": "11/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.637210799999593, "reason": ""}
+{"utc": "2026-12-31T08:37:24.216677+00:00", "event": "start", "available_mb": 3519, "active": 4, "task": "11/D0"}
+{"utc": "2026-12-31T08:37:25.544468+00:00", "event": "finish", "available_mb": 3731, "active": 4, "task": "205019/P3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 23.020334699998784, "reason": ""}
+{"utc": "2026-12-31T08:37:25.546468+00:00", "event": "start", "available_mb": 3731, "active": 4, "task": "205019/library"}
+{"utc": "2026-12-31T08:37:30.383769+00:00", "event": "finish", "available_mb": 3504, "active": 4, "task": "11/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.148860899998908, "reason": ""}
+{"utc": "2026-12-31T08:37:30.386770+00:00", "event": "start", "available_mb": 3505, "active": 4, "task": "11/D1"}
+{"utc": "2026-12-31T08:37:40.949271+00:00", "event": "finish", "available_mb": 3304, "active": 4, "task": "11/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.651621499999237, "reason": ""}
+{"utc": "2026-12-31T08:37:40.952271+00:00", "event": "start", "available_mb": 3304, "active": 4, "task": "11/D2"}
+{"utc": "2026-12-31T08:37:53.240108+00:00", "event": "finish", "available_mb": 3021, "active": 4, "task": "11/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 29.01869710000028, "reason": ""}
+{"utc": "2026-12-31T08:37:53.243108+00:00", "event": "start", "available_mb": 3011, "active": 4, "task": "51/raw"}
+{"utc": "2026-12-31T08:37:58.812464+00:00", "event": "finish", "available_mb": 3466, "active": 4, "task": "181081/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 88.48121840000022, "reason": ""}
+{"utc": "2026-12-31T08:37:58.814466+00:00", "event": "start", "available_mb": 3466, "active": 4, "task": "181081/fresh"}
+{"utc": "2026-12-31T08:38:03.321433+00:00", "event": "finish", "available_mb": 3375, "active": 4, "task": "51/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.074498500000118, "reason": ""}
+{"utc": "2026-12-31T08:38:03.324434+00:00", "event": "start", "available_mb": 3366, "active": 4, "task": "51/B0"}
+{"utc": "2026-12-31T08:38:04.939580+00:00", "event": "finish", "available_mb": 3312, "active": 4, "task": "11/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 23.98450000000048, "reason": ""}
+{"utc": "2026-12-31T08:38:04.942580+00:00", "event": "start", "available_mb": 3312, "active": 4, "task": "51/B3"}
+{"utc": "2026-12-31T08:38:18.241446+00:00", "event": "finish", "available_mb": 3355, "active": 4, "task": "11/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 47.851607100001274, "reason": ""}
+{"utc": "2026-12-31T08:38:18.244446+00:00", "event": "start", "available_mb": 3354, "active": 4, "task": "51/Z_B3"}
+{"utc": "2026-12-31T08:38:20.157875+00:00", "event": "finish", "available_mb": 3339, "active": 4, "task": "51/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.830831600000238, "reason": ""}
+{"utc": "2026-12-31T08:38:20.159875+00:00", "event": "start", "available_mb": 3340, "active": 4, "task": "51/C3"}
+{"utc": "2026-12-31T08:38:20.312929+00:00", "event": "finish", "available_mb": 3490, "active": 4, "task": "51/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.366909099999248, "reason": ""}
+{"utc": "2026-12-31T08:38:20.313929+00:00", "event": "start", "available_mb": 3491, "active": 4, "task": "51/D0"}
+{"utc": "2026-12-31T08:38:30.233413+00:00", "event": "finish", "available_mb": 3287, "active": 4, "task": "51/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.984898700000485, "reason": ""}
+{"utc": "2026-12-31T08:38:30.235413+00:00", "event": "start", "available_mb": 3290, "active": 4, "task": "51/D1"}
+{"utc": "2026-12-31T08:38:33.168707+00:00", "event": "finish", "available_mb": 3364, "active": 4, "task": "181081/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 34.34933500000079, "reason": ""}
+{"utc": "2026-12-31T08:38:33.170707+00:00", "event": "start", "available_mb": 3364, "active": 4, "task": "51/D2"}
+{"utc": "2026-12-31T08:38:37.810769+00:00", "event": "finish", "available_mb": 3383, "active": 4, "task": "51/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.64777049999975, "reason": ""}
+{"utc": "2026-12-31T08:38:37.813412+00:00", "event": "start", "available_mb": 3383, "active": 4, "task": "104729/raw"}
+{"utc": "2026-12-31T08:38:46.737400+00:00", "event": "finish", "available_mb": 3435, "active": 4, "task": "51/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.420514600000388, "reason": ""}
+{"utc": "2026-12-31T08:38:46.739400+00:00", "event": "start", "available_mb": 3435, "active": 4, "task": "104729/B0"}
+{"utc": "2026-12-31T08:38:47.137866+00:00", "event": "finish", "available_mb": 3513, "active": 4, "task": "104729/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.321711899998263, "reason": ""}
+{"utc": "2026-12-31T08:38:47.139865+00:00", "event": "start", "available_mb": 3513, "active": 4, "task": "104729/B3"}
+{"utc": "2026-12-31T08:38:52.653485+00:00", "event": "finish", "available_mb": 3946, "active": 4, "task": "205019/library", "attempt": 1, "state": "ok", "rc": 0, "seconds": 87.10368130000097, "reason": ""}
+{"utc": "2026-12-31T08:38:52.655485+00:00", "event": "start", "available_mb": 3946, "active": 4, "task": "205019/fresh"}
+{"utc": "2026-12-31T08:38:55.883838+00:00", "event": "finish", "available_mb": 3714, "active": 4, "task": "51/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 22.7097646000002, "reason": ""}
+{"utc": "2026-12-31T08:38:55.886837+00:00", "event": "start", "available_mb": 3714, "active": 4, "task": "104729/Z_B3"}
+{"utc": "2026-12-31T08:39:01.893251+00:00", "event": "finish", "available_mb": 3763, "active": 4, "task": "104729/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.750544599999557, "reason": ""}
+{"utc": "2026-12-31T08:39:01.896251+00:00", "event": "start", "available_mb": 3758, "active": 4, "task": "104729/C3"}
+{"utc": "2026-12-31T08:39:03.063329+00:00", "event": "finish", "available_mb": 3769, "active": 4, "task": "104729/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.32122210000125, "reason": ""}
+{"utc": "2026-12-31T08:39:03.065330+00:00", "event": "start", "available_mb": 3769, "active": 4, "task": "104729/D0"}
+{"utc": "2026-12-31T08:39:08.338392+00:00", "event": "finish", "available_mb": 3600, "active": 4, "task": "104729/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.447916799999803, "reason": ""}
+{"utc": "2026-12-31T08:39:08.341391+00:00", "event": "start", "available_mb": 3600, "active": 4, "task": "104729/D1"}
+{"utc": "2026-12-31T08:39:14.942759+00:00", "event": "finish", "available_mb": 3566, "active": 4, "task": "51/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 44.70448430000033, "reason": ""}
+{"utc": "2026-12-31T08:39:14.944758+00:00", "event": "start", "available_mb": 3566, "active": 4, "task": "104729/D2"}
+{"utc": "2026-12-31T08:39:20.664912+00:00", "event": "finish", "available_mb": 3448, "active": 4, "task": "104729/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 18.766001899999537, "reason": ""}
+{"utc": "2026-12-31T08:39:20.666909+00:00", "event": "start", "available_mb": 3448, "active": 4, "task": "130363/raw"}
+{"utc": "2026-12-31T08:39:24.519187+00:00", "event": "finish", "available_mb": 3744, "active": 4, "task": "205019/fresh", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.859517400000186, "reason": ""}
+{"utc": "2026-12-31T08:39:24.521188+00:00", "event": "start", "available_mb": 3744, "active": 4, "task": "130363/B0"}
+{"utc": "2026-12-31T08:39:29.675687+00:00", "event": "finish", "available_mb": 4165, "active": 4, "task": "130363/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.006220600000233, "reason": ""}
+{"utc": "2026-12-31T08:39:29.677687+00:00", "event": "start", "available_mb": 4165, "active": 4, "task": "130363/B3"}
+{"utc": "2026-12-31T08:39:30.789456+00:00", "event": "finish", "available_mb": 4184, "active": 4, "task": "104729/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 27.720694400000866, "reason": ""}
+{"utc": "2026-12-31T08:39:30.791457+00:00", "event": "start", "available_mb": 4184, "active": 4, "task": "130363/Z_B3"}
+{"utc": "2026-12-31T08:39:37.445595+00:00", "event": "finish", "available_mb": 4339, "active": 4, "task": "104729/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 22.498067500000616, "reason": ""}
+{"utc": "2026-12-31T08:39:37.446595+00:00", "event": "start", "available_mb": 4339, "active": 4, "task": "130363/C3"}
+{"utc": "2026-12-31T08:39:39.769560+00:00", "event": "finish", "available_mb": 4281, "active": 4, "task": "130363/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.244678700000804, "reason": ""}
+{"utc": "2026-12-31T08:39:39.772071+00:00", "event": "start", "available_mb": 4281, "active": 4, "task": "130363/D0"}
+{"utc": "2026-12-31T08:39:42.823196+00:00", "event": "finish", "available_mb": 4262, "active": 4, "task": "130363/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.029553500000475, "reason": ""}
+{"utc": "2026-12-31T08:39:42.825196+00:00", "event": "start", "available_mb": 4262, "active": 4, "task": "130363/D1"}
+{"utc": "2026-12-31T08:39:43.395750+00:00", "event": "finish", "available_mb": 4375, "active": 4, "task": "130363/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.716156599999522, "reason": ""}
+{"utc": "2026-12-31T08:39:43.397750+00:00", "event": "start", "available_mb": 4374, "active": 4, "task": "130363/D2"}
+{"utc": "2026-12-31T08:39:53.370285+00:00", "event": "finish", "available_mb": 3960, "active": 4, "task": "104729/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 45.02609249999841, "reason": ""}
+{"utc": "2026-12-31T08:39:53.372290+00:00", "event": "start", "available_mb": 3960, "active": 4, "task": "155921/raw"}
+{"utc": "2026-12-31T08:39:54.240615+00:00", "event": "finish", "available_mb": 4098, "active": 4, "task": "130363/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.790174600000682, "reason": ""}
+{"utc": "2026-12-31T08:39:54.241615+00:00", "event": "start", "available_mb": 4098, "active": 4, "task": "155921/B0"}
+{"utc": "2026-12-31T08:40:01.804229+00:00", "event": "finish", "available_mb": 4345, "active": 4, "task": "155921/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.429061299999375, "reason": ""}
+{"utc": "2026-12-31T08:40:01.806229+00:00", "event": "start", "available_mb": 4345, "active": 4, "task": "155921/B3"}
+{"utc": "2026-12-31T08:40:05.321474+00:00", "event": "finish", "available_mb": 4059, "active": 4, "task": "130363/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 21.921073599998635, "reason": ""}
+{"utc": "2026-12-31T08:40:05.323474+00:00", "event": "start", "available_mb": 4059, "active": 4, "task": "155921/Z_B3"}
+{"utc": "2026-12-31T08:40:05.928566+00:00", "event": "finish", "available_mb": 4301, "active": 4, "task": "130363/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.153865500000393, "reason": ""}
+{"utc": "2026-12-31T08:40:05.930564+00:00", "event": "start", "available_mb": 4301, "active": 4, "task": "155921/C3"}
+{"utc": "2026-12-31T08:40:09.720721+00:00", "event": "finish", "available_mb": 3844, "active": 4, "task": "155921/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.475777700001345, "reason": ""}
+{"utc": "2026-12-31T08:40:09.723721+00:00", "event": "start", "available_mb": 3844, "active": 4, "task": "155921/D0"}
+{"utc": "2026-12-31T08:40:16.399277+00:00", "event": "finish", "available_mb": 3877, "active": 4, "task": "155921/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.590319000000818, "reason": ""}
+{"utc": "2026-12-31T08:40:16.401276+00:00", "event": "start", "available_mb": 3877, "active": 4, "task": "155921/D1"}
+{"utc": "2026-12-31T08:40:17.461310+00:00", "event": "finish", "available_mb": 3906, "active": 4, "task": "155921/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.13585989999956, "reason": ""}
+{"utc": "2026-12-31T08:40:17.463310+00:00", "event": "start", "available_mb": 3906, "active": 4, "task": "155921/D2"}
+{"utc": "2026-12-31T08:40:23.085983+00:00", "event": "finish", "available_mb": 3937, "active": 4, "task": "155921/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.15372709999974, "reason": ""}
+{"utc": "2026-12-31T08:40:23.087983+00:00", "event": "start", "available_mb": 3937, "active": 4, "task": "181081/raw"}
+{"utc": "2026-12-31T08:40:26.371292+00:00", "event": "finish", "available_mb": 3844, "active": 4, "task": "130363/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 43.543393100000685, "reason": ""}
+{"utc": "2026-12-31T08:40:26.373293+00:00", "event": "start", "available_mb": 3844, "active": 4, "task": "181081/B0"}
+{"utc": "2026-12-31T08:40:30.653240+00:00", "event": "finish", "available_mb": 3827, "active": 4, "task": "181081/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 7.56039420000161, "reason": ""}
+{"utc": "2026-12-31T08:40:30.654240+00:00", "event": "start", "available_mb": 3827, "active": 4, "task": "181081/B3"}
+{"utc": "2026-12-31T08:40:36.081184+00:00", "event": "finish", "available_mb": 3908, "active": 4, "task": "155921/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.354305799999565, "reason": ""}
+{"utc": "2026-12-31T08:40:36.083183+00:00", "event": "start", "available_mb": 3907, "active": 4, "task": "181081/Z_B3"}
+{"utc": "2026-12-31T08:40:39.292674+00:00", "event": "finish", "available_mb": 3798, "active": 4, "task": "155921/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 21.826882100000148, "reason": ""}
+{"utc": "2026-12-31T08:40:39.294678+00:00", "event": "start", "available_mb": 3798, "active": 4, "task": "181081/C3"}
+{"utc": "2026-12-31T08:40:41.821718+00:00", "event": "finish", "available_mb": 4106, "active": 4, "task": "181081/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.445528399999603, "reason": ""}
+{"utc": "2026-12-31T08:40:41.823718+00:00", "event": "start", "available_mb": 4106, "active": 4, "task": "181081/D0"}
+{"utc": "2026-12-31T08:40:44.467299+00:00", "event": "finish", "available_mb": 4046, "active": 4, "task": "181081/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.808639299999413, "reason": ""}
+{"utc": "2026-12-31T08:40:44.469299+00:00", "event": "start", "available_mb": 4045, "active": 4, "task": "181081/D1"}
+{"utc": "2026-12-31T08:40:47.217531+00:00", "event": "finish", "available_mb": 4057, "active": 4, "task": "181081/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.130667800000083, "reason": ""}
+{"utc": "2026-12-31T08:40:47.218531+00:00", "event": "start", "available_mb": 4057, "active": 4, "task": "181081/D2"}
+{"utc": "2026-12-31T08:40:56.206295+00:00", "event": "finish", "available_mb": 3871, "active": 4, "task": "181081/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.909183800000392, "reason": ""}
+{"utc": "2026-12-31T08:40:56.208295+00:00", "event": "start", "available_mb": 3870, "active": 4, "task": "205019/raw"}
+{"utc": "2026-12-31T08:40:59.475463+00:00", "event": "finish", "available_mb": 3822, "active": 4, "task": "155921/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 43.0724020000016, "reason": ""}
+{"utc": "2026-12-31T08:40:59.477463+00:00", "event": "start", "available_mb": 3822, "active": 4, "task": "205019/B0"}
+{"utc": "2026-12-31T08:41:04.712873+00:00", "event": "finish", "available_mb": 3917, "active": 4, "task": "205019/raw", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.48984069999824, "reason": ""}
+{"utc": "2026-12-31T08:41:04.714874+00:00", "event": "start", "available_mb": 3917, "active": 4, "task": "205019/B3"}
+{"utc": "2026-12-31T08:41:08.334239+00:00", "event": "finish", "available_mb": 4022, "active": 4, "task": "181081/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.508512299998984, "reason": ""}
+{"utc": "2026-12-31T08:41:08.336244+00:00", "event": "start", "available_mb": 4022, "active": 4, "task": "205019/Z_B3"}
+{"utc": "2026-12-31T08:41:09.101494+00:00", "event": "finish", "available_mb": 3998, "active": 4, "task": "181081/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 21.87913429999935, "reason": ""}
+{"utc": "2026-12-31T08:41:09.103496+00:00", "event": "start", "available_mb": 3998, "active": 4, "task": "205019/C3"}
+{"utc": "2026-12-31T08:41:15.674882+00:00", "event": "finish", "available_mb": 3532, "active": 4, "task": "205019/B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.195516800000405, "reason": ""}
+{"utc": "2026-12-31T08:41:15.676622+00:00", "event": "start", "available_mb": 3532, "active": 4, "task": "205019/D0"}
+{"utc": "2026-12-31T08:41:19.588945+00:00", "event": "finish", "available_mb": 3463, "active": 4, "task": "205019/B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.871593800000483, "reason": ""}
+{"utc": "2026-12-31T08:41:19.590946+00:00", "event": "start", "available_mb": 3463, "active": 4, "task": "205019/D1"}
+{"utc": "2026-12-31T08:41:20.255299+00:00", "event": "finish", "available_mb": 3482, "active": 4, "task": "205019/Z_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.916415000001507, "reason": ""}
+{"utc": "2026-12-31T08:41:20.258005+00:00", "event": "start", "available_mb": 3482, "active": 4, "task": "205019/D2"}
+{"utc": "2026-12-31T08:41:26.902617+00:00", "event": "finish", "available_mb": 3482, "active": 4, "task": "205019/C3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.797058100000868, "reason": ""}
+{"utc": "2026-12-31T08:41:26.904617+00:00", "event": "start", "available_mb": 3483, "active": 4, "task": "8854/Z_B0"}
+{"utc": "2026-12-31T08:41:28.834054+00:00", "event": "finish", "available_mb": 3650, "active": 4, "task": "181081/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 44.362379399999554, "reason": ""}
+{"utc": "2026-12-31T08:41:28.835054+00:00", "event": "start", "available_mb": 3650, "active": 4, "task": "8854/B1"}
+{"utc": "2026-12-31T08:41:39.252966+00:00", "event": "finish", "available_mb": 3712, "active": 4, "task": "8854/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.34553429999869, "reason": ""}
+{"utc": "2026-12-31T08:41:39.254966+00:00", "event": "start", "available_mb": 3712, "active": 4, "task": "8854/X_B0"}
+{"utc": "2026-12-31T08:41:42.040331+00:00", "event": "finish", "available_mb": 3825, "active": 4, "task": "205019/D0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.360309300000154, "reason": ""}
+{"utc": "2026-12-31T08:41:42.041330+00:00", "event": "start", "available_mb": 3825, "active": 4, "task": "8854/Z_B1"}
+{"utc": "2026-12-31T08:41:42.324400+00:00", "event": "finish", "available_mb": 3967, "active": 4, "task": "205019/D2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 22.063181199999235, "reason": ""}
+{"utc": "2026-12-31T08:41:42.327402+00:00", "event": "start", "available_mb": 3967, "active": 4, "task": "8854/B2"}
+{"utc": "2026-12-31T08:41:44.503987+00:00", "event": "finish", "available_mb": 3917, "active": 4, "task": "8854/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.666107900000497, "reason": ""}
+{"utc": "2026-12-31T08:41:44.505811+00:00", "event": "start", "available_mb": 3917, "active": 4, "task": "8854/Z_B2"}
+{"utc": "2026-12-31T08:41:54.317713+00:00", "event": "finish", "available_mb": 3622, "active": 4, "task": "8854/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.27290819999871, "reason": ""}
+{"utc": "2026-12-31T08:41:54.320893+00:00", "event": "start", "available_mb": 3622, "active": 4, "task": "8854/X_B1"}
+{"utc": "2026-12-31T08:41:56.480920+00:00", "event": "finish", "available_mb": 3582, "active": 4, "task": "8854/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.973255099999733, "reason": ""}
+{"utc": "2026-12-31T08:41:56.484048+00:00", "event": "start", "available_mb": 3583, "active": 4, "task": "8854/X_B2"}
+{"utc": "2026-12-31T08:41:57.164871+00:00", "event": "finish", "available_mb": 3745, "active": 4, "task": "8854/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.83484959999987, "reason": ""}
+{"utc": "2026-12-31T08:41:57.166873+00:00", "event": "start", "available_mb": 3745, "active": 4, "task": "8854/X_B3"}
+{"utc": "2026-12-31T08:42:03.790493+00:00", "event": "finish", "available_mb": 3771, "active": 4, "task": "205019/D1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 44.19791839999925, "reason": ""}
+{"utc": "2026-12-31T08:42:03.793499+00:00", "event": "start", "available_mb": 3771, "active": 4, "task": "8854/C1"}
+{"utc": "2026-12-31T08:42:18.725238+00:00", "event": "finish", "available_mb": 3708, "active": 4, "task": "8854/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.930240299998331, "reason": ""}
+{"utc": "2026-12-31T08:42:18.727237+00:00", "event": "start", "available_mb": 3708, "active": 4, "task": "8854/Z_C1"}
+{"utc": "2026-12-31T08:42:19.233264+00:00", "event": "finish", "available_mb": 3761, "active": 4, "task": "8854/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 39.97556479999912, "reason": ""}
+{"utc": "2026-12-31T08:42:19.234264+00:00", "event": "start", "available_mb": 3761, "active": 4, "task": "8854/C2"}
+{"utc": "2026-12-31T08:42:30.208559+00:00", "event": "finish", "available_mb": 3576, "active": 4, "task": "8854/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.47642149999956, "reason": ""}
+{"utc": "2026-12-31T08:42:30.210559+00:00", "event": "start", "available_mb": 3580, "active": 4, "task": "8854/X_C1"}
+{"utc": "2026-12-31T08:42:30.553312+00:00", "event": "finish", "available_mb": 3697, "active": 4, "task": "8854/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 33.38259289999951, "reason": ""}
+{"utc": "2026-12-31T08:42:30.555312+00:00", "event": "start", "available_mb": 3696, "active": 4, "task": "8854/Z_C2"}
+{"utc": "2026-12-31T08:42:31.582163+00:00", "event": "finish", "available_mb": 3597, "active": 4, "task": "8854/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 35.09531590000006, "reason": ""}
+{"utc": "2026-12-31T08:42:31.584164+00:00", "event": "start", "available_mb": 3597, "active": 4, "task": "8854/L0"}
+{"utc": "2026-12-31T08:42:32.539293+00:00", "event": "finish", "available_mb": 3609, "active": 4, "task": "8854/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 38.21533449999879, "reason": ""}
+{"utc": "2026-12-31T08:42:32.540293+00:00", "event": "start", "available_mb": 3606, "active": 4, "task": "8854/W0"}
+{"utc": "2026-12-31T08:42:34.367072+00:00", "event": "finish", "available_mb": 3664, "active": 4, "task": "8854/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.130324300000211, "reason": ""}
+{"utc": "2026-12-31T08:42:34.369071+00:00", "event": "start", "available_mb": 3664, "active": 4, "task": "8854/L1"}
+{"utc": "2026-12-31T08:42:41.685311+00:00", "event": "finish", "available_mb": 3690, "active": 4, "task": "8854/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.128382999999303, "reason": ""}
+{"utc": "2026-12-31T08:42:41.687819+00:00", "event": "start", "available_mb": 3691, "active": 4, "task": "8854/X_C2"}
+{"utc": "2026-12-31T08:42:46.251217+00:00", "event": "finish", "available_mb": 3591, "active": 4, "task": "8854/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.706806599999254, "reason": ""}
+{"utc": "2026-12-31T08:42:46.253216+00:00", "event": "start", "available_mb": 3585, "active": 4, "task": "8854/W1"}
+{"utc": "2026-12-31T08:42:59.973988+00:00", "event": "finish", "available_mb": 3289, "active": 4, "task": "8854/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.7182928000002, "reason": ""}
+{"utc": "2026-12-31T08:42:59.974989+00:00", "event": "start", "available_mb": 3289, "active": 4, "task": "8854/L2"}
+{"utc": "2026-12-31T08:43:05.333627+00:00", "event": "finish", "available_mb": 3460, "active": 4, "task": "8854/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 35.12042579999979, "reason": ""}
+{"utc": "2026-12-31T08:43:05.336627+00:00", "event": "start", "available_mb": 3462, "active": 4, "task": "8854/W2"}
+{"utc": "2026-12-31T08:43:18.991962+00:00", "event": "finish", "available_mb": 3385, "active": 4, "task": "8854/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 44.619782800000394, "reason": ""}
+{"utc": "2026-12-31T08:43:18.993962+00:00", "event": "start", "available_mb": 3401, "active": 4, "task": "8854/L3"}
+{"utc": "2026-12-31T08:43:19.155987+00:00", "event": "finish", "available_mb": 3539, "active": 4, "task": "8854/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 37.46505219999926, "reason": ""}
+{"utc": "2026-12-31T08:43:19.156987+00:00", "event": "start", "available_mb": 3538, "active": 4, "task": "8854/W3"}
+{"utc": "2026-12-31T08:43:21.957830+00:00", "event": "finish", "available_mb": 3370, "active": 4, "task": "8854/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.618464400000448, "reason": ""}
+{"utc": "2026-12-31T08:43:21.958829+00:00", "event": "start", "available_mb": 3370, "active": 4, "task": "1144/Z_B0"}
+{"utc": "2026-12-31T08:43:22.652475+00:00", "event": "finish", "available_mb": 3481, "active": 4, "task": "8854/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 51.06572299999971, "reason": ""}
+{"utc": "2026-12-31T08:43:22.654475+00:00", "event": "start", "available_mb": 3481, "active": 4, "task": "1144/B1"}
+{"utc": "2026-12-31T08:43:33.967457+00:00", "event": "finish", "available_mb": 3349, "active": 4, "task": "1144/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.006427900001654, "reason": ""}
+{"utc": "2026-12-31T08:43:33.969461+00:00", "event": "start", "available_mb": 3349, "active": 4, "task": "1144/X_B0"}
+{"utc": "2026-12-31T08:43:35.210319+00:00", "event": "finish", "available_mb": 3406, "active": 4, "task": "8854/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.050094100000933, "reason": ""}
+{"utc": "2026-12-31T08:43:35.212318+00:00", "event": "start", "available_mb": 3404, "active": 4, "task": "1144/Z_B1"}
+{"utc": "2026-12-31T08:43:36.352213+00:00", "event": "finish", "available_mb": 3496, "active": 4, "task": "8854/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.373918799999956, "reason": ""}
+{"utc": "2026-12-31T08:43:36.354204+00:00", "event": "start", "available_mb": 3495, "active": 4, "task": "1144/B2"}
+{"utc": "2026-12-31T08:43:38.477004+00:00", "event": "finish", "available_mb": 3513, "active": 4, "task": "1144/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.819686900000306, "reason": ""}
+{"utc": "2026-12-31T08:43:38.479006+00:00", "event": "start", "available_mb": 3513, "active": 4, "task": "1144/Z_B2"}
+{"utc": "2026-12-31T08:43:46.935527+00:00", "event": "finish", "available_mb": 3463, "active": 4, "task": "1144/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.72122649999983, "reason": ""}
+{"utc": "2026-12-31T08:43:46.937242+00:00", "event": "start", "available_mb": 3463, "active": 4, "task": "1144/X_B1"}
+{"utc": "2026-12-31T08:43:48.898453+00:00", "event": "finish", "available_mb": 3964, "active": 4, "task": "8854/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 29.902314300001308, "reason": ""}
+{"utc": "2026-12-31T08:43:48.900457+00:00", "event": "start", "available_mb": 3962, "active": 4, "task": "1144/X_B3"}
+{"utc": "2026-12-31T08:43:49.908178+00:00", "event": "finish", "available_mb": 3885, "active": 4, "task": "1144/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.426785399999062, "reason": ""}
+{"utc": "2026-12-31T08:43:49.910180+00:00", "event": "start", "available_mb": 3884, "active": 4, "task": "1144/X_B2"}
+{"utc": "2026-12-31T08:43:50.398168+00:00", "event": "finish", "available_mb": 3858, "active": 4, "task": "1144/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.029030100000455, "reason": ""}
+{"utc": "2026-12-31T08:43:50.401168+00:00", "event": "start", "available_mb": 3858, "active": 4, "task": "1144/C1"}
+{"utc": "2026-12-31T08:44:04.834100+00:00", "event": "finish", "available_mb": 3423, "active": 4, "task": "1144/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.429933499999606, "reason": ""}
+{"utc": "2026-12-31T08:44:04.837100+00:00", "event": "start", "available_mb": 3423, "active": 4, "task": "1144/Z_C1"}
+{"utc": "2026-12-31T08:44:10.604388+00:00", "event": "finish", "available_mb": 3443, "active": 4, "task": "1144/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.63201350000054, "reason": ""}
+{"utc": "2026-12-31T08:44:10.606388+00:00", "event": "start", "available_mb": 3441, "active": 4, "task": "1144/C2"}
+{"utc": "2026-12-31T08:44:16.015115+00:00", "event": "finish", "available_mb": 3389, "active": 4, "task": "1144/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.175540199999887, "reason": ""}
+{"utc": "2026-12-31T08:44:16.017114+00:00", "event": "start", "available_mb": 3389, "active": 4, "task": "1144/X_C1"}
+{"utc": "2026-12-31T08:44:23.459243+00:00", "event": "finish", "available_mb": 3466, "active": 4, "task": "1144/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 34.556334900000365, "reason": ""}
+{"utc": "2026-12-31T08:44:23.460242+00:00", "event": "start", "available_mb": 3468, "active": 4, "task": "1144/Z_C2"}
+{"utc": "2026-12-31T08:44:24.251856+00:00", "event": "finish", "available_mb": 3412, "active": 4, "task": "1144/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 37.312744300001214, "reason": ""}
+{"utc": "2026-12-31T08:44:24.253856+00:00", "event": "start", "available_mb": 3411, "active": 4, "task": "1144/L0"}
+{"utc": "2026-12-31T08:44:24.348592+00:00", "event": "finish", "available_mb": 3512, "active": 4, "task": "1144/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 34.437123800000336, "reason": ""}
+{"utc": "2026-12-31T08:44:24.350592+00:00", "event": "start", "available_mb": 3512, "active": 4, "task": "1144/W0"}
+{"utc": "2026-12-31T08:44:26.170758+00:00", "event": "finish", "available_mb": 3536, "active": 4, "task": "1144/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.56234570000015, "reason": ""}
+{"utc": "2026-12-31T08:44:26.172758+00:00", "event": "start", "available_mb": 3534, "active": 4, "task": "1144/L1"}
+{"utc": "2026-12-31T08:44:35.190856+00:00", "event": "finish", "available_mb": 3605, "active": 4, "task": "1144/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.72662610000043, "reason": ""}
+{"utc": "2026-12-31T08:44:35.191857+00:00", "event": "start", "available_mb": 3605, "active": 4, "task": "1144/X_C2"}
+{"utc": "2026-12-31T08:44:38.480686+00:00", "event": "finish", "available_mb": 3448, "active": 4, "task": "1144/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.127746600001046, "reason": ""}
+{"utc": "2026-12-31T08:44:38.482686+00:00", "event": "start", "available_mb": 3448, "active": 4, "task": "1144/W1"}
+{"utc": "2026-12-31T08:44:51.035386+00:00", "event": "finish", "available_mb": 3785, "active": 4, "task": "1144/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 35.01690049999888, "reason": ""}
+{"utc": "2026-12-31T08:44:51.037386+00:00", "event": "start", "available_mb": 3785, "active": 4, "task": "1144/L2"}
+{"utc": "2026-12-31T08:44:52.393869+00:00", "event": "finish", "available_mb": 3597, "active": 4, "task": "1144/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.898549999999886, "reason": ""}
+{"utc": "2026-12-31T08:44:52.395869+00:00", "event": "start", "available_mb": 3597, "active": 4, "task": "1144/W2"}
+{"utc": "2026-12-31T08:45:08.169137+00:00", "event": "finish", "available_mb": 3692, "active": 4, "task": "1144/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.770718899999338, "reason": ""}
+{"utc": "2026-12-31T08:45:08.171135+00:00", "event": "start", "available_mb": 3691, "active": 4, "task": "1144/L3"}
+{"utc": "2026-12-31T08:45:11.322577+00:00", "event": "finish", "available_mb": 3687, "active": 4, "task": "1144/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.127561199999036, "reason": ""}
+{"utc": "2026-12-31T08:45:11.323576+00:00", "event": "start", "available_mb": 3694, "active": 4, "task": "1144/W3"}
+{"utc": "2026-12-31T08:45:11.381090+00:00", "event": "finish", "available_mb": 3775, "active": 4, "task": "1144/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 45.2056051999989, "reason": ""}
+{"utc": "2026-12-31T08:45:11.382090+00:00", "event": "start", "available_mb": 3772, "active": 4, "task": "261/Z_B0"}
+{"utc": "2026-12-31T08:45:15.205650+00:00", "event": "finish", "available_mb": 3872, "active": 4, "task": "1144/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 50.949176800000714, "reason": ""}
+{"utc": "2026-12-31T08:45:15.208655+00:00", "event": "start", "available_mb": 3872, "active": 4, "task": "261/B1"}
+{"utc": "2026-12-31T08:45:23.512991+00:00", "event": "finish", "available_mb": 3801, "active": 4, "task": "261/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.127749100000074, "reason": ""}
+{"utc": "2026-12-31T08:45:23.514993+00:00", "event": "start", "available_mb": 3801, "active": 4, "task": "261/X_B0"}
+{"utc": "2026-12-31T08:45:26.861941+00:00", "event": "finish", "available_mb": 4325, "active": 4, "task": "1144/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.535315900000569, "reason": ""}
+{"utc": "2026-12-31T08:45:26.863941+00:00", "event": "start", "available_mb": 4325, "active": 4, "task": "261/Z_B1"}
+{"utc": "2026-12-31T08:45:27.545655+00:00", "event": "finish", "available_mb": 4420, "active": 4, "task": "1144/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.50627580000037, "reason": ""}
+{"utc": "2026-12-31T08:45:27.547655+00:00", "event": "start", "available_mb": 4421, "active": 4, "task": "261/B2"}
+{"utc": "2026-12-31T08:45:30.448209+00:00", "event": "finish", "available_mb": 4191, "active": 4, "task": "261/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.224952700000358, "reason": ""}
+{"utc": "2026-12-31T08:45:30.450210+00:00", "event": "start", "available_mb": 4191, "active": 4, "task": "261/Z_B2"}
+{"utc": "2026-12-31T08:46:44.854534+00:00", "event": "queue_start", "available_mb": 3068, "active": 0, "jobs": 467, "skip": 279, "workers": 5}
+{"utc": "2026-12-31T08:46:44.869382+00:00", "event": "start", "available_mb": 3068, "active": 0, "task": "261/X_B1"}
+{"utc": "2026-12-31T08:46:44.872382+00:00", "event": "start", "available_mb": 3068, "active": 1, "task": "261/X_B2"}
+{"utc": "2026-12-31T08:46:44.875893+00:00", "event": "start", "available_mb": 3068, "active": 2, "task": "261/X_B3"}
+{"utc": "2026-12-31T08:47:23.721128+00:00", "event": "finish", "available_mb": 3760, "active": 2, "task": "261/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 38.84122170000046, "reason": ""}
+{"utc": "2026-12-31T08:47:23.724132+00:00", "event": "start", "available_mb": 3761, "active": 2, "task": "261/C1"}
+{"utc": "2026-12-31T08:47:23.725130+00:00", "event": "start", "available_mb": 3764, "active": 3, "task": "261/Z_C1"}
+{"utc": "2026-12-31T08:47:23.728128+00:00", "event": "start", "available_mb": 3762, "active": 4, "task": "261/C2"}
+{"utc": "2026-12-31T08:47:25.321026+00:00", "event": "finish", "available_mb": 3604, "active": 4, "task": "261/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 40.444759500000146, "reason": ""}
+{"utc": "2026-12-31T08:47:25.324027+00:00", "event": "start", "available_mb": 3604, "active": 4, "task": "261/Z_C2"}
+{"utc": "2026-12-31T08:47:27.909727+00:00", "event": "finish", "available_mb": 3484, "active": 4, "task": "261/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 43.036114200000156, "reason": ""}
+{"utc": "2026-12-31T08:47:27.910731+00:00", "event": "start", "available_mb": 3484, "active": 4, "task": "261/L0"}
+{"utc": "2026-12-31T08:47:37.757731+00:00", "event": "finish", "available_mb": 3411, "active": 4, "task": "261/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.028500899999926, "reason": ""}
+{"utc": "2026-12-31T08:47:37.760735+00:00", "event": "start", "available_mb": 3411, "active": 4, "task": "261/X_C1"}
+{"utc": "2026-12-31T08:47:39.358506+00:00", "event": "finish", "available_mb": 3349, "active": 4, "task": "261/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.031465499998376, "reason": ""}
+{"utc": "2026-12-31T08:47:39.361505+00:00", "event": "start", "available_mb": 3350, "active": 4, "task": "261/X_C2"}
+{"utc": "2026-12-31T08:47:42.037449+00:00", "event": "finish", "available_mb": 3402, "active": 4, "task": "261/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 18.31029209999906, "reason": ""}
+{"utc": "2026-12-31T08:47:42.040449+00:00", "event": "start", "available_mb": 3402, "active": 4, "task": "261/W0"}
+{"utc": "2026-12-31T08:47:42.751179+00:00", "event": "finish", "available_mb": 3519, "active": 4, "task": "261/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 19.0182077999998, "reason": ""}
+{"utc": "2026-12-31T08:47:42.753518+00:00", "event": "start", "available_mb": 3509, "active": 4, "task": "261/L1"}
+{"utc": "2026-12-31T08:47:57.263180+00:00", "event": "finish", "available_mb": 3448, "active": 4, "task": "261/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.219102300001396, "reason": ""}
+{"utc": "2026-12-31T08:47:57.266190+00:00", "event": "start", "available_mb": 3447, "active": 4, "task": "261/W1"}
+{"utc": "2026-12-31T08:48:11.978928+00:00", "event": "finish", "available_mb": 3335, "active": 4, "task": "261/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.709319699999469, "reason": ""}
+{"utc": "2026-12-31T08:48:11.979929+00:00", "event": "start", "available_mb": 3335, "active": 4, "task": "261/L2"}
+{"utc": "2026-12-31T08:48:17.292546+00:00", "event": "finish", "available_mb": 3443, "active": 4, "task": "261/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 39.5288189999992, "reason": ""}
+{"utc": "2026-12-31T08:48:17.295547+00:00", "event": "start", "available_mb": 3444, "active": 4, "task": "261/W2"}
+{"utc": "2026-12-31T08:48:21.314416+00:00", "event": "finish", "available_mb": 3378, "active": 4, "task": "261/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 41.94910909999999, "reason": ""}
+{"utc": "2026-12-31T08:48:21.317417+00:00", "event": "start", "available_mb": 3380, "active": 4, "task": "261/L3"}
+{"utc": "2026-12-31T08:48:25.261392+00:00", "event": "finish", "available_mb": 3504, "active": 4, "task": "261/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 57.347016199999416, "reason": ""}
+{"utc": "2026-12-31T08:48:25.264035+00:00", "event": "start", "available_mb": 3504, "active": 4, "task": "261/W3"}
+{"utc": "2026-12-31T08:48:32.984816+00:00", "event": "finish", "available_mb": 3714, "active": 4, "task": "261/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 50.227597800001604, "reason": ""}
+{"utc": "2026-12-31T08:48:32.986816+00:00", "event": "start", "available_mb": 3709, "active": 4, "task": "11/Z_B0"}
+{"utc": "2026-12-31T08:48:34.685427+00:00", "event": "finish", "available_mb": 3660, "active": 4, "task": "261/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.3866108000002, "reason": ""}
+{"utc": "2026-12-31T08:48:34.688964+00:00", "event": "start", "available_mb": 3659, "active": 4, "task": "11/B1"}
+{"utc": "2026-12-31T08:48:42.754687+00:00", "event": "finish", "available_mb": 3897, "active": 4, "task": "261/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.48837520000052, "reason": ""}
+{"utc": "2026-12-31T08:48:42.756687+00:00", "event": "start", "available_mb": 3897, "active": 4, "task": "11/Z_B1"}
+{"utc": "2026-12-31T08:48:48.455833+00:00", "event": "finish", "available_mb": 3609, "active": 4, "task": "11/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.465066499999011, "reason": ""}
+{"utc": "2026-12-31T08:48:48.458832+00:00", "event": "start", "available_mb": 3609, "active": 4, "task": "11/X_B0"}
+{"utc": "2026-12-31T08:48:53.161345+00:00", "event": "finish", "available_mb": 3775, "active": 4, "task": "11/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 18.4692040000009, "reason": ""}
+{"utc": "2026-12-31T08:48:53.163345+00:00", "event": "start", "available_mb": 3775, "active": 4, "task": "11/B2"}
+{"utc": "2026-12-31T08:48:54.327040+00:00", "event": "finish", "available_mb": 3824, "active": 4, "task": "261/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 42.342796500000986, "reason": ""}
+{"utc": "2026-12-31T08:48:54.329040+00:00", "event": "start", "available_mb": 3821, "active": 4, "task": "11/Z_B2"}
+{"utc": "2026-12-31T08:48:56.685412+00:00", "event": "finish", "available_mb": 3866, "active": 4, "task": "261/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 35.36472540000068, "reason": ""}
+{"utc": "2026-12-31T08:48:56.686413+00:00", "event": "start", "available_mb": 3866, "active": 4, "task": "11/X_B3"}
+{"utc": "2026-12-31T08:48:56.772082+00:00", "event": "finish", "available_mb": 3970, "active": 4, "task": "11/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.011447799999587, "reason": ""}
+{"utc": "2026-12-31T08:48:56.773088+00:00", "event": "start", "available_mb": 3970, "active": 4, "task": "11/X_B1"}
+{"utc": "2026-12-31T08:49:06.499801+00:00", "event": "finish", "available_mb": 4260, "active": 4, "task": "11/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.157330899999579, "reason": ""}
+{"utc": "2026-12-31T08:49:06.502801+00:00", "event": "start", "available_mb": 4259, "active": 4, "task": "11/X_B2"}
+{"utc": "2026-12-31T08:49:08.605471+00:00", "event": "finish", "available_mb": 4297, "active": 4, "task": "11/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.438155800000459, "reason": ""}
+{"utc": "2026-12-31T08:49:08.607477+00:00", "event": "start", "available_mb": 4295, "active": 4, "task": "11/C1"}
+{"utc": "2026-12-31T08:49:24.167135+00:00", "event": "finish", "available_mb": 4106, "active": 4, "task": "11/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.556947400000354, "reason": ""}
+{"utc": "2026-12-31T08:49:24.169141+00:00", "event": "start", "available_mb": 4108, "active": 4, "task": "11/Z_C1"}
+{"utc": "2026-12-31T08:49:32.068488+00:00", "event": "finish", "available_mb": 4222, "active": 4, "task": "11/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 43.605826799999704, "reason": ""}
+{"utc": "2026-12-31T08:49:32.069488+00:00", "event": "start", "available_mb": 4224, "active": 4, "task": "11/C2"}
+{"utc": "2026-12-31T08:49:32.714672+00:00", "event": "finish", "available_mb": 4290, "active": 4, "task": "11/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.02439579999918, "reason": ""}
+{"utc": "2026-12-31T08:49:32.715671+00:00", "event": "start", "available_mb": 4290, "active": 4, "task": "11/Z_C2"}
+{"utc": "2026-12-31T08:49:35.765420+00:00", "event": "finish", "available_mb": 4282, "active": 4, "task": "11/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.593638199999987, "reason": ""}
+{"utc": "2026-12-31T08:49:35.767420+00:00", "event": "start", "available_mb": 4283, "active": 4, "task": "11/X_C1"}
+{"utc": "2026-12-31T08:49:38.846406+00:00", "event": "finish", "available_mb": 4167, "active": 4, "task": "11/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 42.070248599999104, "reason": ""}
+{"utc": "2026-12-31T08:49:38.848664+00:00", "event": "start", "available_mb": 4168, "active": 4, "task": "11/L0"}
+{"utc": "2026-12-31T08:49:43.150955+00:00", "event": "finish", "available_mb": 4134, "active": 4, "task": "11/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.645466599999054, "reason": ""}
+{"utc": "2026-12-31T08:49:43.152955+00:00", "event": "start", "available_mb": 4135, "active": 4, "task": "11/W0"}
+{"utc": "2026-12-31T08:49:44.141055+00:00", "event": "finish", "available_mb": 4193, "active": 4, "task": "11/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.42256670000097, "reason": ""}
+{"utc": "2026-12-31T08:49:44.142056+00:00", "event": "start", "available_mb": 4193, "active": 4, "task": "11/X_C2"}
+{"utc": "2026-12-31T08:49:47.999398+00:00", "event": "finish", "available_mb": 4216, "active": 4, "task": "11/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.9263004000004, "reason": ""}
+{"utc": "2026-12-31T08:49:48.000902+00:00", "event": "start", "available_mb": 4216, "active": 4, "task": "11/L1"}
+{"utc": "2026-12-31T08:49:58.203235+00:00", "event": "finish", "available_mb": 4150, "active": 4, "task": "11/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.04725099999996, "reason": ""}
+{"utc": "2026-12-31T08:49:58.205239+00:00", "event": "start", "available_mb": 4150, "active": 4, "task": "11/W1"}
+{"utc": "2026-12-31T08:50:12.480421+00:00", "event": "finish", "available_mb": 3718, "active": 4, "task": "11/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.27054329999919, "reason": ""}
+{"utc": "2026-12-31T08:50:12.481421+00:00", "event": "start", "available_mb": 3720, "active": 4, "task": "11/L2"}
+{"utc": "2026-12-31T08:50:15.639305+00:00", "event": "finish", "available_mb": 3764, "active": 4, "task": "11/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 39.86914230000002, "reason": ""}
+{"utc": "2026-12-31T08:50:15.641077+00:00", "event": "start", "available_mb": 3771, "active": 4, "task": "11/W2"}
+{"utc": "2026-12-31T08:50:23.232758+00:00", "event": "finish", "available_mb": 3713, "active": 4, "task": "11/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 39.08793870000045, "reason": ""}
+{"utc": "2026-12-31T08:50:23.234759+00:00", "event": "start", "available_mb": 3713, "active": 4, "task": "11/L3"}
+{"utc": "2026-12-31T08:50:31.610895+00:00", "event": "finish", "available_mb": 3933, "active": 4, "task": "11/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 52.75972150000052, "reason": ""}
+{"utc": "2026-12-31T08:50:31.613894+00:00", "event": "start", "available_mb": 3931, "active": 4, "task": "11/W3"}
+{"utc": "2026-12-31T08:50:32.011833+00:00", "event": "finish", "available_mb": 4038, "active": 4, "task": "11/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.36776859999918, "reason": ""}
+{"utc": "2026-12-31T08:50:32.014833+00:00", "event": "start", "available_mb": 4038, "active": 4, "task": "51/Z_B0"}
+{"utc": "2026-12-31T08:50:34.802375+00:00", "event": "finish", "available_mb": 4102, "active": 4, "task": "11/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 46.79855110000062, "reason": ""}
+{"utc": "2026-12-31T08:50:34.803375+00:00", "event": "start", "available_mb": 4102, "active": 4, "task": "51/B1"}
+{"utc": "2026-12-31T08:50:44.643751+00:00", "event": "finish", "available_mb": 3803, "active": 4, "task": "51/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.626058199999534, "reason": ""}
+{"utc": "2026-12-31T08:50:44.646751+00:00", "event": "start", "available_mb": 3802, "active": 4, "task": "51/X_B0"}
+{"utc": "2026-12-31T08:50:47.126712+00:00", "event": "finish", "available_mb": 3817, "active": 4, "task": "11/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.51040009999997, "reason": ""}
+{"utc": "2026-12-31T08:50:47.128712+00:00", "event": "start", "available_mb": 3816, "active": 4, "task": "51/Z_B1"}
+{"utc": "2026-12-31T08:50:49.388230+00:00", "event": "finish", "available_mb": 3950, "active": 4, "task": "11/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.90364369999952, "reason": ""}
+{"utc": "2026-12-31T08:50:49.390230+00:00", "event": "start", "available_mb": 3948, "active": 4, "task": "51/B2"}
+{"utc": "2026-12-31T08:50:50.004843+00:00", "event": "finish", "available_mb": 4040, "active": 4, "task": "51/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.19820509999954, "reason": ""}
+{"utc": "2026-12-31T08:50:50.006843+00:00", "event": "start", "available_mb": 4038, "active": 4, "task": "51/Z_B2"}
+{"utc": "2026-12-31T08:50:53.872247+00:00", "event": "finish", "available_mb": 4125, "active": 4, "task": "11/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.624032399999123, "reason": ""}
+{"utc": "2026-12-31T08:50:53.873248+00:00", "event": "start", "available_mb": 4123, "active": 4, "task": "51/X_B3"}
+{"utc": "2026-12-31T08:50:59.650024+00:00", "event": "finish", "available_mb": 4084, "active": 4, "task": "51/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.518486700000722, "reason": ""}
+{"utc": "2026-12-31T08:50:59.652024+00:00", "event": "start", "available_mb": 4083, "active": 4, "task": "51/X_B1"}
+{"utc": "2026-12-31T08:51:02.151875+00:00", "event": "finish", "available_mb": 4013, "active": 4, "task": "51/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.142531499999677, "reason": ""}
+{"utc": "2026-12-31T08:51:02.152875+00:00", "event": "start", "available_mb": 4013, "active": 4, "task": "51/X_B2"}
+{"utc": "2026-12-31T08:51:03.877796+00:00", "event": "finish", "available_mb": 4044, "active": 4, "task": "51/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.485052099998939, "reason": ""}
+{"utc": "2026-12-31T08:51:03.878796+00:00", "event": "start", "available_mb": 4043, "active": 4, "task": "51/C1"}
+{"utc": "2026-12-31T08:51:18.470293+00:00", "event": "finish", "available_mb": 4021, "active": 4, "task": "51/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.588096000001315, "reason": ""}
+{"utc": "2026-12-31T08:51:18.471292+00:00", "event": "start", "available_mb": 4021, "active": 4, "task": "51/Z_C1"}
+{"utc": "2026-12-31T08:51:24.062807+00:00", "event": "finish", "available_mb": 4248, "active": 4, "task": "51/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 39.4113109000009, "reason": ""}
+{"utc": "2026-12-31T08:51:24.063807+00:00", "event": "start", "available_mb": 4246, "active": 4, "task": "51/C2"}
+{"utc": "2026-12-31T08:51:26.033168+00:00", "event": "finish", "available_mb": 4172, "active": 4, "task": "51/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.15552670000034, "reason": ""}
+{"utc": "2026-12-31T08:51:26.034168+00:00", "event": "start", "available_mb": 4170, "active": 4, "task": "51/Z_C2"}
+{"utc": "2026-12-31T08:51:29.656754+00:00", "event": "finish", "available_mb": 4008, "active": 4, "task": "51/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.18057620000036, "reason": ""}
+{"utc": "2026-12-31T08:51:29.658263+00:00", "event": "start", "available_mb": 4008, "active": 4, "task": "51/X_C1"}
+{"utc": "2026-12-31T08:51:37.835066+00:00", "event": "finish", "available_mb": 3461, "active": 4, "task": "51/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.797087700000702, "reason": ""}
+{"utc": "2026-12-31T08:51:37.837067+00:00", "event": "start", "available_mb": 3460, "active": 4, "task": "51/X_C2"}
+{"utc": "2026-12-31T08:51:38.244073+00:00", "event": "finish", "available_mb": 3491, "active": 4, "task": "51/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.087879599999724, "reason": ""}
+{"utc": "2026-12-31T08:51:38.247071+00:00", "event": "start", "available_mb": 3484, "active": 4, "task": "51/L0"}
+{"utc": "2026-12-31T08:51:40.395728+00:00", "event": "finish", "available_mb": 3382, "active": 4, "task": "51/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 40.740684399999736, "reason": ""}
+{"utc": "2026-12-31T08:51:40.396728+00:00", "event": "start", "available_mb": 3383, "active": 4, "task": "51/W0"}
+{"utc": "2026-12-31T08:51:40.796204+00:00", "event": "finish", "available_mb": 3557, "active": 4, "task": "51/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 16.72864860000118, "reason": ""}
+{"utc": "2026-12-31T08:51:40.798204+00:00", "event": "start", "available_mb": 3558, "active": 4, "task": "51/L1"}
+{"utc": "2026-12-31T08:51:56.083145+00:00", "event": "finish", "available_mb": 3404, "active": 4, "task": "51/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.682872499999576, "reason": ""}
+{"utc": "2026-12-31T08:51:56.084145+00:00", "event": "start", "available_mb": 3405, "active": 4, "task": "51/W1"}
+{"utc": "2026-12-31T08:52:06.659336+00:00", "event": "finish", "available_mb": 3594, "active": 4, "task": "51/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.99673239999902, "reason": ""}
+{"utc": "2026-12-31T08:52:06.662336+00:00", "event": "start", "available_mb": 3602, "active": 4, "task": "51/L2"}
+{"utc": "2026-12-31T08:52:11.123360+00:00", "event": "finish", "available_mb": 3400, "active": 4, "task": "51/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.035580199999458, "reason": ""}
+{"utc": "2026-12-31T08:52:11.126355+00:00", "event": "start", "available_mb": 3398, "active": 4, "task": "51/W2"}
+{"utc": "2026-12-31T08:52:16.134286+00:00", "event": "finish", "available_mb": 3515, "active": 4, "task": "51/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 38.29345380000086, "reason": ""}
+{"utc": "2026-12-31T08:52:16.137286+00:00", "event": "start", "available_mb": 3514, "active": 4, "task": "51/L3"}
+{"utc": "2026-12-31T08:52:28.424181+00:00", "event": "finish", "available_mb": 3341, "active": 4, "task": "51/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.29392100000041, "reason": ""}
+{"utc": "2026-12-31T08:52:28.425182+00:00", "event": "start", "available_mb": 3341, "active": 4, "task": "51/W3"}
+{"utc": "2026-12-31T08:52:31.676552+00:00", "event": "finish", "available_mb": 3317, "active": 4, "task": "51/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 50.87443879999955, "reason": ""}
+{"utc": "2026-12-31T08:52:31.677552+00:00", "event": "start", "available_mb": 3318, "active": 4, "task": "104729/Z_B0"}
+{"utc": "2026-12-31T08:52:35.316795+00:00", "event": "finish", "available_mb": 3259, "active": 4, "task": "51/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 57.054647699998895, "reason": ""}
+{"utc": "2026-12-31T08:52:35.317804+00:00", "event": "start", "available_mb": 3259, "active": 4, "task": "104729/B1"}
+{"utc": "2026-12-31T08:52:46.140842+00:00", "event": "finish", "available_mb": 4270, "active": 4, "task": "104729/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.459371999999348, "reason": ""}
+{"utc": "2026-12-31T08:52:46.142846+00:00", "event": "start", "available_mb": 4271, "active": 4, "task": "104729/X_B0"}
+{"utc": "2026-12-31T08:52:46.668660+00:00", "event": "finish", "available_mb": 4330, "active": 4, "task": "51/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 18.239787500000602, "reason": ""}
+{"utc": "2026-12-31T08:52:46.669660+00:00", "event": "start", "available_mb": 4328, "active": 4, "task": "104729/Z_B1"}
+{"utc": "2026-12-31T08:52:48.084457+00:00", "event": "finish", "available_mb": 4422, "active": 4, "task": "51/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 41.41944479999984, "reason": ""}
+{"utc": "2026-12-31T08:52:48.086457+00:00", "event": "start", "available_mb": 4422, "active": 4, "task": "104729/B2"}
+{"utc": "2026-12-31T08:52:50.067905+00:00", "event": "finish", "available_mb": 4537, "active": 4, "task": "51/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 33.914915100000144, "reason": ""}
+{"utc": "2026-12-31T08:52:50.068905+00:00", "event": "start", "available_mb": 4537, "active": 4, "task": "104729/Z_B2"}
+{"utc": "2026-12-31T08:52:52.716935+00:00", "event": "finish", "available_mb": 4721, "active": 4, "task": "104729/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 17.396538599999985, "reason": ""}
+{"utc": "2026-12-31T08:52:52.718935+00:00", "event": "start", "available_mb": 4721, "active": 4, "task": "104729/X_B3"}
+{"utc": "2026-12-31T08:52:58.952623+00:00", "event": "finish", "available_mb": 4501, "active": 4, "task": "104729/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.279960399999254, "reason": ""}
+{"utc": "2026-12-31T08:52:58.953623+00:00", "event": "start", "available_mb": 4498, "active": 4, "task": "104729/X_B1"}
+{"utc": "2026-12-31T08:53:01.951444+00:00", "event": "finish", "available_mb": 4379, "active": 4, "task": "104729/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.879748100000143, "reason": ""}
+{"utc": "2026-12-31T08:53:01.953444+00:00", "event": "start", "available_mb": 4380, "active": 4, "task": "104729/X_B2"}
+{"utc": "2026-12-31T08:53:02.557248+00:00", "event": "finish", "available_mb": 4494, "active": 4, "task": "104729/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.468210399998497, "reason": ""}
+{"utc": "2026-12-31T08:53:02.559246+00:00", "event": "start", "available_mb": 4495, "active": 4, "task": "104729/C1"}
+{"utc": "2026-12-31T08:53:17.052284+00:00", "event": "finish", "available_mb": 4776, "active": 4, "task": "104729/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.478709400000298, "reason": ""}
+{"utc": "2026-12-31T08:53:17.053284+00:00", "event": "start", "available_mb": 4776, "active": 4, "task": "104729/Z_C1"}
+{"utc": "2026-12-31T08:53:25.538081+00:00", "event": "finish", "available_mb": 5027, "active": 4, "task": "104729/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 39.39214650000031, "reason": ""}
+{"utc": "2026-12-31T08:53:25.539081+00:00", "event": "start", "available_mb": 5027, "active": 4, "task": "104729/C2"}
+{"utc": "2026-12-31T08:53:26.412399+00:00", "event": "finish", "available_mb": 5005, "active": 4, "task": "104729/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 33.691427899999326, "reason": ""}
+{"utc": "2026-12-31T08:53:26.414400+00:00", "event": "start", "available_mb": 5005, "active": 4, "task": "104729/Z_C2"}
+{"utc": "2026-12-31T08:53:27.039223+00:00", "event": "finish", "available_mb": 4973, "active": 4, "task": "104729/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.983413900001324, "reason": ""}
+{"utc": "2026-12-31T08:53:27.040223+00:00", "event": "start", "available_mb": 4973, "active": 4, "task": "104729/X_C1"}
+{"utc": "2026-12-31T08:53:35.209950+00:00", "event": "finish", "available_mb": 4983, "active": 4, "task": "104729/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 33.25372140000036, "reason": ""}
+{"utc": "2026-12-31T08:53:35.211458+00:00", "event": "start", "available_mb": 4983, "active": 4, "task": "104729/L0"}
+{"utc": "2026-12-31T08:53:35.756118+00:00", "event": "finish", "available_mb": 5036, "active": 4, "task": "104729/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.798368499999924, "reason": ""}
+{"utc": "2026-12-31T08:53:35.758011+00:00", "event": "start", "available_mb": 5035, "active": 4, "task": "104729/W0"}
+{"utc": "2026-12-31T08:53:36.719698+00:00", "event": "finish", "available_mb": 4960, "active": 4, "task": "104729/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.303651199999877, "reason": ""}
+{"utc": "2026-12-31T08:53:36.721696+00:00", "event": "start", "available_mb": 4960, "active": 4, "task": "104729/X_C2"}
+{"utc": "2026-12-31T08:53:39.365134+00:00", "event": "finish", "available_mb": 5015, "active": 4, "task": "104729/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.823253299999124, "reason": ""}
+{"utc": "2026-12-31T08:53:39.366134+00:00", "event": "start", "available_mb": 5015, "active": 4, "task": "104729/L1"}
+{"utc": "2026-12-31T08:53:48.836370+00:00", "event": "finish", "available_mb": 4943, "active": 4, "task": "104729/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.074221200000466, "reason": ""}
+{"utc": "2026-12-31T08:53:48.837371+00:00", "event": "start", "available_mb": 4943, "active": 4, "task": "104729/W1"}
+{"utc": "2026-12-31T08:53:59.142526+00:00", "event": "finish", "available_mb": 4782, "active": 4, "task": "104729/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.09917680000035, "reason": ""}
+{"utc": "2026-12-31T08:53:59.143858+00:00", "event": "start", "available_mb": 4782, "active": 4, "task": "104729/L2"}
+{"utc": "2026-12-31T08:54:01.376872+00:00", "event": "finish", "available_mb": 4613, "active": 4, "task": "104729/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.525560800000676, "reason": ""}
+{"utc": "2026-12-31T08:54:01.377875+00:00", "event": "start", "available_mb": 4613, "active": 4, "task": "104729/W2"}
+{"utc": "2026-12-31T08:54:08.803025+00:00", "event": "finish", "available_mb": 4740, "active": 4, "task": "104729/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.07886150000013, "reason": ""}
+{"utc": "2026-12-31T08:54:08.804066+00:00", "event": "start", "available_mb": 4740, "active": 4, "task": "104729/L3"}
+{"utc": "2026-12-31T08:54:16.124985+00:00", "event": "finish", "available_mb": 4744, "active": 4, "task": "104729/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.744536099999095, "reason": ""}
+{"utc": "2026-12-31T08:54:16.126993+00:00", "event": "start", "available_mb": 4744, "active": 4, "task": "104729/W3"}
+{"utc": "2026-12-31T08:54:17.608448+00:00", "event": "finish", "available_mb": 4809, "active": 4, "task": "104729/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 38.23997319999944, "reason": ""}
+{"utc": "2026-12-31T08:54:17.610447+00:00", "event": "start", "available_mb": 4809, "active": 4, "task": "130363/Z_B0"}
+{"utc": "2026-12-31T08:54:18.213276+00:00", "event": "finish", "available_mb": 4991, "active": 4, "task": "104729/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 42.99995339999987, "reason": ""}
+{"utc": "2026-12-31T08:54:18.214276+00:00", "event": "start", "available_mb": 4991, "active": 4, "task": "130363/B1"}
+{"utc": "2026-12-31T08:54:28.694142+00:00", "event": "finish", "available_mb": 4777, "active": 4, "task": "130363/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.081465399998706, "reason": ""}
+{"utc": "2026-12-31T08:54:28.695142+00:00", "event": "start", "available_mb": 4777, "active": 4, "task": "130363/X_B0"}
+{"utc": "2026-12-31T08:54:30.631266+00:00", "event": "finish", "available_mb": 4740, "active": 4, "task": "104729/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.502440300000671, "reason": ""}
+{"utc": "2026-12-31T08:54:30.633316+00:00", "event": "start", "available_mb": 4740, "active": 4, "task": "130363/Z_B1"}
+{"utc": "2026-12-31T08:54:31.034842+00:00", "event": "finish", "available_mb": 4906, "active": 4, "task": "104729/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.888125100000252, "reason": ""}
+{"utc": "2026-12-31T08:54:31.035842+00:00", "event": "start", "available_mb": 4908, "active": 4, "task": "130363/B2"}
+{"utc": "2026-12-31T08:54:31.928825+00:00", "event": "finish", "available_mb": 4959, "active": 4, "task": "130363/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.712235500001043, "reason": ""}
+{"utc": "2026-12-31T08:54:31.930828+00:00", "event": "start", "available_mb": 4960, "active": 4, "task": "130363/Z_B2"}
+{"utc": "2026-12-31T08:54:35.570966+00:00", "event": "finish", "available_mb": 5067, "active": 4, "task": "104729/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.764124999999694, "reason": ""}
+{"utc": "2026-12-31T08:54:35.571966+00:00", "event": "start", "available_mb": 5067, "active": 4, "task": "130363/X_B3"}
+{"utc": "2026-12-31T08:54:41.044379+00:00", "event": "finish", "available_mb": 5014, "active": 4, "task": "130363/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.409652300000744, "reason": ""}
+{"utc": "2026-12-31T08:54:41.045377+00:00", "event": "start", "available_mb": 5014, "active": 4, "task": "130363/X_B1"}
+{"utc": "2026-12-31T08:54:42.144229+00:00", "event": "finish", "available_mb": 4960, "active": 4, "task": "130363/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.21064750000005, "reason": ""}
+{"utc": "2026-12-31T08:54:42.145274+00:00", "event": "start", "available_mb": 4959, "active": 4, "task": "130363/X_B2"}
+{"utc": "2026-12-31T08:54:43.443777+00:00", "event": "finish", "available_mb": 4982, "active": 4, "task": "130363/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.405654700000014, "reason": ""}
+{"utc": "2026-12-31T08:54:43.445419+00:00", "event": "start", "available_mb": 4982, "active": 4, "task": "130363/C1"}
+{"utc": "2026-12-31T08:54:55.848060+00:00", "event": "finish", "available_mb": 4968, "active": 4, "task": "130363/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.400670099999843, "reason": ""}
+{"utc": "2026-12-31T08:54:55.849059+00:00", "event": "start", "available_mb": 4968, "active": 4, "task": "130363/Z_C1"}
+{"utc": "2026-12-31T08:55:02.836272+00:00", "event": "finish", "available_mb": 5029, "active": 4, "task": "130363/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 34.13910429999851, "reason": ""}
+{"utc": "2026-12-31T08:55:02.837872+00:00", "event": "start", "available_mb": 5029, "active": 4, "task": "130363/C2"}
+{"utc": "2026-12-31T08:55:05.513907+00:00", "event": "finish", "available_mb": 4973, "active": 4, "task": "130363/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.66264240000055, "reason": ""}
+{"utc": "2026-12-31T08:55:05.514907+00:00", "event": "start", "available_mb": 4973, "active": 4, "task": "130363/X_C1"}
+{"utc": "2026-12-31T08:55:07.279400+00:00", "event": "finish", "available_mb": 4927, "active": 4, "task": "130363/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.706243300001006, "reason": ""}
+{"utc": "2026-12-31T08:55:07.281426+00:00", "event": "start", "available_mb": 4927, "active": 4, "task": "130363/Z_C2"}
+{"utc": "2026-12-31T08:55:12.528413+00:00", "event": "finish", "available_mb": 4842, "active": 4, "task": "130363/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.380654599999616, "reason": ""}
+{"utc": "2026-12-31T08:55:12.530412+00:00", "event": "start", "available_mb": 4842, "active": 4, "task": "130363/L0"}
+{"utc": "2026-12-31T08:55:14.798808+00:00", "event": "finish", "available_mb": 4750, "active": 4, "task": "130363/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 33.750732500000595, "reason": ""}
+{"utc": "2026-12-31T08:55:14.800806+00:00", "event": "start", "available_mb": 4750, "active": 4, "task": "130363/W0"}
+{"utc": "2026-12-31T08:55:17.139746+00:00", "event": "finish", "available_mb": 4853, "active": 4, "task": "130363/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.300218700000187, "reason": ""}
+{"utc": "2026-12-31T08:55:17.141746+00:00", "event": "start", "available_mb": 4853, "active": 4, "task": "130363/L1"}
+{"utc": "2026-12-31T08:55:17.692561+00:00", "event": "finish", "available_mb": 4907, "active": 4, "task": "130363/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.409902400000647, "reason": ""}
+{"utc": "2026-12-31T08:55:17.694568+00:00", "event": "start", "available_mb": 4907, "active": 4, "task": "130363/X_C2"}
+{"utc": "2026-12-31T08:55:29.142358+00:00", "event": "finish", "available_mb": 4259, "active": 4, "task": "130363/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 14.338709699999526, "reason": ""}
+{"utc": "2026-12-31T08:55:29.144362+00:00", "event": "start", "available_mb": 4260, "active": 4, "task": "130363/W1"}
+{"utc": "2026-12-31T08:55:42.002761+00:00", "event": "finish", "available_mb": 4202, "active": 4, "task": "130363/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.854837300001236, "reason": ""}
+{"utc": "2026-12-31T08:55:42.003762+00:00", "event": "start", "available_mb": 4202, "active": 4, "task": "130363/L2"}
+{"utc": "2026-12-31T08:55:42.540846+00:00", "event": "finish", "available_mb": 4208, "active": 4, "task": "130363/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 37.022816599999715, "reason": ""}
+{"utc": "2026-12-31T08:55:42.541844+00:00", "event": "start", "available_mb": 4208, "active": 4, "task": "130363/W2"}
+{"utc": "2026-12-31T08:55:52.956491+00:00", "event": "finish", "available_mb": 4485, "active": 4, "task": "130363/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 35.24837479999951, "reason": ""}
+{"utc": "2026-12-31T08:55:52.957995+00:00", "event": "start", "available_mb": 4485, "active": 4, "task": "130363/L3"}
+{"utc": "2026-12-31T08:55:56.109481+00:00", "event": "finish", "available_mb": 4379, "active": 4, "task": "130363/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.565891000000192, "reason": ""}
+{"utc": "2026-12-31T08:55:56.111489+00:00", "event": "start", "available_mb": 4388, "active": 4, "task": "130363/W3"}
+{"utc": "2026-12-31T08:56:01.376010+00:00", "event": "finish", "available_mb": 4589, "active": 4, "task": "130363/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 44.23261679999996, "reason": ""}
+{"utc": "2026-12-31T08:56:01.378011+00:00", "event": "start", "available_mb": 4589, "active": 4, "task": "155921/Z_B0"}
+{"utc": "2026-12-31T08:56:02.208075+00:00", "event": "finish", "available_mb": 4773, "active": 4, "task": "130363/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 49.67489940000087, "reason": ""}
+{"utc": "2026-12-31T08:56:02.209075+00:00", "event": "start", "available_mb": 4773, "active": 4, "task": "155921/B1"}
+{"utc": "2026-12-31T08:56:08.993747+00:00", "event": "finish", "available_mb": 4691, "active": 4, "task": "130363/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.880929599999945, "reason": ""}
+{"utc": "2026-12-31T08:56:08.994747+00:00", "event": "start", "available_mb": 4691, "active": 4, "task": "155921/Z_B1"}
+{"utc": "2026-12-31T08:56:12.111314+00:00", "event": "finish", "available_mb": 4609, "active": 4, "task": "155921/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.731417200000578, "reason": ""}
+{"utc": "2026-12-31T08:56:12.112342+00:00", "event": "start", "available_mb": 4609, "active": 4, "task": "155921/X_B0"}
+{"utc": "2026-12-31T08:56:14.431030+00:00", "event": "finish", "available_mb": 4609, "active": 4, "task": "130363/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.42479009999988, "reason": ""}
+{"utc": "2026-12-31T08:56:14.433030+00:00", "event": "start", "available_mb": 4609, "active": 4, "task": "155921/B2"}
+{"utc": "2026-12-31T08:56:15.458802+00:00", "event": "finish", "available_mb": 4681, "active": 4, "task": "155921/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.247329399999217, "reason": ""}
+{"utc": "2026-12-31T08:56:15.459802+00:00", "event": "start", "available_mb": 4681, "active": 4, "task": "155921/Z_B2"}
+{"utc": "2026-12-31T08:56:19.660370+00:00", "event": "finish", "available_mb": 4734, "active": 4, "task": "155921/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.663177300000825, "reason": ""}
+{"utc": "2026-12-31T08:56:19.662296+00:00", "event": "start", "available_mb": 4734, "active": 4, "task": "155921/X_B1"}
+{"utc": "2026-12-31T08:56:19.754357+00:00", "event": "finish", "available_mb": 4907, "active": 4, "task": "130363/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 26.79414149999866, "reason": ""}
+{"utc": "2026-12-31T08:56:19.755364+00:00", "event": "start", "available_mb": 4907, "active": 4, "task": "155921/X_B3"}
+{"utc": "2026-12-31T08:56:25.531639+00:00", "event": "finish", "available_mb": 4683, "active": 4, "task": "155921/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.069027100000312, "reason": ""}
+{"utc": "2026-12-31T08:56:25.532596+00:00", "event": "start", "available_mb": 4683, "active": 4, "task": "155921/X_B2"}
+{"utc": "2026-12-31T08:56:27.027304+00:00", "event": "finish", "available_mb": 4738, "active": 4, "task": "155921/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.5925600999999, "reason": ""}
+{"utc": "2026-12-31T08:56:27.028304+00:00", "event": "start", "available_mb": 4738, "active": 4, "task": "155921/C1"}
+{"utc": "2026-12-31T08:56:39.562140+00:00", "event": "finish", "available_mb": 4710, "active": 4, "task": "155921/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.53054979999979, "reason": ""}
+{"utc": "2026-12-31T08:56:39.563138+00:00", "event": "start", "available_mb": 4710, "active": 4, "task": "155921/Z_C1"}
+{"utc": "2026-12-31T08:56:46.076612+00:00", "event": "finish", "available_mb": 4684, "active": 4, "task": "155921/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 33.96290650000083, "reason": ""}
+{"utc": "2026-12-31T08:56:46.078613+00:00", "event": "start", "available_mb": 4684, "active": 4, "task": "155921/C2"}
+{"utc": "2026-12-31T08:56:49.518528+00:00", "event": "finish", "available_mb": 4924, "active": 4, "task": "155921/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.952851800000644, "reason": ""}
+{"utc": "2026-12-31T08:56:49.519528+00:00", "event": "start", "available_mb": 4924, "active": 4, "task": "155921/X_C1"}
+{"utc": "2026-12-31T08:56:51.637199+00:00", "event": "finish", "available_mb": 4828, "active": 4, "task": "155921/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.87914389999969, "reason": ""}
+{"utc": "2026-12-31T08:56:51.638197+00:00", "event": "start", "available_mb": 4828, "active": 4, "task": "155921/Z_C2"}
+{"utc": "2026-12-31T08:56:53.687987+00:00", "event": "finish", "available_mb": 4944, "active": 4, "task": "155921/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 34.0235475999998, "reason": ""}
+{"utc": "2026-12-31T08:56:53.688988+00:00", "event": "start", "available_mb": 4944, "active": 4, "task": "155921/L0"}
+{"utc": "2026-12-31T08:56:58.311890+00:00", "event": "finish", "available_mb": 4922, "active": 4, "task": "155921/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.77693270000054, "reason": ""}
+{"utc": "2026-12-31T08:56:58.312888+00:00", "event": "start", "available_mb": 4922, "active": 4, "task": "155921/W0"}
+{"utc": "2026-12-31T08:56:59.545675+00:00", "event": "finish", "available_mb": 5066, "active": 4, "task": "155921/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.465052499999729, "reason": ""}
+{"utc": "2026-12-31T08:56:59.546672+00:00", "event": "start", "available_mb": 5066, "active": 4, "task": "155921/L1"}
+{"utc": "2026-12-31T08:57:01.092951+00:00", "event": "finish", "available_mb": 5113, "active": 4, "task": "155921/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.451944500000536, "reason": ""}
+{"utc": "2026-12-31T08:57:01.094957+00:00", "event": "start", "available_mb": 5116, "active": 4, "task": "155921/X_C2"}
+{"utc": "2026-12-31T08:57:10.171591+00:00", "event": "finish", "available_mb": 5130, "active": 4, "task": "155921/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.855026700000963, "reason": ""}
+{"utc": "2026-12-31T08:57:10.172589+00:00", "event": "start", "available_mb": 5130, "active": 4, "task": "155921/W1"}
+{"utc": "2026-12-31T08:57:19.900237+00:00", "event": "finish", "available_mb": 4820, "active": 4, "task": "155921/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.378450800000792, "reason": ""}
+{"utc": "2026-12-31T08:57:19.901237+00:00", "event": "start", "available_mb": 4820, "active": 4, "task": "155921/L2"}
+{"utc": "2026-12-31T08:57:21.767990+00:00", "event": "finish", "available_mb": 4742, "active": 4, "task": "155921/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.592970900001092, "reason": ""}
+{"utc": "2026-12-31T08:57:21.768991+00:00", "event": "start", "available_mb": 4742, "active": 4, "task": "155921/W2"}
+{"utc": "2026-12-31T08:57:31.458200+00:00", "event": "finish", "available_mb": 5012, "active": 4, "task": "155921/L0", "attempt": 1, "state": "failed", "rc": 1, "seconds": 37.76793429999998, "reason": "oject\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 71, in run\n    cols,edges,ev=fresh.make(dest,flags,{'start':start},[('local',dest,reader)])\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\fresh.py\", line 105, in make\n    edges=conflict_graph(dest,cols,membership,relax)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\fresh.py\", line 98, in conflict_graph\n    require(relax,('undecided pairs',len(pending)))\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: ('undecided pairs', 1)\n"}
+{"utc": "2026-12-31T08:57:31.460199+00:00", "event": "start", "available_mb": 5012, "active": 4, "task": "155921/L3"}
+{"utc": "2026-12-31T08:57:32.052377+00:00", "event": "finish", "available_mb": 5096, "active": 4, "task": "155921/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.955876900001385, "reason": ""}
+{"utc": "2026-12-31T08:57:32.053361+00:00", "event": "start", "available_mb": 5096, "active": 4, "task": "155921/W3"}
+{"utc": "2026-12-31T08:57:35.107454+00:00", "event": "finish", "available_mb": 5193, "active": 4, "task": "155921/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.336500800000067, "reason": ""}
+{"utc": "2026-12-31T08:57:35.108426+00:00", "event": "start", "available_mb": 5194, "active": 4, "task": "181081/Z_B0"}
+{"utc": "2026-12-31T08:57:35.193953+00:00", "event": "finish", "available_mb": 5357, "active": 4, "task": "155921/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 35.64424809999946, "reason": ""}
+{"utc": "2026-12-31T08:57:35.195949+00:00", "event": "start", "available_mb": 5357, "active": 4, "task": "181081/B1"}
+{"utc": "2026-12-31T08:57:44.847070+00:00", "event": "finish", "available_mb": 4960, "active": 4, "task": "181081/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.737417800000912, "reason": ""}
+{"utc": "2026-12-31T08:57:44.848088+00:00", "event": "start", "available_mb": 4962, "active": 4, "task": "181081/X_B0"}
+{"utc": "2026-12-31T08:57:45.006021+00:00", "event": "finish", "available_mb": 5067, "active": 4, "task": "155921/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.950534600000537, "reason": ""}
+{"utc": "2026-12-31T08:57:45.007535+00:00", "event": "start", "available_mb": 5067, "active": 4, "task": "181081/Z_B1"}
+{"utc": "2026-12-31T08:57:47.654981+00:00", "event": "finish", "available_mb": 5082, "active": 4, "task": "181081/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.457051800000045, "reason": ""}
+{"utc": "2026-12-31T08:57:47.655982+00:00", "event": "start", "available_mb": 5082, "active": 4, "task": "181081/B2"}
+{"utc": "2026-12-31T08:57:49.568838+00:00", "event": "finish", "available_mb": 5067, "active": 4, "task": "155921/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 29.654833200000212, "reason": ""}
+{"utc": "2026-12-31T08:57:49.569833+00:00", "event": "start", "available_mb": 5066, "active": 4, "task": "181081/Z_B2"}
+{"utc": "2026-12-31T08:57:54.750968+00:00", "event": "finish", "available_mb": 4955, "active": 4, "task": "181081/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.741830400000254, "reason": ""}
+{"utc": "2026-12-31T08:57:54.751968+00:00", "event": "start", "available_mb": 4954, "active": 4, "task": "181081/X_B1"}
+{"utc": "2026-12-31T08:57:57.032397+00:00", "event": "finish", "available_mb": 5055, "active": 4, "task": "155921/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 25.570419700001366, "reason": ""}
+{"utc": "2026-12-31T08:57:57.033348+00:00", "event": "start", "available_mb": 5055, "active": 4, "task": "181081/X_B3"}
+{"utc": "2026-12-31T08:57:59.940299+00:00", "event": "finish", "available_mb": 5055, "active": 4, "task": "181081/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.282659200000126, "reason": ""}
+{"utc": "2026-12-31T08:57:59.942299+00:00", "event": "start", "available_mb": 5055, "active": 4, "task": "181081/C1"}
+{"utc": "2026-12-31T08:58:00.010307+00:00", "event": "finish", "available_mb": 5173, "active": 4, "task": "181081/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.437285699999848, "reason": ""}
+{"utc": "2026-12-31T08:58:00.012308+00:00", "event": "start", "available_mb": 5172, "active": 4, "task": "181081/X_B2"}
+{"utc": "2026-12-31T08:58:12.246702+00:00", "event": "finish", "available_mb": 4984, "active": 4, "task": "181081/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.302299999999377, "reason": ""}
+{"utc": "2026-12-31T08:58:12.247710+00:00", "event": "start", "available_mb": 4984, "active": 4, "task": "181081/Z_C1"}
+{"utc": "2026-12-31T08:58:15.747038+00:00", "event": "finish", "available_mb": 5014, "active": 4, "task": "181081/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.896619099999953, "reason": ""}
+{"utc": "2026-12-31T08:58:15.748034+00:00", "event": "start", "available_mb": 5014, "active": 4, "task": "181081/C2"}
+{"utc": "2026-12-31T08:58:21.036486+00:00", "event": "finish", "available_mb": 5059, "active": 4, "task": "181081/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 8.786930199999915, "reason": ""}
+{"utc": "2026-12-31T08:58:21.037593+00:00", "event": "start", "available_mb": 5059, "active": 4, "task": "181081/X_C1"}
+{"utc": "2026-12-31T08:58:25.257650+00:00", "event": "finish", "available_mb": 4940, "active": 4, "task": "181081/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.502420599999823, "reason": ""}
+{"utc": "2026-12-31T08:58:25.258648+00:00", "event": "start", "available_mb": 4940, "active": 4, "task": "181081/Z_C2"}
+{"utc": "2026-12-31T08:58:25.531942+00:00", "event": "finish", "available_mb": 5041, "active": 4, "task": "181081/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 28.49639980000029, "reason": ""}
+{"utc": "2026-12-31T08:58:25.532954+00:00", "event": "start", "available_mb": 5041, "active": 4, "task": "181081/L0"}
+{"utc": "2026-12-31T08:58:28.474116+00:00", "event": "finish", "available_mb": 5104, "active": 4, "task": "181081/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.722861300000659, "reason": ""}
+{"utc": "2026-12-31T08:58:28.475116+00:00", "event": "start", "available_mb": 5104, "active": 4, "task": "181081/W0"}
+{"utc": "2026-12-31T08:58:30.472440+00:00", "event": "finish", "available_mb": 5089, "active": 4, "task": "181081/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.45777690000068, "reason": ""}
+{"utc": "2026-12-31T08:58:30.473440+00:00", "event": "start", "available_mb": 5089, "active": 4, "task": "181081/L1"}
+{"utc": "2026-12-31T08:58:34.374855+00:00", "event": "finish", "available_mb": 5102, "active": 4, "task": "181081/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.11479429999963, "reason": ""}
+{"utc": "2026-12-31T08:58:34.375849+00:00", "event": "start", "available_mb": 5102, "active": 4, "task": "181081/X_C2"}
+{"utc": "2026-12-31T08:58:39.373148+00:00", "event": "finish", "available_mb": 4996, "active": 4, "task": "181081/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.895806700000321, "reason": ""}
+{"utc": "2026-12-31T08:58:39.374151+00:00", "event": "start", "available_mb": 4995, "active": 4, "task": "181081/W1"}
+{"utc": "2026-12-31T08:58:50.172178+00:00", "event": "finish", "available_mb": 4890, "active": 4, "task": "181081/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.793863000000783, "reason": ""}
+{"utc": "2026-12-31T08:58:50.173172+00:00", "event": "start", "available_mb": 4890, "active": 4, "task": "181081/L2"}
+{"utc": "2026-12-31T08:58:50.186793+00:00", "event": "finish", "available_mb": 4888, "active": 4, "task": "181081/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 29.147513199999594, "reason": ""}
+{"utc": "2026-12-31T08:58:50.187792+00:00", "event": "start", "available_mb": 4888, "active": 4, "task": "181081/W2"}
+{"utc": "2026-12-31T08:59:02.966767+00:00", "event": "finish", "available_mb": 4735, "active": 4, "task": "181081/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.776689199999964, "reason": ""}
+{"utc": "2026-12-31T08:59:02.967760+00:00", "event": "start", "available_mb": 4735, "active": 4, "task": "181081/L3"}
+{"utc": "2026-12-31T08:59:04.645573+00:00", "event": "finish", "available_mb": 4754, "active": 4, "task": "181081/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.257597499999974, "reason": ""}
+{"utc": "2026-12-31T08:59:04.647572+00:00", "event": "start", "available_mb": 4754, "active": 4, "task": "181081/W3"}
+{"utc": "2026-12-31T08:59:06.522327+00:00", "event": "finish", "available_mb": 4906, "active": 4, "task": "181081/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 40.98796500000026, "reason": ""}
+{"utc": "2026-12-31T08:59:06.523328+00:00", "event": "start", "available_mb": 4903, "active": 4, "task": "205019/Z_B0"}
+{"utc": "2026-12-31T08:59:07.052371+00:00", "event": "finish", "available_mb": 5068, "active": 4, "task": "181081/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 36.577993400000196, "reason": ""}
+{"utc": "2026-12-31T08:59:07.054382+00:00", "event": "start", "available_mb": 5068, "active": 4, "task": "205019/B1"}
+{"utc": "2026-12-31T08:59:16.512734+00:00", "event": "finish", "available_mb": 4869, "active": 4, "task": "205019/Z_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.987126800000624, "reason": ""}
+{"utc": "2026-12-31T08:59:16.513733+00:00", "event": "start", "available_mb": 4872, "active": 4, "task": "205019/X_B0"}
+{"utc": "2026-12-31T08:59:16.943967+00:00", "event": "finish", "available_mb": 4905, "active": 4, "task": "181081/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.294858799999929, "reason": ""}
+{"utc": "2026-12-31T08:59:16.944968+00:00", "event": "start", "available_mb": 4905, "active": 4, "task": "205019/Z_B1"}
+{"utc": "2026-12-31T08:59:19.606836+00:00", "event": "finish", "available_mb": 4911, "active": 4, "task": "205019/B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.55088440000145, "reason": ""}
+{"utc": "2026-12-31T08:59:19.607836+00:00", "event": "start", "available_mb": 4911, "active": 4, "task": "205019/B2"}
+{"utc": "2026-12-31T08:59:19.990715+00:00", "event": "finish", "available_mb": 5082, "active": 4, "task": "181081/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 29.815165300000444, "reason": ""}
+{"utc": "2026-12-31T08:59:19.991724+00:00", "event": "start", "available_mb": 5082, "active": 4, "task": "205019/Z_B2"}
+{"utc": "2026-12-31T08:59:26.901136+00:00", "event": "finish", "available_mb": 4951, "active": 4, "task": "205019/Z_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.95455740000034, "reason": ""}
+{"utc": "2026-12-31T08:59:26.902048+00:00", "event": "start", "available_mb": 4951, "active": 4, "task": "205019/X_B1"}
+{"utc": "2026-12-31T08:59:28.191667+00:00", "event": "finish", "available_mb": 5006, "active": 4, "task": "181081/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 25.22109569999884, "reason": ""}
+{"utc": "2026-12-31T08:59:28.192651+00:00", "event": "start", "available_mb": 5006, "active": 4, "task": "205019/X_B3"}
+{"utc": "2026-12-31T08:59:29.725429+00:00", "event": "finish", "available_mb": 4954, "active": 4, "task": "205019/Z_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.731882499998392, "reason": ""}
+{"utc": "2026-12-31T08:59:29.726434+00:00", "event": "start", "available_mb": 4954, "active": 4, "task": "205019/X_B2"}
+{"utc": "2026-12-31T08:59:31.616338+00:00", "event": "finish", "available_mb": 4998, "active": 4, "task": "205019/B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.007075200001054, "reason": ""}
+{"utc": "2026-12-31T08:59:31.617330+00:00", "event": "start", "available_mb": 4998, "active": 4, "task": "205019/C1"}
+{"utc": "2026-12-31T08:59:43.800434+00:00", "event": "finish", "available_mb": 4928, "active": 4, "task": "205019/C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 12.180817399999796, "reason": ""}
+{"utc": "2026-12-31T08:59:43.801474+00:00", "event": "start", "available_mb": 4928, "active": 4, "task": "205019/Z_C1"}
+{"utc": "2026-12-31T08:59:48.857679+00:00", "event": "finish", "available_mb": 4928, "active": 4, "task": "205019/X_B0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.3418604999988, "reason": ""}
+{"utc": "2026-12-31T08:59:48.858597+00:00", "event": "start", "available_mb": 4928, "active": 4, "task": "205019/C2"}
+{"utc": "2026-12-31T08:59:53.084552+00:00", "event": "finish", "available_mb": 4902, "active": 4, "task": "205019/Z_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.280738500001462, "reason": ""}
+{"utc": "2026-12-31T08:59:53.085554+00:00", "event": "start", "available_mb": 4902, "active": 4, "task": "205019/X_C1"}
+{"utc": "2026-12-31T08:59:57.827879+00:00", "event": "finish", "available_mb": 4980, "active": 4, "task": "205019/X_B3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 29.63313389999894, "reason": ""}
+{"utc": "2026-12-31T08:59:57.828880+00:00", "event": "start", "available_mb": 4980, "active": 4, "task": "205019/Z_C2"}
+{"utc": "2026-12-31T08:59:59.476890+00:00", "event": "finish", "available_mb": 4951, "active": 4, "task": "205019/X_B1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 32.57227100000091, "reason": ""}
+{"utc": "2026-12-31T08:59:59.478896+00:00", "event": "start", "available_mb": 4951, "active": 4, "task": "205019/L0"}
+{"utc": "2026-12-31T08:59:59.997147+00:00", "event": "finish", "available_mb": 4990, "active": 4, "task": "205019/X_B2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 30.26829970000108, "reason": ""}
+{"utc": "2026-12-31T08:59:59.998146+00:00", "event": "start", "available_mb": 4990, "active": 4, "task": "205019/W0"}
+{"utc": "2026-12-31T09:00:01.970990+00:00", "event": "finish", "available_mb": 5024, "active": 4, "task": "205019/C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.100988800000778, "reason": ""}
+{"utc": "2026-12-31T09:00:01.972032+00:00", "event": "start", "available_mb": 5024, "active": 4, "task": "205019/L1"}
+{"utc": "2026-12-31T09:00:07.720500+00:00", "event": "finish", "available_mb": 4709, "active": 4, "task": "205019/Z_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 9.889756700000362, "reason": ""}
+{"utc": "2026-12-31T09:00:07.721503+00:00", "event": "start", "available_mb": 4709, "active": 4, "task": "205019/X_C2"}
+{"utc": "2026-12-31T09:00:11.695050+00:00", "event": "finish", "available_mb": 4661, "active": 4, "task": "205019/W0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.694786699999895, "reason": ""}
+{"utc": "2026-12-31T09:00:11.697045+00:00", "event": "start", "available_mb": 4661, "active": 4, "task": "205019/W1"}
+{"utc": "2026-12-31T09:00:22.531395+00:00", "event": "finish", "available_mb": 4712, "active": 4, "task": "205019/W1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 10.832911199999216, "reason": ""}
+{"utc": "2026-12-31T09:00:22.532396+00:00", "event": "start", "available_mb": 4716, "active": 4, "task": "205019/L2"}
+{"utc": "2026-12-31T09:00:24.932834+00:00", "event": "finish", "available_mb": 4443, "active": 4, "task": "205019/X_C1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.84447089999958, "reason": ""}
+{"utc": "2026-12-31T09:00:24.934835+00:00", "event": "start", "available_mb": 4443, "active": 4, "task": "205019/W2"}
+{"utc": "2026-12-31T09:00:38.207590+00:00", "event": "finish", "available_mb": 4544, "active": 4, "task": "205019/W2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 13.270751299998665, "reason": ""}
+{"utc": "2026-12-31T09:00:38.208589+00:00", "event": "start", "available_mb": 4545, "active": 4, "task": "205019/L3"}
+{"utc": "2026-12-31T09:00:39.558077+00:00", "event": "finish", "available_mb": 4587, "active": 4, "task": "205019/X_C2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.83400950000032, "reason": ""}
+{"utc": "2026-12-31T09:00:39.559040+00:00", "event": "start", "available_mb": 4586, "active": 4, "task": "205019/W3"}
+{"utc": "2026-12-31T09:00:40.228639+00:00", "event": "finish", "available_mb": 4797, "active": 4, "task": "205019/L1", "attempt": 1, "state": "ok", "rc": 0, "seconds": 38.25460230000135, "reason": ""}
+{"utc": "2026-12-31T09:00:40.231640+00:00", "event": "preserved_attempt", "task": "155921/L0", "archive": "08_Results/formal/interrupted/155921-L0-1798707640229639500"}
+{"utc": "2026-12-31T09:00:40.232640+00:00", "event": "start", "available_mb": 4797, "active": 4, "task": "155921/L0"}
+{"utc": "2026-12-31T09:00:42.477767+00:00", "event": "finish", "available_mb": 4873, "active": 4, "task": "205019/L0", "attempt": 1, "state": "ok", "rc": 0, "seconds": 42.9969643000004, "reason": ""}
+{"utc": "2026-12-31T09:00:42.478767+00:00", "event": "start", "available_mb": 4873, "active": 4, "task": "8854/geometric"}
+{"utc": "2026-12-31T09:00:51.244479+00:00", "event": "finish", "available_mb": 4636, "active": 4, "task": "205019/W3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 11.683589599999323, "reason": ""}
+{"utc": "2026-12-31T09:00:51.245400+00:00", "event": "start", "available_mb": 4636, "active": 4, "task": "1144/geometric"}
+{"utc": "2026-12-31T09:00:53.731778+00:00", "event": "finish", "available_mb": 4720, "active": 4, "task": "205019/L2", "attempt": 1, "state": "ok", "rc": 0, "seconds": 31.19765820000066, "reason": ""}
+{"utc": "2026-12-31T09:01:02.744150+00:00", "event": "finish", "available_mb": 4564, "active": 3, "task": "205019/L3", "attempt": 1, "state": "ok", "rc": 0, "seconds": 24.532886299999518, "reason": ""}
+{"utc": "2026-12-31T09:01:07.556017+00:00", "event": "finish", "available_mb": 4892, "active": 2, "task": "8854/geometric", "attempt": 1, "state": "failed", "rc": 1, "seconds": 25.075184799999988, "reason": "\", line 1, in <module>\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 145, in main\n    result=run(root,job,config)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 168, in run\n    require(abs(out['D7']['max_loss_db']-peak)<1e-9,'peak result mismatch')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: peak result mismatch\n"}
+{"utc": "2026-12-31T09:01:07.557019+00:00", "event": "start", "available_mb": 4896, "active": 2, "task": "261/geometric"}
+{"utc": "2026-12-31T09:01:14.068248+00:00", "event": "finish", "available_mb": 4853, "active": 2, "task": "1144/geometric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 22.820615099999486, "reason": ""}
+{"utc": "2026-12-31T09:01:14.069268+00:00", "event": "start", "available_mb": 4853, "active": 2, "task": "11/geometric"}
+{"utc": "2026-12-31T09:01:15.997533+00:00", "event": "finish", "available_mb": 4964, "active": 2, "task": "155921/L0", "attempt": 2, "state": "failed", "rc": 1, "seconds": 35.76351389999945, "reason": "oject\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 71, in run\n    cols,edges,ev=fresh.make(dest,flags,{'start':start},[('local',dest,reader)])\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\fresh.py\", line 105, in make\n    edges=conflict_graph(dest,cols,membership,relax)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\fresh.py\", line 98, in conflict_graph\n    require(relax,('undecided pairs',len(pending)))\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: ('undecided pairs', 1)\n"}
+{"utc": "2026-12-31T09:01:32.182683+00:00", "event": "finish", "available_mb": 5094, "active": 1, "task": "261/geometric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 24.62342659999922, "reason": ""}
+{"utc": "2026-12-31T09:01:32.183738+00:00", "event": "start", "available_mb": 5094, "active": 1, "task": "51/geometric"}
+{"utc": "2026-12-31T09:01:36.271175+00:00", "event": "finish", "available_mb": 5163, "active": 1, "task": "11/geometric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 22.200170899999648, "reason": ""}
+{"utc": "2026-12-31T09:01:36.272099+00:00", "event": "start", "available_mb": 5163, "active": 1, "task": "104729/geometric"}
+{"utc": "2026-12-31T09:01:47.672394+00:00", "event": "finish", "available_mb": 5153, "active": 1, "task": "51/geometric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 15.48727719999988, "reason": ""}
+{"utc": "2026-12-31T09:01:47.673397+00:00", "event": "start", "available_mb": 5153, "active": 1, "task": "130363/geometric"}
+{"utc": "2026-12-31T09:01:56.829055+00:00", "event": "finish", "available_mb": 5148, "active": 1, "task": "104729/geometric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 20.555234699999346, "reason": ""}
+{"utc": "2026-12-31T09:01:56.829055+00:00", "event": "start", "available_mb": 5147, "active": 1, "task": "155921/geometric"}
+{"utc": "2026-12-31T09:02:08.085816+00:00", "event": "finish", "available_mb": 5642, "active": 1, "task": "155921/geometric", "attempt": 1, "state": "failed", "rc": 1, "seconds": 11.25436499999887, "reason": "Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 150, in run\n    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 114, in publish\n    require(sel is not None,'infeasible common budget')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: infeasible common budget\n"}
+{"utc": "2026-12-31T09:02:08.086743+00:00", "event": "start", "available_mb": 5647, "active": 1, "task": "181081/geometric"}
+{"utc": "2026-12-31T09:02:08.397016+00:00", "event": "finish", "available_mb": 5778, "active": 1, "task": "130363/geometric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 20.721582100000887, "reason": ""}
+{"utc": "2026-12-31T09:02:08.397016+00:00", "event": "start", "available_mb": 5780, "active": 1, "task": "205019/geometric"}
+{"utc": "2026-12-31T09:02:21.111730+00:00", "event": "finish", "available_mb": 5504, "active": 1, "task": "205019/geometric", "attempt": 1, "state": "failed", "rc": 1, "seconds": 12.712335400001393, "reason": "Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 150, in run\n    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 114, in publish\n    require(sel is not None,'infeasible common budget')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: infeasible common budget\n"}
+{"utc": "2026-12-31T09:02:21.113767+00:00", "event": "preserved_attempt", "task": "8854/geometric", "archive": "08_Results/formal/interrupted/8854-geometric-1798707741112658000"}
+{"utc": "2026-12-31T09:02:21.114730+00:00", "event": "start", "available_mb": 5503, "active": 1, "task": "8854/geometric"}
+{"utc": "2026-12-31T09:02:31.753742+00:00", "event": "finish", "available_mb": 5471, "active": 1, "task": "181081/geometric", "attempt": 1, "state": "ok", "rc": 0, "seconds": 23.665684200001124, "reason": ""}
+{"utc": "2026-12-31T09:02:31.756749+00:00", "event": "preserved_attempt", "task": "155921/geometric", "archive": "08_Results/formal/interrupted/155921-geometric-1798707751754743900"}
+{"utc": "2026-12-31T09:02:31.757760+00:00", "event": "start", "available_mb": 5471, "active": 1, "task": "155921/geometric"}
+{"utc": "2026-12-31T09:02:43.019530+00:00", "event": "finish", "available_mb": 5520, "active": 1, "task": "155921/geometric", "attempt": 2, "state": "failed", "rc": 1, "seconds": 11.260356200000388, "reason": "Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 150, in run\n    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 114, in publish\n    require(sel is not None,'infeasible common budget')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: infeasible common budget\n"}
+{"utc": "2026-12-31T09:02:43.021485+00:00", "event": "preserved_attempt", "task": "205019/geometric", "archive": "08_Results/formal/interrupted/205019-geometric-1798707763020474800"}
+{"utc": "2026-12-31T09:02:43.022554+00:00", "event": "start", "available_mb": 5519, "active": 1, "task": "205019/geometric"}
+{"utc": "2026-12-31T09:02:44.312912+00:00", "event": "finish", "available_mb": 5532, "active": 1, "task": "8854/geometric", "attempt": 2, "state": "failed", "rc": 1, "seconds": 23.196542800000316, "reason": "\", line 1, in <module>\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 145, in main\n    result=run(root,job,config)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 168, in run\n    require(abs(out['D7']['max_loss_db']-peak)<1e-9,'peak result mismatch')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: peak result mismatch\n"}
+{"utc": "2026-12-31T09:02:54.641754+00:00", "event": "finish", "available_mb": 5769, "active": 0, "task": "205019/geometric", "attempt": 2, "state": "failed", "rc": 1, "seconds": 11.617174500001056, "reason": "Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 150, in run\n    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 114, in publish\n    require(sel is not None,'infeasible common budget')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: infeasible common budget\n"}
+{"utc": "2026-12-31T09:02:54.644699+00:00", "event": "queue_end", "available_mb": 5769, "active": 0, "scope": 467, "skip": 279, "states": {"ok": 463, "failed": 4}, "runtime_s": 977.3521641999996}

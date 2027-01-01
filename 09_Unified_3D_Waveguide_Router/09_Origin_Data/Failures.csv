@@ -1,0 +1,9 @@
+﻿task,attempt,status,elapsed_s,utc,final_task_status,reason,log
+155921/L0,1,failed,37.76793429999998,2026-12-31T08:57:31.458200+00:00,failed,"ValueError(""('undecided pairs', 1)"")",08_Results/formal/155921/L0
+8854/geometric,1,failed,25.075184799999988,2026-12-31T09:01:07.556017+00:00,failed,ValueError('peak result mismatch'),08_Results/formal/8854/geometric
+155921/L0,2,failed,35.76351389999945,2026-12-31T09:01:15.997533+00:00,failed,"ValueError(""('undecided pairs', 1)"")",08_Results/formal/155921/L0
+155921/geometric,1,failed,11.25436499999887,2026-12-31T09:02:08.085816+00:00,failed,ValueError('infeasible common budget'),08_Results/formal/155921/geometric
+205019/geometric,1,failed,12.712335400001393,2026-12-31T09:02:21.111730+00:00,failed,ValueError('infeasible common budget'),08_Results/formal/205019/geometric
+155921/geometric,2,failed,11.260356200000388,2026-12-31T09:02:43.019530+00:00,failed,ValueError('infeasible common budget'),08_Results/formal/155921/geometric
+8854/geometric,2,failed,23.196542800000316,2026-12-31T09:02:44.312912+00:00,failed,ValueError('peak result mismatch'),08_Results/formal/8854/geometric
+205019/geometric,2,failed,11.617174500001056,2026-12-31T09:02:54.641754+00:00,failed,ValueError('infeasible common budget'),08_Results/formal/205019/geometric

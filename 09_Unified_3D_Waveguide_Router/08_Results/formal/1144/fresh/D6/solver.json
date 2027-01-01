@@ -1,0 +1,47 @@
+{
+  "arm": "D6",
+  "domain": "new",
+  "options_sha256": "286b842ee292aa41383d2d06b8653e58b15f6d1cf0a70309a6255fc09524dbbc",
+  "edges_sha256": "f899b983d028fdb9d74b3d7ec88721ee36ac6a251a42704f217e3932414e5ccb",
+  "n_options": 8573,
+  "n_edges": 74414,
+  "runtime_s": 1.8087718000006134,
+  "solver_s": 1.7901230000006763,
+  "budget": 1835,
+  "solver_gap": 0.0,
+  "optimal": true,
+  "stages": [
+    {
+      "stage": "mean",
+      "seconds": 1.7901230000006763,
+      "status": 0,
+      "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+      "optimal": true,
+      "budget": 1835,
+      "length_score": null,
+      "cap_db": null,
+      "options": {
+        "mip_rel_gap": 0.0,
+        "presolve": true,
+        "threads": 1,
+        "random_seed": 0,
+        "time_limit": 1800.0
+      },
+      "objective_offset": 807410970130.0,
+      "reduced_objective": 11835049034.0,
+      "dual_reduced": 11835049034.0,
+      "gap": 0.0,
+      "nodes": 1.0,
+      "dual_full": 819246019164.0,
+      "primal_full": 819246019164.0,
+      "integer_reduced": 11835049034,
+      "rounding_residual": 0.0,
+      "max_binary_error": 0.0,
+      "integer_bound_distance": 0.0
+    }
+  ],
+  "unit": "1e-9 dB",
+  "max_price_error_db": 5.551115123125783e-16,
+  "max_length_error_mm": 1.1368683772161603e-13,
+  "geometry_sha256": "18439c48d0cf5e8b7dea415d84ddea7f2610b22456b649937b973021c9d9fcc5"
+}

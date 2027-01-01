@@ -1,0 +1,99 @@
+{
+  "version": "1.0",
+  "seeds": [
+    8854,
+    1144,
+    261,
+    11,
+    51,
+    104729,
+    130363,
+    155921,
+    181081,
+    205019
+  ],
+  "physical": "01_Inputs/physics.json",
+  "input_sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "kernel": {
+    "step_mm": 0.286,
+    "attempts": 35,
+    "label_fee": 0.12,
+    "cross_fee": 0.04,
+    "timeout_s": 5400,
+    "sa_steps": 60000,
+    "sa_initial": 6,
+    "sa_final": 0.03,
+    "conventional": true,
+    "vertical": true,
+    "calibrated": true,
+    "variable_radius": false,
+    "short_s": true,
+    "inclined": true,
+    "through": true,
+    "regular_slots": 32,
+    "short_slots": 10,
+    "turn_slots": 12
+  },
+  "budgets": {
+    "allowed_dp": 6528,
+    "zero_dp": 16320,
+    "local_dp": 19584,
+    "free_window_slots": 48,
+    "refine_dp": [
+      65280,
+      130560,
+      195840
+    ],
+    "enrich_per_route": 48,
+    "pool_dp": [
+      19584,
+      32640
+    ],
+    "milp_seconds_per_solve": 1800
+  },
+  "stage_seed_offset": {
+    "zero_dp": 1000000,
+    "local": 2000000,
+    "refine": [
+      3000000,
+      4000000,
+      5000000
+    ],
+    "pool": [
+      6000000,
+      7000000
+    ]
+  },
+  "freeze_conditions": {
+    "first_permitted": 3,
+    "first_zero": 4,
+    "first_raw": 0,
+    "zero_crossings_required": true,
+    "loss_decimal_quantum": 1e-9,
+    "length_mm_quantum": 1e-9,
+    "allow_unpriced_primary": false
+  },
+  "primary": {
+    "A": "A0=B0 A1=B3 A2=C3 A3=fresh/D6",
+    "B": "permitted final same-level crossings",
+    "C": "permitted final crossings and transitions, independent stationary zero-crossing windows",
+    "DI": "paired transitions at fixed DP calls",
+    "DII": "D6 minus D5 mean predicted fundamental loss conditional on T, D7 minus D6 peak"
+  },
+  "additional": [
+    "raw unpriced cold generation",
+    "B and C with matched zero-crossing construction and joint repair",
+    "local stationary projected reroutes",
+    "continuous R15 2-to-1 single-corner windows W0-W3",
+    "geometric-only proposal subset without exclusive optical proposals",
+    "D5t length ties",
+    "model inventory and paired numerical sensitivity"
+  ],
+  "runtime": {
+    "workers": 5,
+    "threads_per_worker": 1,
+    "minimum_available_mb": 1850,
+    "solver_slots": 2,
+    "retries": 1
+  }
+}

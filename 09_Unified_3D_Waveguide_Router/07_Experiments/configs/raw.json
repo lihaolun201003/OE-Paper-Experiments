@@ -1,0 +1,19 @@
+{
+  "seed": 8854,
+  "mode": "zero",
+  "assignment": "symmetric",
+  "raw_only": true,
+  "geometry": {
+    "calibrated": false,
+    "conventional": true,
+    "short_s": false,
+    "vertical": true,
+    "inclined": false,
+    "through": false,
+    "variable_radius": false
+  },
+  "joint": false,
+  "move_xy": true,
+  "post_dp": 0,
+  "loss_aware": false
+}

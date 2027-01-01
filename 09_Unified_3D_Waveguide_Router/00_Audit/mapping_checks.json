@@ -1,0 +1,316 @@
+{
+  "01_全局实验体系.md": {
+    "path": "OE-Paper-Experiments/01_全局实验体系.md",
+    "size": 28059,
+    "sha256": "1b77e9ee684eceb68f7e30f5dcc732be66688816a4e118bfb1addf70d84dfb90",
+    "lines": 163,
+    "sections": [
+      "## 1　读者需要辨认的五个布局",
+      "## 2　从图 3、图 4 和实现提炼的四项贡献",
+      "## 3　统一几何、计数和损耗口径",
+      "## 4　证明链与可证范围",
+      "## 5　怎样判读证据",
+      "## 6　实验阅读索引"
+    ]
+  },
+  "02_实验映射总表.xlsx": {
+    "path": "OE-Paper-Experiments/02_实验映射总表.xlsx",
+    "size": 445205,
+    "sha256": "95319eacde0ea5d4e05d57a1e347f7b72460fa0864d4293a4664fc7e58d3dc0f",
+    "tabs": {
+      "实验总览": {
+        "rows": 31,
+        "cols": 10,
+        "filled": 183,
+        "first_nonblank": "x"
+      },
+      "双语阅读卡": {
+        "rows": 28,
+        "cols": 4,
+        "filled": 73,
+        "first_nonblank": "x"
+      },
+      "中文定义": {
+        "rows": 71,
+        "cols": 24,
+        "filled": 1544,
+        "first_nonblank": "x"
+      },
+      "Definitions": {
+        "rows": 71,
+        "cols": 24,
+        "filled": 1544,
+        "first_nonblank": "x"
+      },
+      "图版对应": {
+        "rows": 68,
+        "cols": 7,
+        "filled": 387,
+        "first_nonblank": "x"
+      },
+      "数据索引": {
+        "rows": 20,
+        "cols": 6,
+        "filled": 83,
+        "first_nonblank": "x"
+      },
+      "算法对照": {
+        "rows": 160,
+        "cols": 13,
+        "filled": 1843,
+        "first_nonblank": "x"
+      },
+      "运行与失败": {
+        "rows": 152,
+        "cols": 15,
+        "filled": 1738,
+        "first_nonblank": "x"
+      },
+      "系统布局": {
+        "rows": 29,
+        "cols": 32,
+        "filled": 770,
+        "first_nonblank": "x"
+      },
+      "通道配对": {
+        "rows": 45,
+        "cols": 27,
+        "filled": 1069,
+        "first_nonblank": "x"
+      },
+      "参数敏感性": {
+        "rows": 27,
+        "cols": 18,
+        "filled": 376,
+        "first_nonblank": "x"
+      },
+      "逐路预测": {
+        "rows": 1029,
+        "cols": 10,
+        "filled": 9228,
+        "first_nonblank": "x"
+      },
+      "候选库核对": {
+        "rows": 31,
+        "cols": 20,
+        "filled": 380,
+        "first_nonblank": "x"
+      },
+      "库内解与证书": {
+        "rows": 79,
+        "cols": 20,
+        "filled": 1428,
+        "first_nonblank": "x"
+      },
+      "输入与光学选路": {
+        "rows": 67,
+        "cols": 18,
+        "filled": 1074,
+        "first_nonblank": "x"
+      },
+      "光学记录": {
+        "rows": 351,
+        "cols": 8,
+        "filled": 2261,
+        "first_nonblank": "x"
+      },
+      "历史代号": {
+        "rows": 435,
+        "cols": 12,
+        "filled": 4744,
+        "first_nonblank": "x"
+      },
+      "证据来源": {
+        "rows": 550,
+        "cols": 12,
+        "filled": 4610,
+        "first_nonblank": "x"
+      }
+    }
+  },
+  "03_历史代号与正式名称映射.csv": {
+    "path": "OE-Paper-Experiments/03_历史代号与正式名称映射.csv",
+    "size": 161573,
+    "sha256": "887580545cc24d3fe8d24e0bcfe3dfe5d0e9744a492238381e5729b5fe16e411",
+    "rows": 430,
+    "ids": {
+      "TOP-01": 5,
+      "TOP-03": 12,
+      "TOP-02": 8,
+      "ROU-08": 24,
+      "ROU-01": 19,
+      "ANG-03": 4,
+      "GEO-02": 3,
+      "GEO-03": 2,
+      "GEO-04": 2,
+      "HIS-03": 8,
+      "GEO-05": 19,
+      "ANG-01": 5,
+      "ANG-02": 1,
+      "ANG-04": 7,
+      "ANG-05": 9,
+      "ROU-06": 5,
+      "ROU-09": 10,
+      "TURN-03": 6,
+      "TURN-01": 8,
+      "TURN-02": 13,
+      "LIB-01": 21,
+      "LIB-02": 7,
+      "BND-01": 5,
+      "BND-02": 1,
+      "SYS-02": 1,
+      "SYS-03": 1,
+      "SYS-05": 61,
+      "SYS-07": 10,
+      "TRF-01": 7,
+      "TRF-02": 2,
+      "ROU-03": 4,
+      "ROU-04": 6,
+      "ROU-02": 2,
+      "ROU-05": 6,
+      "ROU-07": 4,
+      "OBJ-01": 20,
+      "OBJ-02": 2,
+      "OBJ-03": 1,
+      "OPT-01": 11,
+      "XT-01": 4,
+      "OPT-03": 3,
+      "OPT-02": 3,
+      "OPT-04": 1,
+      "OPT-05": 6,
+      "OPT-08": 1,
+      "XT-02": 1,
+      "SYS-01": 4,
+      "XT-03": 2,
+      "SYS-06": 1,
+      "OPT-06": 1,
+      "OPT-07": 2,
+      "VAL-02": 1,
+      "HIS-01": 14,
+      "ROU-10": 4,
+      "GEO-01": 4,
+      "TOP-04": 2,
+      "LIB-03": 7,
+      "SYS-08": 24,
+      "SYS-09": 3
+    }
+  },
+  "04_证据缺口与补充实验清单.md": {
+    "path": "OE-Paper-Experiments/04_证据缺口与补充实验清单.md",
+    "size": 28897,
+    "sha256": "b352cf484101140ae051578eaf81ddbdc23b4330e97eee61767e2a2cd32cf03d",
+    "lines": 157,
+    "sections": [
+      "## 1　审计范围与证据优先级",
+      "## 2　已执行的补证",
+      "## 3　最关键的复核细节",
+      "## 4　剩余缺口按论文主张处理"
+    ]
+  },
+  "05_主图与实验映射.md": {
+    "path": "OE-Paper-Experiments/05_主图与实验映射.md",
+    "size": 30270,
+    "sha256": "6c8711a93e92b283e741b243ad31c59471564d5418dc783ae1502a50da80f154",
+    "lines": 196,
+    "sections": [
+      "## 先统一图号",
+      "## 作图约定",
+      "## Fig. 1　固定端口互连和三维约束 / Fixed-port interconnect and 3D design constraints",
+      "## Fig. 2　完整零交叉布局及最优性边界 / Crossing-free layouts and limits on optimality",
+      "## Fig. 3　从拓扑分配到整路选取 / From topological assignment to whole-route selection",
+      "## Fig. 4　平面反曲弧和转弯升降 / Planar S-bends and turning transitions",
+      "## Fig. 5　算法机制的受控验证 / Controlled tests of routing mechanisms",
+      "## Fig. 6　局部器件损耗与数值边界 / Device-level loss and numerical limits",
+      "## Fig. 7　局部交叉损耗与整板损耗 / Local crossing loss and board-level trade-offs",
+      "## Fig. 8　系统损耗、分布与鲁棒性 / System loss, channel distributions and robustness",
+      "## 补充材料 / Supplementary modules",
+      "## 审稿检索顺序"
+    ]
+  },
+  "06_实验结果与证据索引.csv": {
+    "path": "OE-Paper-Experiments/06_实验结果与证据索引.csv",
+    "size": 1238999,
+    "sha256": "5d90587f93562584c0579e66f3c70934a06b28a74f5073bf2a168e9e24380a55",
+    "rows": 1805,
+    "ids": {
+      "NET-01": 21,
+      "NET-02": 9,
+      "TOP-01": 16,
+      "TOP-02": 25,
+      "TOP-03": 19,
+      "TOP-04": 32,
+      "GEO-01": 10,
+      "GEO-02": 41,
+      "GEO-03": 29,
+      "GEO-04": 15,
+      "GEO-05": 10,
+      "ROU-01": 35,
+      "ROU-02": 13,
+      "ROU-03": 19,
+      "ROU-04": 26,
+      "ROU-05": 20,
+      "ROU-06": 14,
+      "ROU-07": 22,
+      "ROU-08": 19,
+      "ROU-09": 4,
+      "ROU-10": 10,
+      "TURN-01": 19,
+      "TURN-02": 32,
+      "TURN-03": 5,
+      "LIB-01": 268,
+      "LIB-02": 20,
+      "LIB-03": 45,
+      "BND-01": 6,
+      "BND-02": 4,
+      "BND-03": 5,
+      "TRF-01": 21,
+      "TRF-02": 13,
+      "OPT-01": 18,
+      "OPT-02": 8,
+      "OPT-03": 8,
+      "OPT-04": 7,
+      "OPT-05": 12,
+      "OPT-06": 6,
+      "OPT-07": 6,
+      "OPT-08": 5,
+      "OPT-09": 46,
+      "XT-01": 8,
+      "XT-02": 8,
+      "XT-03": 8,
+      "ANG-01": 23,
+      "ANG-02": 13,
+      "ANG-03": 14,
+      "ANG-04": 7,
+      "ANG-05": 100,
+      "OBJ-01": 220,
+      "OBJ-02": 18,
+      "OBJ-03": 12,
+      "SYS-01": 19,
+      "SYS-02": 14,
+      "SYS-03": 14,
+      "SYS-04": 7,
+      "SYS-05": 141,
+      "SYS-06": 8,
+      "SYS-07": 40,
+      "SYS-08": 84,
+      "SYS-09": 31,
+      "VAL-01": 7,
+      "VAL-02": 7,
+      "HIS-01": 24,
+      "HIS-02": 7,
+      "HIS-03": 8
+    }
+  },
+  "07_重构后的论文实验叙事.md": {
+    "path": "OE-Paper-Experiments/07_重构后的论文实验叙事.md",
+    "size": 42451,
+    "sha256": "1b97af4528ffc4553f43ab87d339735c154ab16c88cd393288b8a6e64c23514f",
+    "lines": 228,
+    "sections": [
+      "## 一　从固定连接到零同层交叉",
+      "## 二　哪些机制对结果有贡献",
+      "## 三　从器件响应到系统预测",
+      "## Experimental results"
+    ]
+  }
+}

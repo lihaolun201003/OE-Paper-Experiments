@@ -1,0 +1,16 @@
+{
+  "domain": "new",
+  "n_options": 8620,
+  "n_conflicts": 77728,
+  "netlist": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "options": "7b089846ac54c77f89466bc6739ca34dfceae7562b16673b821b592ecbc612c7",
+  "geometries": "8722bb0a1e4eb6d98601867eba84d408b85bc3da942653eb1b665f74f92402ce",
+  "edges": "fab4bab5219a0d7c5063babf4d4c46f08f217b79c87c5f4ca0ea4bb4ada8c856",
+  "scipy": "1.15.3",
+  "timeout_s": 1800,
+  "threads": 1,
+  "mip_rel_gap": 0,
+  "duality": "numerical MILP; no assertion about unsampled continuous curves",
+  "fixed_transitions": 1863,
+  "count_proved_by_milp": true
+}

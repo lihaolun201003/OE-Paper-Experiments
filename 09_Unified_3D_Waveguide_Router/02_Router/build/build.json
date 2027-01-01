@@ -1,0 +1,22 @@
+{
+  "utc": "2026-12-31T08:01:36.810045+00:00",
+  "command": [
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\tmp\\oe_audit_1228\\cc\\ziglang\\zig.exe",
+    "c++",
+    "-O3",
+    "-DNDEBUG",
+    "-std=c++17",
+    "-Wall",
+    "-Wextra",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\02_Router\\kernel.cpp",
+    "-o",
+    "C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\02_Router\\build\\kernel.exe"
+  ],
+  "compiler": "clang version 18.1.6 (https://github.com/ziglang/zig-bootstrap 98bc6bf4fc4009888d33941daf6b600d20a42a56)",
+  "inputs": {
+    "02_Router/primitives.hpp": "8f583c1b5eddfd268928724849253c57cd5aeeda0459b32f7b3338c0bd3756a2",
+    "02_Router/kernel.cpp": "5e465e67dc69f37b7854fcc102241e409d63ec9bfc0e4b1bd1830705e189d558",
+    "02_Router/advanced.hpp": "0a8d822aa13731e389bd9ce737957cfa7e465c671145c912bebf6269acc24769"
+  },
+  "exe": "6b7753dd8d044b5485c291f378fa372c8ce550514a8b5d0f2fd492aa3312f5a3"
+}

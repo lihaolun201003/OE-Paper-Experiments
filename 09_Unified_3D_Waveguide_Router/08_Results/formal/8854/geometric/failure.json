@@ -1,0 +1,7 @@
+{
+  "id": "8854/geometric",
+  "utc": "2026-12-31T09:02:44.152450+00:00",
+  "elapsed_s": 22.798423599999296,
+  "error": "ValueError('peak result mismatch')",
+  "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 145, in main\n    result=run(root,job,config)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 168, in run\n    require(abs(out['D7']['max_loss_db']-peak)<1e-9,'peak result mismatch')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: peak result mismatch\n"
+}

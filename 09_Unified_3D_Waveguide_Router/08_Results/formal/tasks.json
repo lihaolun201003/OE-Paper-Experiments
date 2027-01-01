@@ -1,0 +1,8384 @@
+{
+  "shared/c0": {
+    "id": "shared/c0",
+    "kind": "bank",
+    "parents": [],
+    "bank": "c0"
+  },
+  "shared/c1": {
+    "id": "shared/c1",
+    "kind": "bank",
+    "parents": [],
+    "bank": "c1"
+  },
+  "shared/c2": {
+    "id": "shared/c2",
+    "kind": "bank",
+    "parents": [],
+    "bank": "c2"
+  },
+  "shared/c3": {
+    "id": "shared/c3",
+    "kind": "bank",
+    "parents": [],
+    "bank": "c3"
+  },
+  "shared/raw": {
+    "id": "shared/raw",
+    "kind": "bank",
+    "parents": [],
+    "bank": "raw"
+  },
+  "shared/symmetric": {
+    "id": "shared/symmetric",
+    "kind": "assignment",
+    "parents": [],
+    "method": "symmetric",
+    "seed": 0
+  },
+  "frozen": {
+    "id": "frozen",
+    "kind": "frozen",
+    "parents": []
+  },
+  "8854/random": {
+    "id": "8854/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 8854,
+    "tag": "random",
+    "method": "random"
+  },
+  "8854/greedy": {
+    "id": "8854/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 8854,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "8854/sa": {
+    "id": "8854/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 8854,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "8854/raw": {
+    "id": "8854/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 8854,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 8854,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "8854/B0": {
+    "id": "8854/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 8854,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 8854,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "8854/Z_B0": {
+    "id": "8854/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 8854,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 8854,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "8854/X_B0": {
+    "id": "8854/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "8854/Z_B0"
+    ],
+    "seed": 8854,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "8854/Z_B0",
+    "first": 0
+  },
+  "8854/B1": {
+    "id": "8854/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/random"
+    ],
+    "seed": 8854,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "8854/random",
+    "mode": "allowed",
+    "native_seed": 8854,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "8854/Z_B1": {
+    "id": "8854/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/random"
+    ],
+    "seed": 8854,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "8854/random",
+    "mode": "zero",
+    "native_seed": 8854,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "8854/X_B1": {
+    "id": "8854/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/random",
+      "8854/Z_B1"
+    ],
+    "seed": 8854,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "8854/random",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "8854/Z_B1",
+    "first": 0
+  },
+  "8854/B2": {
+    "id": "8854/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/greedy"
+    ],
+    "seed": 8854,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "8854/greedy",
+    "mode": "allowed",
+    "native_seed": 8854,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "8854/Z_B2": {
+    "id": "8854/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/greedy"
+    ],
+    "seed": 8854,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "8854/greedy",
+    "mode": "zero",
+    "native_seed": 8854,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "8854/X_B2": {
+    "id": "8854/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/greedy",
+      "8854/Z_B2"
+    ],
+    "seed": 8854,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "8854/greedy",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "8854/Z_B2",
+    "first": 0
+  },
+  "8854/B3": {
+    "id": "8854/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "allowed",
+    "native_seed": 8854,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "8854/Z_B3": {
+    "id": "8854/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "zero",
+    "native_seed": 8854,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "8854/X_B3": {
+    "id": "8854/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "8854/sa",
+      "8854/Z_B3"
+    ],
+    "seed": 8854,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "8854/Z_B3",
+    "first": 0
+  },
+  "8854/C1": {
+    "id": "8854/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "allowed",
+    "native_seed": 8854,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "8854/Z_C1": {
+    "id": "8854/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "zero",
+    "native_seed": 8854,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "8854/X_C1": {
+    "id": "8854/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "8854/sa",
+      "8854/Z_C1"
+    ],
+    "seed": 8854,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "8854/Z_C1",
+    "first": 0
+  },
+  "8854/C2": {
+    "id": "8854/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "allowed",
+    "native_seed": 8854,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "8854/Z_C2": {
+    "id": "8854/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "zero",
+    "native_seed": 8854,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "8854/X_C2": {
+    "id": "8854/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "8854/sa",
+      "8854/Z_C2"
+    ],
+    "seed": 8854,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "8854/Z_C2",
+    "first": 0
+  },
+  "8854/C3": {
+    "id": "8854/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "allowed",
+    "native_seed": 8854,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "8854/Z_C3": {
+    "id": "8854/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "zero",
+    "native_seed": 8854,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "8854/D0": {
+    "id": "8854/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "8854/sa",
+      "8854/Z_C3"
+    ],
+    "seed": 8854,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "8854/Z_C3",
+    "first": 0
+  },
+  "8854/D1": {
+    "id": "8854/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "8854/sa",
+      "8854/Z_C3"
+    ],
+    "seed": 8854,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "8854/Z_C3",
+    "first": 0
+  },
+  "8854/D2": {
+    "id": "8854/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "8854/sa",
+      "8854/Z_C3"
+    ],
+    "seed": 8854,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "8854/Z_C3",
+    "first": 0
+  },
+  "8854/D3": {
+    "id": "8854/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "8854/sa",
+      "8854/Z_C3"
+    ],
+    "seed": 8854,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "factorial",
+    "native_seed": 1008854,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "8854/Z_C3",
+    "first": 0
+  },
+  "8854/L0": {
+    "id": "8854/L0",
+    "kind": "local",
+    "parents": [
+      "8854/Z_B3",
+      "shared/c0",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "8854/Z_B3",
+    "label": "8854/sa",
+    "dp": 19584,
+    "native_seed": 2008854
+  },
+  "8854/W0": {
+    "id": "8854/W0",
+    "kind": "windows",
+    "parents": [
+      "8854/Z_B3"
+    ],
+    "seed": 8854,
+    "tag": "W0",
+    "start": "8854/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "8854/L1": {
+    "id": "8854/L1",
+    "kind": "local",
+    "parents": [
+      "8854/Z_B3",
+      "shared/c1",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "8854/Z_B3",
+    "label": "8854/sa",
+    "dp": 19584,
+    "native_seed": 2008854
+  },
+  "8854/W1": {
+    "id": "8854/W1",
+    "kind": "windows",
+    "parents": [
+      "8854/Z_B3"
+    ],
+    "seed": 8854,
+    "tag": "W1",
+    "start": "8854/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "8854/L2": {
+    "id": "8854/L2",
+    "kind": "local",
+    "parents": [
+      "8854/Z_B3",
+      "shared/c2",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "8854/Z_B3",
+    "label": "8854/sa",
+    "dp": 19584,
+    "native_seed": 2008854
+  },
+  "8854/W2": {
+    "id": "8854/W2",
+    "kind": "windows",
+    "parents": [
+      "8854/Z_B3"
+    ],
+    "seed": 8854,
+    "tag": "W2",
+    "start": "8854/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "8854/L3": {
+    "id": "8854/L3",
+    "kind": "local",
+    "parents": [
+      "8854/Z_B3",
+      "shared/c3",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "8854/Z_B3",
+    "label": "8854/sa",
+    "dp": 19584,
+    "native_seed": 2008854
+  },
+  "8854/W3": {
+    "id": "8854/W3",
+    "kind": "windows",
+    "parents": [
+      "8854/Z_B3"
+    ],
+    "seed": 8854,
+    "tag": "W3",
+    "start": "8854/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "8854/R1": {
+    "id": "8854/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "8854/sa",
+      "8854/D3"
+    ],
+    "seed": 8854,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "refine",
+    "native_seed": 3008854,
+    "dp": 65280,
+    "start": "8854/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "8854/bank2": {
+    "id": "8854/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "8854/R1"
+    ],
+    "seed": 8854,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "8854/R1",
+    "cap": 48,
+    "native_seed": 4008854
+  },
+  "8854/R2": {
+    "id": "8854/R2",
+    "kind": "route",
+    "parents": [
+      "8854/bank2",
+      "8854/sa",
+      "8854/R1"
+    ],
+    "seed": 8854,
+    "tag": "R2",
+    "bank": "8854/bank2",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "refine",
+    "native_seed": 4008854,
+    "dp": 130560,
+    "start": "8854/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "8854/P2": {
+    "id": "8854/P2",
+    "kind": "pool",
+    "parents": [
+      "8854/R2",
+      "8854/bank2",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "P2",
+    "bank": "8854/bank2",
+    "start": "8854/R2",
+    "label": "8854/sa",
+    "dp": 19584,
+    "native_seed": 6008854
+  },
+  "8854/bank3": {
+    "id": "8854/bank3",
+    "kind": "extend",
+    "parents": [
+      "8854/bank2",
+      "8854/R2"
+    ],
+    "seed": 8854,
+    "tag": "bank3",
+    "parent": "8854/bank2",
+    "start": "8854/R2",
+    "cap": 48,
+    "native_seed": 5008854
+  },
+  "8854/R3": {
+    "id": "8854/R3",
+    "kind": "route",
+    "parents": [
+      "8854/bank3",
+      "8854/sa",
+      "8854/R2"
+    ],
+    "seed": 8854,
+    "tag": "R3",
+    "bank": "8854/bank3",
+    "method": "sa",
+    "label": "8854/sa",
+    "mode": "refine",
+    "native_seed": 5008854,
+    "dp": 195840,
+    "start": "8854/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "8854/P3": {
+    "id": "8854/P3",
+    "kind": "pool",
+    "parents": [
+      "8854/R3",
+      "8854/bank3",
+      "8854/sa"
+    ],
+    "seed": 8854,
+    "tag": "P3",
+    "bank": "8854/bank3",
+    "start": "8854/R3",
+    "label": "8854/sa",
+    "dp": 32640,
+    "native_seed": 7008854
+  },
+  "8854/library": {
+    "id": "8854/library",
+    "kind": "library",
+    "parents": [
+      "8854/Z_C3",
+      "8854/D3",
+      "8854/R1",
+      "8854/R2",
+      "8854/R3",
+      "8854/P2",
+      "8854/P3"
+    ],
+    "seed": 8854,
+    "tag": "library",
+    "stages": [
+      "8854/Z_C3",
+      "8854/D3",
+      "8854/R1",
+      "8854/R2",
+      "8854/R3"
+    ],
+    "pools": [
+      "8854/P2",
+      "8854/P3"
+    ]
+  },
+  "8854/fresh": {
+    "id": "8854/fresh",
+    "kind": "select",
+    "parents": [
+      "8854/library"
+    ],
+    "seed": 8854,
+    "tag": "fresh",
+    "source": "8854/library",
+    "subset": false
+  },
+  "8854/geometric": {
+    "id": "8854/geometric",
+    "kind": "select",
+    "parents": [
+      "8854/library"
+    ],
+    "seed": 8854,
+    "tag": "geometric",
+    "source": "8854/library",
+    "subset": true
+  },
+  "1144/random": {
+    "id": "1144/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 1144,
+    "tag": "random",
+    "method": "random"
+  },
+  "1144/greedy": {
+    "id": "1144/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 1144,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "1144/sa": {
+    "id": "1144/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 1144,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "1144/raw": {
+    "id": "1144/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 1144,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 1144,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "1144/B0": {
+    "id": "1144/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 1144,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 1144,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "1144/Z_B0": {
+    "id": "1144/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 1144,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 1144,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "1144/X_B0": {
+    "id": "1144/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "1144/Z_B0"
+    ],
+    "seed": 1144,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "1144/Z_B0",
+    "first": 0
+  },
+  "1144/B1": {
+    "id": "1144/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/random"
+    ],
+    "seed": 1144,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "1144/random",
+    "mode": "allowed",
+    "native_seed": 1144,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "1144/Z_B1": {
+    "id": "1144/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/random"
+    ],
+    "seed": 1144,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "1144/random",
+    "mode": "zero",
+    "native_seed": 1144,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "1144/X_B1": {
+    "id": "1144/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/random",
+      "1144/Z_B1"
+    ],
+    "seed": 1144,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "1144/random",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "1144/Z_B1",
+    "first": 0
+  },
+  "1144/B2": {
+    "id": "1144/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/greedy"
+    ],
+    "seed": 1144,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "1144/greedy",
+    "mode": "allowed",
+    "native_seed": 1144,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "1144/Z_B2": {
+    "id": "1144/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/greedy"
+    ],
+    "seed": 1144,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "1144/greedy",
+    "mode": "zero",
+    "native_seed": 1144,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "1144/X_B2": {
+    "id": "1144/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/greedy",
+      "1144/Z_B2"
+    ],
+    "seed": 1144,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "1144/greedy",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "1144/Z_B2",
+    "first": 0
+  },
+  "1144/B3": {
+    "id": "1144/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "allowed",
+    "native_seed": 1144,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "1144/Z_B3": {
+    "id": "1144/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "zero",
+    "native_seed": 1144,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "1144/X_B3": {
+    "id": "1144/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "1144/sa",
+      "1144/Z_B3"
+    ],
+    "seed": 1144,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "1144/Z_B3",
+    "first": 0
+  },
+  "1144/C1": {
+    "id": "1144/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "allowed",
+    "native_seed": 1144,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "1144/Z_C1": {
+    "id": "1144/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "zero",
+    "native_seed": 1144,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "1144/X_C1": {
+    "id": "1144/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "1144/sa",
+      "1144/Z_C1"
+    ],
+    "seed": 1144,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "1144/Z_C1",
+    "first": 0
+  },
+  "1144/C2": {
+    "id": "1144/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "allowed",
+    "native_seed": 1144,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "1144/Z_C2": {
+    "id": "1144/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "zero",
+    "native_seed": 1144,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "1144/X_C2": {
+    "id": "1144/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "1144/sa",
+      "1144/Z_C2"
+    ],
+    "seed": 1144,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "1144/Z_C2",
+    "first": 0
+  },
+  "1144/C3": {
+    "id": "1144/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "allowed",
+    "native_seed": 1144,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "1144/Z_C3": {
+    "id": "1144/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "zero",
+    "native_seed": 1144,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "1144/D0": {
+    "id": "1144/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "1144/sa",
+      "1144/Z_C3"
+    ],
+    "seed": 1144,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "1144/Z_C3",
+    "first": 0
+  },
+  "1144/D1": {
+    "id": "1144/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "1144/sa",
+      "1144/Z_C3"
+    ],
+    "seed": 1144,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "1144/Z_C3",
+    "first": 0
+  },
+  "1144/D2": {
+    "id": "1144/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "1144/sa",
+      "1144/Z_C3"
+    ],
+    "seed": 1144,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "1144/Z_C3",
+    "first": 0
+  },
+  "1144/D3": {
+    "id": "1144/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "1144/sa",
+      "1144/Z_C3"
+    ],
+    "seed": 1144,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "factorial",
+    "native_seed": 1001144,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "1144/Z_C3",
+    "first": 0
+  },
+  "1144/L0": {
+    "id": "1144/L0",
+    "kind": "local",
+    "parents": [
+      "1144/Z_B3",
+      "shared/c0",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "1144/Z_B3",
+    "label": "1144/sa",
+    "dp": 19584,
+    "native_seed": 2001144
+  },
+  "1144/W0": {
+    "id": "1144/W0",
+    "kind": "windows",
+    "parents": [
+      "1144/Z_B3"
+    ],
+    "seed": 1144,
+    "tag": "W0",
+    "start": "1144/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "1144/L1": {
+    "id": "1144/L1",
+    "kind": "local",
+    "parents": [
+      "1144/Z_B3",
+      "shared/c1",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "1144/Z_B3",
+    "label": "1144/sa",
+    "dp": 19584,
+    "native_seed": 2001144
+  },
+  "1144/W1": {
+    "id": "1144/W1",
+    "kind": "windows",
+    "parents": [
+      "1144/Z_B3"
+    ],
+    "seed": 1144,
+    "tag": "W1",
+    "start": "1144/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "1144/L2": {
+    "id": "1144/L2",
+    "kind": "local",
+    "parents": [
+      "1144/Z_B3",
+      "shared/c2",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "1144/Z_B3",
+    "label": "1144/sa",
+    "dp": 19584,
+    "native_seed": 2001144
+  },
+  "1144/W2": {
+    "id": "1144/W2",
+    "kind": "windows",
+    "parents": [
+      "1144/Z_B3"
+    ],
+    "seed": 1144,
+    "tag": "W2",
+    "start": "1144/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "1144/L3": {
+    "id": "1144/L3",
+    "kind": "local",
+    "parents": [
+      "1144/Z_B3",
+      "shared/c3",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "1144/Z_B3",
+    "label": "1144/sa",
+    "dp": 19584,
+    "native_seed": 2001144
+  },
+  "1144/W3": {
+    "id": "1144/W3",
+    "kind": "windows",
+    "parents": [
+      "1144/Z_B3"
+    ],
+    "seed": 1144,
+    "tag": "W3",
+    "start": "1144/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "1144/R1": {
+    "id": "1144/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "1144/sa",
+      "1144/D3"
+    ],
+    "seed": 1144,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "refine",
+    "native_seed": 3001144,
+    "dp": 65280,
+    "start": "1144/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "1144/bank2": {
+    "id": "1144/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "1144/R1"
+    ],
+    "seed": 1144,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "1144/R1",
+    "cap": 48,
+    "native_seed": 4001144
+  },
+  "1144/R2": {
+    "id": "1144/R2",
+    "kind": "route",
+    "parents": [
+      "1144/bank2",
+      "1144/sa",
+      "1144/R1"
+    ],
+    "seed": 1144,
+    "tag": "R2",
+    "bank": "1144/bank2",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "refine",
+    "native_seed": 4001144,
+    "dp": 130560,
+    "start": "1144/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "1144/P2": {
+    "id": "1144/P2",
+    "kind": "pool",
+    "parents": [
+      "1144/R2",
+      "1144/bank2",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "P2",
+    "bank": "1144/bank2",
+    "start": "1144/R2",
+    "label": "1144/sa",
+    "dp": 19584,
+    "native_seed": 6001144
+  },
+  "1144/bank3": {
+    "id": "1144/bank3",
+    "kind": "extend",
+    "parents": [
+      "1144/bank2",
+      "1144/R2"
+    ],
+    "seed": 1144,
+    "tag": "bank3",
+    "parent": "1144/bank2",
+    "start": "1144/R2",
+    "cap": 48,
+    "native_seed": 5001144
+  },
+  "1144/R3": {
+    "id": "1144/R3",
+    "kind": "route",
+    "parents": [
+      "1144/bank3",
+      "1144/sa",
+      "1144/R2"
+    ],
+    "seed": 1144,
+    "tag": "R3",
+    "bank": "1144/bank3",
+    "method": "sa",
+    "label": "1144/sa",
+    "mode": "refine",
+    "native_seed": 5001144,
+    "dp": 195840,
+    "start": "1144/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "1144/P3": {
+    "id": "1144/P3",
+    "kind": "pool",
+    "parents": [
+      "1144/R3",
+      "1144/bank3",
+      "1144/sa"
+    ],
+    "seed": 1144,
+    "tag": "P3",
+    "bank": "1144/bank3",
+    "start": "1144/R3",
+    "label": "1144/sa",
+    "dp": 32640,
+    "native_seed": 7001144
+  },
+  "1144/library": {
+    "id": "1144/library",
+    "kind": "library",
+    "parents": [
+      "1144/Z_C3",
+      "1144/D3",
+      "1144/R1",
+      "1144/R2",
+      "1144/R3",
+      "1144/P2",
+      "1144/P3"
+    ],
+    "seed": 1144,
+    "tag": "library",
+    "stages": [
+      "1144/Z_C3",
+      "1144/D3",
+      "1144/R1",
+      "1144/R2",
+      "1144/R3"
+    ],
+    "pools": [
+      "1144/P2",
+      "1144/P3"
+    ]
+  },
+  "1144/fresh": {
+    "id": "1144/fresh",
+    "kind": "select",
+    "parents": [
+      "1144/library"
+    ],
+    "seed": 1144,
+    "tag": "fresh",
+    "source": "1144/library",
+    "subset": false
+  },
+  "1144/geometric": {
+    "id": "1144/geometric",
+    "kind": "select",
+    "parents": [
+      "1144/library"
+    ],
+    "seed": 1144,
+    "tag": "geometric",
+    "source": "1144/library",
+    "subset": true
+  },
+  "261/random": {
+    "id": "261/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 261,
+    "tag": "random",
+    "method": "random"
+  },
+  "261/greedy": {
+    "id": "261/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 261,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "261/sa": {
+    "id": "261/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 261,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "261/raw": {
+    "id": "261/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 261,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 261,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "261/B0": {
+    "id": "261/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 261,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 261,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "261/Z_B0": {
+    "id": "261/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 261,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 261,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "261/X_B0": {
+    "id": "261/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "261/Z_B0"
+    ],
+    "seed": 261,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "261/Z_B0",
+    "first": 0
+  },
+  "261/B1": {
+    "id": "261/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/random"
+    ],
+    "seed": 261,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "261/random",
+    "mode": "allowed",
+    "native_seed": 261,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "261/Z_B1": {
+    "id": "261/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/random"
+    ],
+    "seed": 261,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "261/random",
+    "mode": "zero",
+    "native_seed": 261,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "261/X_B1": {
+    "id": "261/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/random",
+      "261/Z_B1"
+    ],
+    "seed": 261,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "261/random",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "261/Z_B1",
+    "first": 0
+  },
+  "261/B2": {
+    "id": "261/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/greedy"
+    ],
+    "seed": 261,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "261/greedy",
+    "mode": "allowed",
+    "native_seed": 261,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "261/Z_B2": {
+    "id": "261/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/greedy"
+    ],
+    "seed": 261,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "261/greedy",
+    "mode": "zero",
+    "native_seed": 261,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "261/X_B2": {
+    "id": "261/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/greedy",
+      "261/Z_B2"
+    ],
+    "seed": 261,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "261/greedy",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "261/Z_B2",
+    "first": 0
+  },
+  "261/B3": {
+    "id": "261/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "allowed",
+    "native_seed": 261,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "261/Z_B3": {
+    "id": "261/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "zero",
+    "native_seed": 261,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "261/X_B3": {
+    "id": "261/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "261/sa",
+      "261/Z_B3"
+    ],
+    "seed": 261,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "261/Z_B3",
+    "first": 0
+  },
+  "261/C1": {
+    "id": "261/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "allowed",
+    "native_seed": 261,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "261/Z_C1": {
+    "id": "261/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "zero",
+    "native_seed": 261,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "261/X_C1": {
+    "id": "261/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "261/sa",
+      "261/Z_C1"
+    ],
+    "seed": 261,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "261/Z_C1",
+    "first": 0
+  },
+  "261/C2": {
+    "id": "261/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "allowed",
+    "native_seed": 261,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "261/Z_C2": {
+    "id": "261/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "zero",
+    "native_seed": 261,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "261/X_C2": {
+    "id": "261/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "261/sa",
+      "261/Z_C2"
+    ],
+    "seed": 261,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "261/Z_C2",
+    "first": 0
+  },
+  "261/C3": {
+    "id": "261/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "allowed",
+    "native_seed": 261,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "261/Z_C3": {
+    "id": "261/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "zero",
+    "native_seed": 261,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "261/D0": {
+    "id": "261/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "261/sa",
+      "261/Z_C3"
+    ],
+    "seed": 261,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "261/Z_C3",
+    "first": 0
+  },
+  "261/D1": {
+    "id": "261/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "261/sa",
+      "261/Z_C3"
+    ],
+    "seed": 261,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "261/Z_C3",
+    "first": 0
+  },
+  "261/D2": {
+    "id": "261/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "261/sa",
+      "261/Z_C3"
+    ],
+    "seed": 261,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "261/Z_C3",
+    "first": 0
+  },
+  "261/D3": {
+    "id": "261/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "261/sa",
+      "261/Z_C3"
+    ],
+    "seed": 261,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "factorial",
+    "native_seed": 1000261,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "261/Z_C3",
+    "first": 0
+  },
+  "261/L0": {
+    "id": "261/L0",
+    "kind": "local",
+    "parents": [
+      "261/Z_B3",
+      "shared/c0",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "261/Z_B3",
+    "label": "261/sa",
+    "dp": 19584,
+    "native_seed": 2000261
+  },
+  "261/W0": {
+    "id": "261/W0",
+    "kind": "windows",
+    "parents": [
+      "261/Z_B3"
+    ],
+    "seed": 261,
+    "tag": "W0",
+    "start": "261/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "261/L1": {
+    "id": "261/L1",
+    "kind": "local",
+    "parents": [
+      "261/Z_B3",
+      "shared/c1",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "261/Z_B3",
+    "label": "261/sa",
+    "dp": 19584,
+    "native_seed": 2000261
+  },
+  "261/W1": {
+    "id": "261/W1",
+    "kind": "windows",
+    "parents": [
+      "261/Z_B3"
+    ],
+    "seed": 261,
+    "tag": "W1",
+    "start": "261/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "261/L2": {
+    "id": "261/L2",
+    "kind": "local",
+    "parents": [
+      "261/Z_B3",
+      "shared/c2",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "261/Z_B3",
+    "label": "261/sa",
+    "dp": 19584,
+    "native_seed": 2000261
+  },
+  "261/W2": {
+    "id": "261/W2",
+    "kind": "windows",
+    "parents": [
+      "261/Z_B3"
+    ],
+    "seed": 261,
+    "tag": "W2",
+    "start": "261/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "261/L3": {
+    "id": "261/L3",
+    "kind": "local",
+    "parents": [
+      "261/Z_B3",
+      "shared/c3",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "261/Z_B3",
+    "label": "261/sa",
+    "dp": 19584,
+    "native_seed": 2000261
+  },
+  "261/W3": {
+    "id": "261/W3",
+    "kind": "windows",
+    "parents": [
+      "261/Z_B3"
+    ],
+    "seed": 261,
+    "tag": "W3",
+    "start": "261/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "261/R1": {
+    "id": "261/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "261/sa",
+      "261/D3"
+    ],
+    "seed": 261,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "refine",
+    "native_seed": 3000261,
+    "dp": 65280,
+    "start": "261/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "261/bank2": {
+    "id": "261/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "261/R1"
+    ],
+    "seed": 261,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "261/R1",
+    "cap": 48,
+    "native_seed": 4000261
+  },
+  "261/R2": {
+    "id": "261/R2",
+    "kind": "route",
+    "parents": [
+      "261/bank2",
+      "261/sa",
+      "261/R1"
+    ],
+    "seed": 261,
+    "tag": "R2",
+    "bank": "261/bank2",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "refine",
+    "native_seed": 4000261,
+    "dp": 130560,
+    "start": "261/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "261/P2": {
+    "id": "261/P2",
+    "kind": "pool",
+    "parents": [
+      "261/R2",
+      "261/bank2",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "P2",
+    "bank": "261/bank2",
+    "start": "261/R2",
+    "label": "261/sa",
+    "dp": 19584,
+    "native_seed": 6000261
+  },
+  "261/bank3": {
+    "id": "261/bank3",
+    "kind": "extend",
+    "parents": [
+      "261/bank2",
+      "261/R2"
+    ],
+    "seed": 261,
+    "tag": "bank3",
+    "parent": "261/bank2",
+    "start": "261/R2",
+    "cap": 48,
+    "native_seed": 5000261
+  },
+  "261/R3": {
+    "id": "261/R3",
+    "kind": "route",
+    "parents": [
+      "261/bank3",
+      "261/sa",
+      "261/R2"
+    ],
+    "seed": 261,
+    "tag": "R3",
+    "bank": "261/bank3",
+    "method": "sa",
+    "label": "261/sa",
+    "mode": "refine",
+    "native_seed": 5000261,
+    "dp": 195840,
+    "start": "261/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "261/P3": {
+    "id": "261/P3",
+    "kind": "pool",
+    "parents": [
+      "261/R3",
+      "261/bank3",
+      "261/sa"
+    ],
+    "seed": 261,
+    "tag": "P3",
+    "bank": "261/bank3",
+    "start": "261/R3",
+    "label": "261/sa",
+    "dp": 32640,
+    "native_seed": 7000261
+  },
+  "261/library": {
+    "id": "261/library",
+    "kind": "library",
+    "parents": [
+      "261/Z_C3",
+      "261/D3",
+      "261/R1",
+      "261/R2",
+      "261/R3",
+      "261/P2",
+      "261/P3"
+    ],
+    "seed": 261,
+    "tag": "library",
+    "stages": [
+      "261/Z_C3",
+      "261/D3",
+      "261/R1",
+      "261/R2",
+      "261/R3"
+    ],
+    "pools": [
+      "261/P2",
+      "261/P3"
+    ]
+  },
+  "261/fresh": {
+    "id": "261/fresh",
+    "kind": "select",
+    "parents": [
+      "261/library"
+    ],
+    "seed": 261,
+    "tag": "fresh",
+    "source": "261/library",
+    "subset": false
+  },
+  "261/geometric": {
+    "id": "261/geometric",
+    "kind": "select",
+    "parents": [
+      "261/library"
+    ],
+    "seed": 261,
+    "tag": "geometric",
+    "source": "261/library",
+    "subset": true
+  },
+  "11/random": {
+    "id": "11/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 11,
+    "tag": "random",
+    "method": "random"
+  },
+  "11/greedy": {
+    "id": "11/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 11,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "11/sa": {
+    "id": "11/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 11,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "11/raw": {
+    "id": "11/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 11,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 11,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "11/B0": {
+    "id": "11/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 11,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 11,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "11/Z_B0": {
+    "id": "11/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 11,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 11,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "11/X_B0": {
+    "id": "11/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "11/Z_B0"
+    ],
+    "seed": 11,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "11/Z_B0",
+    "first": 0
+  },
+  "11/B1": {
+    "id": "11/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/random"
+    ],
+    "seed": 11,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "11/random",
+    "mode": "allowed",
+    "native_seed": 11,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "11/Z_B1": {
+    "id": "11/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/random"
+    ],
+    "seed": 11,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "11/random",
+    "mode": "zero",
+    "native_seed": 11,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "11/X_B1": {
+    "id": "11/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/random",
+      "11/Z_B1"
+    ],
+    "seed": 11,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "11/random",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "11/Z_B1",
+    "first": 0
+  },
+  "11/B2": {
+    "id": "11/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/greedy"
+    ],
+    "seed": 11,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "11/greedy",
+    "mode": "allowed",
+    "native_seed": 11,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "11/Z_B2": {
+    "id": "11/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/greedy"
+    ],
+    "seed": 11,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "11/greedy",
+    "mode": "zero",
+    "native_seed": 11,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "11/X_B2": {
+    "id": "11/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/greedy",
+      "11/Z_B2"
+    ],
+    "seed": 11,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "11/greedy",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "11/Z_B2",
+    "first": 0
+  },
+  "11/B3": {
+    "id": "11/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "allowed",
+    "native_seed": 11,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "11/Z_B3": {
+    "id": "11/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "zero",
+    "native_seed": 11,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "11/X_B3": {
+    "id": "11/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "11/sa",
+      "11/Z_B3"
+    ],
+    "seed": 11,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "11/Z_B3",
+    "first": 0
+  },
+  "11/C1": {
+    "id": "11/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "allowed",
+    "native_seed": 11,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "11/Z_C1": {
+    "id": "11/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "zero",
+    "native_seed": 11,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "11/X_C1": {
+    "id": "11/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "11/sa",
+      "11/Z_C1"
+    ],
+    "seed": 11,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "11/Z_C1",
+    "first": 0
+  },
+  "11/C2": {
+    "id": "11/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "allowed",
+    "native_seed": 11,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "11/Z_C2": {
+    "id": "11/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "zero",
+    "native_seed": 11,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "11/X_C2": {
+    "id": "11/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "11/sa",
+      "11/Z_C2"
+    ],
+    "seed": 11,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "11/Z_C2",
+    "first": 0
+  },
+  "11/C3": {
+    "id": "11/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "allowed",
+    "native_seed": 11,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "11/Z_C3": {
+    "id": "11/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "zero",
+    "native_seed": 11,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "11/D0": {
+    "id": "11/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "11/sa",
+      "11/Z_C3"
+    ],
+    "seed": 11,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "11/Z_C3",
+    "first": 0
+  },
+  "11/D1": {
+    "id": "11/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "11/sa",
+      "11/Z_C3"
+    ],
+    "seed": 11,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "11/Z_C3",
+    "first": 0
+  },
+  "11/D2": {
+    "id": "11/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "11/sa",
+      "11/Z_C3"
+    ],
+    "seed": 11,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "11/Z_C3",
+    "first": 0
+  },
+  "11/D3": {
+    "id": "11/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "11/sa",
+      "11/Z_C3"
+    ],
+    "seed": 11,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "factorial",
+    "native_seed": 1000011,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "11/Z_C3",
+    "first": 0
+  },
+  "11/L0": {
+    "id": "11/L0",
+    "kind": "local",
+    "parents": [
+      "11/Z_B3",
+      "shared/c0",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "11/Z_B3",
+    "label": "11/sa",
+    "dp": 19584,
+    "native_seed": 2000011
+  },
+  "11/W0": {
+    "id": "11/W0",
+    "kind": "windows",
+    "parents": [
+      "11/Z_B3"
+    ],
+    "seed": 11,
+    "tag": "W0",
+    "start": "11/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "11/L1": {
+    "id": "11/L1",
+    "kind": "local",
+    "parents": [
+      "11/Z_B3",
+      "shared/c1",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "11/Z_B3",
+    "label": "11/sa",
+    "dp": 19584,
+    "native_seed": 2000011
+  },
+  "11/W1": {
+    "id": "11/W1",
+    "kind": "windows",
+    "parents": [
+      "11/Z_B3"
+    ],
+    "seed": 11,
+    "tag": "W1",
+    "start": "11/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "11/L2": {
+    "id": "11/L2",
+    "kind": "local",
+    "parents": [
+      "11/Z_B3",
+      "shared/c2",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "11/Z_B3",
+    "label": "11/sa",
+    "dp": 19584,
+    "native_seed": 2000011
+  },
+  "11/W2": {
+    "id": "11/W2",
+    "kind": "windows",
+    "parents": [
+      "11/Z_B3"
+    ],
+    "seed": 11,
+    "tag": "W2",
+    "start": "11/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "11/L3": {
+    "id": "11/L3",
+    "kind": "local",
+    "parents": [
+      "11/Z_B3",
+      "shared/c3",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "11/Z_B3",
+    "label": "11/sa",
+    "dp": 19584,
+    "native_seed": 2000011
+  },
+  "11/W3": {
+    "id": "11/W3",
+    "kind": "windows",
+    "parents": [
+      "11/Z_B3"
+    ],
+    "seed": 11,
+    "tag": "W3",
+    "start": "11/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "11/R1": {
+    "id": "11/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "11/sa",
+      "11/D3"
+    ],
+    "seed": 11,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "refine",
+    "native_seed": 3000011,
+    "dp": 65280,
+    "start": "11/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "11/bank2": {
+    "id": "11/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "11/R1"
+    ],
+    "seed": 11,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "11/R1",
+    "cap": 48,
+    "native_seed": 4000011
+  },
+  "11/R2": {
+    "id": "11/R2",
+    "kind": "route",
+    "parents": [
+      "11/bank2",
+      "11/sa",
+      "11/R1"
+    ],
+    "seed": 11,
+    "tag": "R2",
+    "bank": "11/bank2",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "refine",
+    "native_seed": 4000011,
+    "dp": 130560,
+    "start": "11/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "11/P2": {
+    "id": "11/P2",
+    "kind": "pool",
+    "parents": [
+      "11/R2",
+      "11/bank2",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "P2",
+    "bank": "11/bank2",
+    "start": "11/R2",
+    "label": "11/sa",
+    "dp": 19584,
+    "native_seed": 6000011
+  },
+  "11/bank3": {
+    "id": "11/bank3",
+    "kind": "extend",
+    "parents": [
+      "11/bank2",
+      "11/R2"
+    ],
+    "seed": 11,
+    "tag": "bank3",
+    "parent": "11/bank2",
+    "start": "11/R2",
+    "cap": 48,
+    "native_seed": 5000011
+  },
+  "11/R3": {
+    "id": "11/R3",
+    "kind": "route",
+    "parents": [
+      "11/bank3",
+      "11/sa",
+      "11/R2"
+    ],
+    "seed": 11,
+    "tag": "R3",
+    "bank": "11/bank3",
+    "method": "sa",
+    "label": "11/sa",
+    "mode": "refine",
+    "native_seed": 5000011,
+    "dp": 195840,
+    "start": "11/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "11/P3": {
+    "id": "11/P3",
+    "kind": "pool",
+    "parents": [
+      "11/R3",
+      "11/bank3",
+      "11/sa"
+    ],
+    "seed": 11,
+    "tag": "P3",
+    "bank": "11/bank3",
+    "start": "11/R3",
+    "label": "11/sa",
+    "dp": 32640,
+    "native_seed": 7000011
+  },
+  "11/library": {
+    "id": "11/library",
+    "kind": "library",
+    "parents": [
+      "11/Z_C3",
+      "11/D3",
+      "11/R1",
+      "11/R2",
+      "11/R3",
+      "11/P2",
+      "11/P3"
+    ],
+    "seed": 11,
+    "tag": "library",
+    "stages": [
+      "11/Z_C3",
+      "11/D3",
+      "11/R1",
+      "11/R2",
+      "11/R3"
+    ],
+    "pools": [
+      "11/P2",
+      "11/P3"
+    ]
+  },
+  "11/fresh": {
+    "id": "11/fresh",
+    "kind": "select",
+    "parents": [
+      "11/library"
+    ],
+    "seed": 11,
+    "tag": "fresh",
+    "source": "11/library",
+    "subset": false
+  },
+  "11/geometric": {
+    "id": "11/geometric",
+    "kind": "select",
+    "parents": [
+      "11/library"
+    ],
+    "seed": 11,
+    "tag": "geometric",
+    "source": "11/library",
+    "subset": true
+  },
+  "51/random": {
+    "id": "51/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 51,
+    "tag": "random",
+    "method": "random"
+  },
+  "51/greedy": {
+    "id": "51/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 51,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "51/sa": {
+    "id": "51/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 51,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "51/raw": {
+    "id": "51/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 51,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 51,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "51/B0": {
+    "id": "51/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 51,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 51,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "51/Z_B0": {
+    "id": "51/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 51,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 51,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "51/X_B0": {
+    "id": "51/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "51/Z_B0"
+    ],
+    "seed": 51,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "51/Z_B0",
+    "first": 0
+  },
+  "51/B1": {
+    "id": "51/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/random"
+    ],
+    "seed": 51,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "51/random",
+    "mode": "allowed",
+    "native_seed": 51,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "51/Z_B1": {
+    "id": "51/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/random"
+    ],
+    "seed": 51,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "51/random",
+    "mode": "zero",
+    "native_seed": 51,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "51/X_B1": {
+    "id": "51/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/random",
+      "51/Z_B1"
+    ],
+    "seed": 51,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "51/random",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "51/Z_B1",
+    "first": 0
+  },
+  "51/B2": {
+    "id": "51/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/greedy"
+    ],
+    "seed": 51,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "51/greedy",
+    "mode": "allowed",
+    "native_seed": 51,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "51/Z_B2": {
+    "id": "51/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/greedy"
+    ],
+    "seed": 51,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "51/greedy",
+    "mode": "zero",
+    "native_seed": 51,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "51/X_B2": {
+    "id": "51/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/greedy",
+      "51/Z_B2"
+    ],
+    "seed": 51,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "51/greedy",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "51/Z_B2",
+    "first": 0
+  },
+  "51/B3": {
+    "id": "51/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "allowed",
+    "native_seed": 51,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "51/Z_B3": {
+    "id": "51/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "zero",
+    "native_seed": 51,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "51/X_B3": {
+    "id": "51/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "51/sa",
+      "51/Z_B3"
+    ],
+    "seed": 51,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "51/Z_B3",
+    "first": 0
+  },
+  "51/C1": {
+    "id": "51/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "allowed",
+    "native_seed": 51,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "51/Z_C1": {
+    "id": "51/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "zero",
+    "native_seed": 51,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "51/X_C1": {
+    "id": "51/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "51/sa",
+      "51/Z_C1"
+    ],
+    "seed": 51,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "51/Z_C1",
+    "first": 0
+  },
+  "51/C2": {
+    "id": "51/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "allowed",
+    "native_seed": 51,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "51/Z_C2": {
+    "id": "51/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "zero",
+    "native_seed": 51,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "51/X_C2": {
+    "id": "51/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "51/sa",
+      "51/Z_C2"
+    ],
+    "seed": 51,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "51/Z_C2",
+    "first": 0
+  },
+  "51/C3": {
+    "id": "51/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "allowed",
+    "native_seed": 51,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "51/Z_C3": {
+    "id": "51/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "zero",
+    "native_seed": 51,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "51/D0": {
+    "id": "51/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "51/sa",
+      "51/Z_C3"
+    ],
+    "seed": 51,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "51/Z_C3",
+    "first": 0
+  },
+  "51/D1": {
+    "id": "51/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "51/sa",
+      "51/Z_C3"
+    ],
+    "seed": 51,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "51/Z_C3",
+    "first": 0
+  },
+  "51/D2": {
+    "id": "51/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "51/sa",
+      "51/Z_C3"
+    ],
+    "seed": 51,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "51/Z_C3",
+    "first": 0
+  },
+  "51/D3": {
+    "id": "51/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "51/sa",
+      "51/Z_C3"
+    ],
+    "seed": 51,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "factorial",
+    "native_seed": 1000051,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "51/Z_C3",
+    "first": 0
+  },
+  "51/L0": {
+    "id": "51/L0",
+    "kind": "local",
+    "parents": [
+      "51/Z_B3",
+      "shared/c0",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "51/Z_B3",
+    "label": "51/sa",
+    "dp": 19584,
+    "native_seed": 2000051
+  },
+  "51/W0": {
+    "id": "51/W0",
+    "kind": "windows",
+    "parents": [
+      "51/Z_B3"
+    ],
+    "seed": 51,
+    "tag": "W0",
+    "start": "51/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "51/L1": {
+    "id": "51/L1",
+    "kind": "local",
+    "parents": [
+      "51/Z_B3",
+      "shared/c1",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "51/Z_B3",
+    "label": "51/sa",
+    "dp": 19584,
+    "native_seed": 2000051
+  },
+  "51/W1": {
+    "id": "51/W1",
+    "kind": "windows",
+    "parents": [
+      "51/Z_B3"
+    ],
+    "seed": 51,
+    "tag": "W1",
+    "start": "51/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "51/L2": {
+    "id": "51/L2",
+    "kind": "local",
+    "parents": [
+      "51/Z_B3",
+      "shared/c2",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "51/Z_B3",
+    "label": "51/sa",
+    "dp": 19584,
+    "native_seed": 2000051
+  },
+  "51/W2": {
+    "id": "51/W2",
+    "kind": "windows",
+    "parents": [
+      "51/Z_B3"
+    ],
+    "seed": 51,
+    "tag": "W2",
+    "start": "51/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "51/L3": {
+    "id": "51/L3",
+    "kind": "local",
+    "parents": [
+      "51/Z_B3",
+      "shared/c3",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "51/Z_B3",
+    "label": "51/sa",
+    "dp": 19584,
+    "native_seed": 2000051
+  },
+  "51/W3": {
+    "id": "51/W3",
+    "kind": "windows",
+    "parents": [
+      "51/Z_B3"
+    ],
+    "seed": 51,
+    "tag": "W3",
+    "start": "51/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "51/R1": {
+    "id": "51/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "51/sa",
+      "51/D3"
+    ],
+    "seed": 51,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "refine",
+    "native_seed": 3000051,
+    "dp": 65280,
+    "start": "51/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "51/bank2": {
+    "id": "51/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "51/R1"
+    ],
+    "seed": 51,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "51/R1",
+    "cap": 48,
+    "native_seed": 4000051
+  },
+  "51/R2": {
+    "id": "51/R2",
+    "kind": "route",
+    "parents": [
+      "51/bank2",
+      "51/sa",
+      "51/R1"
+    ],
+    "seed": 51,
+    "tag": "R2",
+    "bank": "51/bank2",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "refine",
+    "native_seed": 4000051,
+    "dp": 130560,
+    "start": "51/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "51/P2": {
+    "id": "51/P2",
+    "kind": "pool",
+    "parents": [
+      "51/R2",
+      "51/bank2",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "P2",
+    "bank": "51/bank2",
+    "start": "51/R2",
+    "label": "51/sa",
+    "dp": 19584,
+    "native_seed": 6000051
+  },
+  "51/bank3": {
+    "id": "51/bank3",
+    "kind": "extend",
+    "parents": [
+      "51/bank2",
+      "51/R2"
+    ],
+    "seed": 51,
+    "tag": "bank3",
+    "parent": "51/bank2",
+    "start": "51/R2",
+    "cap": 48,
+    "native_seed": 5000051
+  },
+  "51/R3": {
+    "id": "51/R3",
+    "kind": "route",
+    "parents": [
+      "51/bank3",
+      "51/sa",
+      "51/R2"
+    ],
+    "seed": 51,
+    "tag": "R3",
+    "bank": "51/bank3",
+    "method": "sa",
+    "label": "51/sa",
+    "mode": "refine",
+    "native_seed": 5000051,
+    "dp": 195840,
+    "start": "51/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "51/P3": {
+    "id": "51/P3",
+    "kind": "pool",
+    "parents": [
+      "51/R3",
+      "51/bank3",
+      "51/sa"
+    ],
+    "seed": 51,
+    "tag": "P3",
+    "bank": "51/bank3",
+    "start": "51/R3",
+    "label": "51/sa",
+    "dp": 32640,
+    "native_seed": 7000051
+  },
+  "51/library": {
+    "id": "51/library",
+    "kind": "library",
+    "parents": [
+      "51/Z_C3",
+      "51/D3",
+      "51/R1",
+      "51/R2",
+      "51/R3",
+      "51/P2",
+      "51/P3"
+    ],
+    "seed": 51,
+    "tag": "library",
+    "stages": [
+      "51/Z_C3",
+      "51/D3",
+      "51/R1",
+      "51/R2",
+      "51/R3"
+    ],
+    "pools": [
+      "51/P2",
+      "51/P3"
+    ]
+  },
+  "51/fresh": {
+    "id": "51/fresh",
+    "kind": "select",
+    "parents": [
+      "51/library"
+    ],
+    "seed": 51,
+    "tag": "fresh",
+    "source": "51/library",
+    "subset": false
+  },
+  "51/geometric": {
+    "id": "51/geometric",
+    "kind": "select",
+    "parents": [
+      "51/library"
+    ],
+    "seed": 51,
+    "tag": "geometric",
+    "source": "51/library",
+    "subset": true
+  },
+  "104729/random": {
+    "id": "104729/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 104729,
+    "tag": "random",
+    "method": "random"
+  },
+  "104729/greedy": {
+    "id": "104729/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 104729,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "104729/sa": {
+    "id": "104729/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 104729,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "104729/raw": {
+    "id": "104729/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 104729,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 104729,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "104729/B0": {
+    "id": "104729/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 104729,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 104729,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "104729/Z_B0": {
+    "id": "104729/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 104729,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 104729,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "104729/X_B0": {
+    "id": "104729/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "104729/Z_B0"
+    ],
+    "seed": 104729,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "104729/Z_B0",
+    "first": 0
+  },
+  "104729/B1": {
+    "id": "104729/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/random"
+    ],
+    "seed": 104729,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "104729/random",
+    "mode": "allowed",
+    "native_seed": 104729,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "104729/Z_B1": {
+    "id": "104729/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/random"
+    ],
+    "seed": 104729,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "104729/random",
+    "mode": "zero",
+    "native_seed": 104729,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "104729/X_B1": {
+    "id": "104729/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/random",
+      "104729/Z_B1"
+    ],
+    "seed": 104729,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "104729/random",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "104729/Z_B1",
+    "first": 0
+  },
+  "104729/B2": {
+    "id": "104729/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/greedy"
+    ],
+    "seed": 104729,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "104729/greedy",
+    "mode": "allowed",
+    "native_seed": 104729,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "104729/Z_B2": {
+    "id": "104729/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/greedy"
+    ],
+    "seed": 104729,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "104729/greedy",
+    "mode": "zero",
+    "native_seed": 104729,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "104729/X_B2": {
+    "id": "104729/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/greedy",
+      "104729/Z_B2"
+    ],
+    "seed": 104729,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "104729/greedy",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "104729/Z_B2",
+    "first": 0
+  },
+  "104729/B3": {
+    "id": "104729/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "allowed",
+    "native_seed": 104729,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "104729/Z_B3": {
+    "id": "104729/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "zero",
+    "native_seed": 104729,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "104729/X_B3": {
+    "id": "104729/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "104729/sa",
+      "104729/Z_B3"
+    ],
+    "seed": 104729,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "104729/Z_B3",
+    "first": 0
+  },
+  "104729/C1": {
+    "id": "104729/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "allowed",
+    "native_seed": 104729,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "104729/Z_C1": {
+    "id": "104729/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "zero",
+    "native_seed": 104729,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "104729/X_C1": {
+    "id": "104729/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "104729/sa",
+      "104729/Z_C1"
+    ],
+    "seed": 104729,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "104729/Z_C1",
+    "first": 0
+  },
+  "104729/C2": {
+    "id": "104729/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "allowed",
+    "native_seed": 104729,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "104729/Z_C2": {
+    "id": "104729/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "zero",
+    "native_seed": 104729,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "104729/X_C2": {
+    "id": "104729/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "104729/sa",
+      "104729/Z_C2"
+    ],
+    "seed": 104729,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "104729/Z_C2",
+    "first": 0
+  },
+  "104729/C3": {
+    "id": "104729/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "allowed",
+    "native_seed": 104729,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "104729/Z_C3": {
+    "id": "104729/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "zero",
+    "native_seed": 104729,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "104729/D0": {
+    "id": "104729/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "104729/sa",
+      "104729/Z_C3"
+    ],
+    "seed": 104729,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "104729/Z_C3",
+    "first": 0
+  },
+  "104729/D1": {
+    "id": "104729/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "104729/sa",
+      "104729/Z_C3"
+    ],
+    "seed": 104729,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "104729/Z_C3",
+    "first": 0
+  },
+  "104729/D2": {
+    "id": "104729/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "104729/sa",
+      "104729/Z_C3"
+    ],
+    "seed": 104729,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "104729/Z_C3",
+    "first": 0
+  },
+  "104729/D3": {
+    "id": "104729/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "104729/sa",
+      "104729/Z_C3"
+    ],
+    "seed": 104729,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "factorial",
+    "native_seed": 1104729,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "104729/Z_C3",
+    "first": 0
+  },
+  "104729/L0": {
+    "id": "104729/L0",
+    "kind": "local",
+    "parents": [
+      "104729/Z_B3",
+      "shared/c0",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "104729/Z_B3",
+    "label": "104729/sa",
+    "dp": 19584,
+    "native_seed": 2104729
+  },
+  "104729/W0": {
+    "id": "104729/W0",
+    "kind": "windows",
+    "parents": [
+      "104729/Z_B3"
+    ],
+    "seed": 104729,
+    "tag": "W0",
+    "start": "104729/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "104729/L1": {
+    "id": "104729/L1",
+    "kind": "local",
+    "parents": [
+      "104729/Z_B3",
+      "shared/c1",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "104729/Z_B3",
+    "label": "104729/sa",
+    "dp": 19584,
+    "native_seed": 2104729
+  },
+  "104729/W1": {
+    "id": "104729/W1",
+    "kind": "windows",
+    "parents": [
+      "104729/Z_B3"
+    ],
+    "seed": 104729,
+    "tag": "W1",
+    "start": "104729/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "104729/L2": {
+    "id": "104729/L2",
+    "kind": "local",
+    "parents": [
+      "104729/Z_B3",
+      "shared/c2",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "104729/Z_B3",
+    "label": "104729/sa",
+    "dp": 19584,
+    "native_seed": 2104729
+  },
+  "104729/W2": {
+    "id": "104729/W2",
+    "kind": "windows",
+    "parents": [
+      "104729/Z_B3"
+    ],
+    "seed": 104729,
+    "tag": "W2",
+    "start": "104729/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "104729/L3": {
+    "id": "104729/L3",
+    "kind": "local",
+    "parents": [
+      "104729/Z_B3",
+      "shared/c3",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "104729/Z_B3",
+    "label": "104729/sa",
+    "dp": 19584,
+    "native_seed": 2104729
+  },
+  "104729/W3": {
+    "id": "104729/W3",
+    "kind": "windows",
+    "parents": [
+      "104729/Z_B3"
+    ],
+    "seed": 104729,
+    "tag": "W3",
+    "start": "104729/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "104729/R1": {
+    "id": "104729/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "104729/sa",
+      "104729/D3"
+    ],
+    "seed": 104729,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "refine",
+    "native_seed": 3104729,
+    "dp": 65280,
+    "start": "104729/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "104729/bank2": {
+    "id": "104729/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "104729/R1"
+    ],
+    "seed": 104729,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "104729/R1",
+    "cap": 48,
+    "native_seed": 4104729
+  },
+  "104729/R2": {
+    "id": "104729/R2",
+    "kind": "route",
+    "parents": [
+      "104729/bank2",
+      "104729/sa",
+      "104729/R1"
+    ],
+    "seed": 104729,
+    "tag": "R2",
+    "bank": "104729/bank2",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "refine",
+    "native_seed": 4104729,
+    "dp": 130560,
+    "start": "104729/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "104729/P2": {
+    "id": "104729/P2",
+    "kind": "pool",
+    "parents": [
+      "104729/R2",
+      "104729/bank2",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "P2",
+    "bank": "104729/bank2",
+    "start": "104729/R2",
+    "label": "104729/sa",
+    "dp": 19584,
+    "native_seed": 6104729
+  },
+  "104729/bank3": {
+    "id": "104729/bank3",
+    "kind": "extend",
+    "parents": [
+      "104729/bank2",
+      "104729/R2"
+    ],
+    "seed": 104729,
+    "tag": "bank3",
+    "parent": "104729/bank2",
+    "start": "104729/R2",
+    "cap": 48,
+    "native_seed": 5104729
+  },
+  "104729/R3": {
+    "id": "104729/R3",
+    "kind": "route",
+    "parents": [
+      "104729/bank3",
+      "104729/sa",
+      "104729/R2"
+    ],
+    "seed": 104729,
+    "tag": "R3",
+    "bank": "104729/bank3",
+    "method": "sa",
+    "label": "104729/sa",
+    "mode": "refine",
+    "native_seed": 5104729,
+    "dp": 195840,
+    "start": "104729/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "104729/P3": {
+    "id": "104729/P3",
+    "kind": "pool",
+    "parents": [
+      "104729/R3",
+      "104729/bank3",
+      "104729/sa"
+    ],
+    "seed": 104729,
+    "tag": "P3",
+    "bank": "104729/bank3",
+    "start": "104729/R3",
+    "label": "104729/sa",
+    "dp": 32640,
+    "native_seed": 7104729
+  },
+  "104729/library": {
+    "id": "104729/library",
+    "kind": "library",
+    "parents": [
+      "104729/Z_C3",
+      "104729/D3",
+      "104729/R1",
+      "104729/R2",
+      "104729/R3",
+      "104729/P2",
+      "104729/P3"
+    ],
+    "seed": 104729,
+    "tag": "library",
+    "stages": [
+      "104729/Z_C3",
+      "104729/D3",
+      "104729/R1",
+      "104729/R2",
+      "104729/R3"
+    ],
+    "pools": [
+      "104729/P2",
+      "104729/P3"
+    ]
+  },
+  "104729/fresh": {
+    "id": "104729/fresh",
+    "kind": "select",
+    "parents": [
+      "104729/library"
+    ],
+    "seed": 104729,
+    "tag": "fresh",
+    "source": "104729/library",
+    "subset": false
+  },
+  "104729/geometric": {
+    "id": "104729/geometric",
+    "kind": "select",
+    "parents": [
+      "104729/library"
+    ],
+    "seed": 104729,
+    "tag": "geometric",
+    "source": "104729/library",
+    "subset": true
+  },
+  "130363/random": {
+    "id": "130363/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 130363,
+    "tag": "random",
+    "method": "random"
+  },
+  "130363/greedy": {
+    "id": "130363/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 130363,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "130363/sa": {
+    "id": "130363/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 130363,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "130363/raw": {
+    "id": "130363/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 130363,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 130363,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "130363/B0": {
+    "id": "130363/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 130363,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 130363,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "130363/Z_B0": {
+    "id": "130363/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 130363,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 130363,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "130363/X_B0": {
+    "id": "130363/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "130363/Z_B0"
+    ],
+    "seed": 130363,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "130363/Z_B0",
+    "first": 0
+  },
+  "130363/B1": {
+    "id": "130363/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/random"
+    ],
+    "seed": 130363,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "130363/random",
+    "mode": "allowed",
+    "native_seed": 130363,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "130363/Z_B1": {
+    "id": "130363/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/random"
+    ],
+    "seed": 130363,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "130363/random",
+    "mode": "zero",
+    "native_seed": 130363,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "130363/X_B1": {
+    "id": "130363/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/random",
+      "130363/Z_B1"
+    ],
+    "seed": 130363,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "130363/random",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "130363/Z_B1",
+    "first": 0
+  },
+  "130363/B2": {
+    "id": "130363/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/greedy"
+    ],
+    "seed": 130363,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "130363/greedy",
+    "mode": "allowed",
+    "native_seed": 130363,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "130363/Z_B2": {
+    "id": "130363/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/greedy"
+    ],
+    "seed": 130363,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "130363/greedy",
+    "mode": "zero",
+    "native_seed": 130363,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "130363/X_B2": {
+    "id": "130363/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/greedy",
+      "130363/Z_B2"
+    ],
+    "seed": 130363,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "130363/greedy",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "130363/Z_B2",
+    "first": 0
+  },
+  "130363/B3": {
+    "id": "130363/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "allowed",
+    "native_seed": 130363,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "130363/Z_B3": {
+    "id": "130363/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "zero",
+    "native_seed": 130363,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "130363/X_B3": {
+    "id": "130363/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "130363/sa",
+      "130363/Z_B3"
+    ],
+    "seed": 130363,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "130363/Z_B3",
+    "first": 0
+  },
+  "130363/C1": {
+    "id": "130363/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "allowed",
+    "native_seed": 130363,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "130363/Z_C1": {
+    "id": "130363/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "zero",
+    "native_seed": 130363,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "130363/X_C1": {
+    "id": "130363/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "130363/sa",
+      "130363/Z_C1"
+    ],
+    "seed": 130363,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "130363/Z_C1",
+    "first": 0
+  },
+  "130363/C2": {
+    "id": "130363/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "allowed",
+    "native_seed": 130363,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "130363/Z_C2": {
+    "id": "130363/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "zero",
+    "native_seed": 130363,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "130363/X_C2": {
+    "id": "130363/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "130363/sa",
+      "130363/Z_C2"
+    ],
+    "seed": 130363,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "130363/Z_C2",
+    "first": 0
+  },
+  "130363/C3": {
+    "id": "130363/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "allowed",
+    "native_seed": 130363,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "130363/Z_C3": {
+    "id": "130363/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "zero",
+    "native_seed": 130363,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "130363/D0": {
+    "id": "130363/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "130363/sa",
+      "130363/Z_C3"
+    ],
+    "seed": 130363,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "130363/Z_C3",
+    "first": 0
+  },
+  "130363/D1": {
+    "id": "130363/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "130363/sa",
+      "130363/Z_C3"
+    ],
+    "seed": 130363,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "130363/Z_C3",
+    "first": 0
+  },
+  "130363/D2": {
+    "id": "130363/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "130363/sa",
+      "130363/Z_C3"
+    ],
+    "seed": 130363,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "130363/Z_C3",
+    "first": 0
+  },
+  "130363/D3": {
+    "id": "130363/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "130363/sa",
+      "130363/Z_C3"
+    ],
+    "seed": 130363,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "factorial",
+    "native_seed": 1130363,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "130363/Z_C3",
+    "first": 0
+  },
+  "130363/L0": {
+    "id": "130363/L0",
+    "kind": "local",
+    "parents": [
+      "130363/Z_B3",
+      "shared/c0",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "130363/Z_B3",
+    "label": "130363/sa",
+    "dp": 19584,
+    "native_seed": 2130363
+  },
+  "130363/W0": {
+    "id": "130363/W0",
+    "kind": "windows",
+    "parents": [
+      "130363/Z_B3"
+    ],
+    "seed": 130363,
+    "tag": "W0",
+    "start": "130363/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "130363/L1": {
+    "id": "130363/L1",
+    "kind": "local",
+    "parents": [
+      "130363/Z_B3",
+      "shared/c1",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "130363/Z_B3",
+    "label": "130363/sa",
+    "dp": 19584,
+    "native_seed": 2130363
+  },
+  "130363/W1": {
+    "id": "130363/W1",
+    "kind": "windows",
+    "parents": [
+      "130363/Z_B3"
+    ],
+    "seed": 130363,
+    "tag": "W1",
+    "start": "130363/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "130363/L2": {
+    "id": "130363/L2",
+    "kind": "local",
+    "parents": [
+      "130363/Z_B3",
+      "shared/c2",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "130363/Z_B3",
+    "label": "130363/sa",
+    "dp": 19584,
+    "native_seed": 2130363
+  },
+  "130363/W2": {
+    "id": "130363/W2",
+    "kind": "windows",
+    "parents": [
+      "130363/Z_B3"
+    ],
+    "seed": 130363,
+    "tag": "W2",
+    "start": "130363/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "130363/L3": {
+    "id": "130363/L3",
+    "kind": "local",
+    "parents": [
+      "130363/Z_B3",
+      "shared/c3",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "130363/Z_B3",
+    "label": "130363/sa",
+    "dp": 19584,
+    "native_seed": 2130363
+  },
+  "130363/W3": {
+    "id": "130363/W3",
+    "kind": "windows",
+    "parents": [
+      "130363/Z_B3"
+    ],
+    "seed": 130363,
+    "tag": "W3",
+    "start": "130363/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "130363/R1": {
+    "id": "130363/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "130363/sa",
+      "130363/D3"
+    ],
+    "seed": 130363,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "refine",
+    "native_seed": 3130363,
+    "dp": 65280,
+    "start": "130363/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "130363/bank2": {
+    "id": "130363/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "130363/R1"
+    ],
+    "seed": 130363,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "130363/R1",
+    "cap": 48,
+    "native_seed": 4130363
+  },
+  "130363/R2": {
+    "id": "130363/R2",
+    "kind": "route",
+    "parents": [
+      "130363/bank2",
+      "130363/sa",
+      "130363/R1"
+    ],
+    "seed": 130363,
+    "tag": "R2",
+    "bank": "130363/bank2",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "refine",
+    "native_seed": 4130363,
+    "dp": 130560,
+    "start": "130363/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "130363/P2": {
+    "id": "130363/P2",
+    "kind": "pool",
+    "parents": [
+      "130363/R2",
+      "130363/bank2",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "P2",
+    "bank": "130363/bank2",
+    "start": "130363/R2",
+    "label": "130363/sa",
+    "dp": 19584,
+    "native_seed": 6130363
+  },
+  "130363/bank3": {
+    "id": "130363/bank3",
+    "kind": "extend",
+    "parents": [
+      "130363/bank2",
+      "130363/R2"
+    ],
+    "seed": 130363,
+    "tag": "bank3",
+    "parent": "130363/bank2",
+    "start": "130363/R2",
+    "cap": 48,
+    "native_seed": 5130363
+  },
+  "130363/R3": {
+    "id": "130363/R3",
+    "kind": "route",
+    "parents": [
+      "130363/bank3",
+      "130363/sa",
+      "130363/R2"
+    ],
+    "seed": 130363,
+    "tag": "R3",
+    "bank": "130363/bank3",
+    "method": "sa",
+    "label": "130363/sa",
+    "mode": "refine",
+    "native_seed": 5130363,
+    "dp": 195840,
+    "start": "130363/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "130363/P3": {
+    "id": "130363/P3",
+    "kind": "pool",
+    "parents": [
+      "130363/R3",
+      "130363/bank3",
+      "130363/sa"
+    ],
+    "seed": 130363,
+    "tag": "P3",
+    "bank": "130363/bank3",
+    "start": "130363/R3",
+    "label": "130363/sa",
+    "dp": 32640,
+    "native_seed": 7130363
+  },
+  "130363/library": {
+    "id": "130363/library",
+    "kind": "library",
+    "parents": [
+      "130363/Z_C3",
+      "130363/D3",
+      "130363/R1",
+      "130363/R2",
+      "130363/R3",
+      "130363/P2",
+      "130363/P3"
+    ],
+    "seed": 130363,
+    "tag": "library",
+    "stages": [
+      "130363/Z_C3",
+      "130363/D3",
+      "130363/R1",
+      "130363/R2",
+      "130363/R3"
+    ],
+    "pools": [
+      "130363/P2",
+      "130363/P3"
+    ]
+  },
+  "130363/fresh": {
+    "id": "130363/fresh",
+    "kind": "select",
+    "parents": [
+      "130363/library"
+    ],
+    "seed": 130363,
+    "tag": "fresh",
+    "source": "130363/library",
+    "subset": false
+  },
+  "130363/geometric": {
+    "id": "130363/geometric",
+    "kind": "select",
+    "parents": [
+      "130363/library"
+    ],
+    "seed": 130363,
+    "tag": "geometric",
+    "source": "130363/library",
+    "subset": true
+  },
+  "155921/random": {
+    "id": "155921/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 155921,
+    "tag": "random",
+    "method": "random"
+  },
+  "155921/greedy": {
+    "id": "155921/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 155921,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "155921/sa": {
+    "id": "155921/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 155921,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "155921/raw": {
+    "id": "155921/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 155921,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 155921,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "155921/B0": {
+    "id": "155921/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 155921,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 155921,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "155921/Z_B0": {
+    "id": "155921/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 155921,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 155921,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "155921/X_B0": {
+    "id": "155921/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "155921/Z_B0"
+    ],
+    "seed": 155921,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "155921/Z_B0",
+    "first": 0
+  },
+  "155921/B1": {
+    "id": "155921/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/random"
+    ],
+    "seed": 155921,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "155921/random",
+    "mode": "allowed",
+    "native_seed": 155921,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "155921/Z_B1": {
+    "id": "155921/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/random"
+    ],
+    "seed": 155921,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "155921/random",
+    "mode": "zero",
+    "native_seed": 155921,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "155921/X_B1": {
+    "id": "155921/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/random",
+      "155921/Z_B1"
+    ],
+    "seed": 155921,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "155921/random",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "155921/Z_B1",
+    "first": 0
+  },
+  "155921/B2": {
+    "id": "155921/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/greedy"
+    ],
+    "seed": 155921,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "155921/greedy",
+    "mode": "allowed",
+    "native_seed": 155921,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "155921/Z_B2": {
+    "id": "155921/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/greedy"
+    ],
+    "seed": 155921,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "155921/greedy",
+    "mode": "zero",
+    "native_seed": 155921,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "155921/X_B2": {
+    "id": "155921/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/greedy",
+      "155921/Z_B2"
+    ],
+    "seed": 155921,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "155921/greedy",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "155921/Z_B2",
+    "first": 0
+  },
+  "155921/B3": {
+    "id": "155921/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "allowed",
+    "native_seed": 155921,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "155921/Z_B3": {
+    "id": "155921/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "zero",
+    "native_seed": 155921,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "155921/X_B3": {
+    "id": "155921/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "155921/sa",
+      "155921/Z_B3"
+    ],
+    "seed": 155921,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "155921/Z_B3",
+    "first": 0
+  },
+  "155921/C1": {
+    "id": "155921/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "allowed",
+    "native_seed": 155921,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "155921/Z_C1": {
+    "id": "155921/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "zero",
+    "native_seed": 155921,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "155921/X_C1": {
+    "id": "155921/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "155921/sa",
+      "155921/Z_C1"
+    ],
+    "seed": 155921,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "155921/Z_C1",
+    "first": 0
+  },
+  "155921/C2": {
+    "id": "155921/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "allowed",
+    "native_seed": 155921,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "155921/Z_C2": {
+    "id": "155921/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "zero",
+    "native_seed": 155921,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "155921/X_C2": {
+    "id": "155921/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "155921/sa",
+      "155921/Z_C2"
+    ],
+    "seed": 155921,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "155921/Z_C2",
+    "first": 0
+  },
+  "155921/C3": {
+    "id": "155921/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "allowed",
+    "native_seed": 155921,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "155921/Z_C3": {
+    "id": "155921/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "zero",
+    "native_seed": 155921,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "155921/D0": {
+    "id": "155921/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "155921/sa",
+      "155921/Z_C3"
+    ],
+    "seed": 155921,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "155921/Z_C3",
+    "first": 0
+  },
+  "155921/D1": {
+    "id": "155921/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "155921/sa",
+      "155921/Z_C3"
+    ],
+    "seed": 155921,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "155921/Z_C3",
+    "first": 0
+  },
+  "155921/D2": {
+    "id": "155921/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "155921/sa",
+      "155921/Z_C3"
+    ],
+    "seed": 155921,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "155921/Z_C3",
+    "first": 0
+  },
+  "155921/D3": {
+    "id": "155921/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "155921/sa",
+      "155921/Z_C3"
+    ],
+    "seed": 155921,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "factorial",
+    "native_seed": 1155921,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "155921/Z_C3",
+    "first": 0
+  },
+  "155921/L0": {
+    "id": "155921/L0",
+    "kind": "local",
+    "parents": [
+      "155921/Z_B3",
+      "shared/c0",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "155921/Z_B3",
+    "label": "155921/sa",
+    "dp": 19584,
+    "native_seed": 2155921
+  },
+  "155921/W0": {
+    "id": "155921/W0",
+    "kind": "windows",
+    "parents": [
+      "155921/Z_B3"
+    ],
+    "seed": 155921,
+    "tag": "W0",
+    "start": "155921/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "155921/L1": {
+    "id": "155921/L1",
+    "kind": "local",
+    "parents": [
+      "155921/Z_B3",
+      "shared/c1",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "155921/Z_B3",
+    "label": "155921/sa",
+    "dp": 19584,
+    "native_seed": 2155921
+  },
+  "155921/W1": {
+    "id": "155921/W1",
+    "kind": "windows",
+    "parents": [
+      "155921/Z_B3"
+    ],
+    "seed": 155921,
+    "tag": "W1",
+    "start": "155921/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "155921/L2": {
+    "id": "155921/L2",
+    "kind": "local",
+    "parents": [
+      "155921/Z_B3",
+      "shared/c2",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "155921/Z_B3",
+    "label": "155921/sa",
+    "dp": 19584,
+    "native_seed": 2155921
+  },
+  "155921/W2": {
+    "id": "155921/W2",
+    "kind": "windows",
+    "parents": [
+      "155921/Z_B3"
+    ],
+    "seed": 155921,
+    "tag": "W2",
+    "start": "155921/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "155921/L3": {
+    "id": "155921/L3",
+    "kind": "local",
+    "parents": [
+      "155921/Z_B3",
+      "shared/c3",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "155921/Z_B3",
+    "label": "155921/sa",
+    "dp": 19584,
+    "native_seed": 2155921
+  },
+  "155921/W3": {
+    "id": "155921/W3",
+    "kind": "windows",
+    "parents": [
+      "155921/Z_B3"
+    ],
+    "seed": 155921,
+    "tag": "W3",
+    "start": "155921/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "155921/R1": {
+    "id": "155921/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "155921/sa",
+      "155921/D3"
+    ],
+    "seed": 155921,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "refine",
+    "native_seed": 3155921,
+    "dp": 65280,
+    "start": "155921/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "155921/bank2": {
+    "id": "155921/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "155921/R1"
+    ],
+    "seed": 155921,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "155921/R1",
+    "cap": 48,
+    "native_seed": 4155921
+  },
+  "155921/R2": {
+    "id": "155921/R2",
+    "kind": "route",
+    "parents": [
+      "155921/bank2",
+      "155921/sa",
+      "155921/R1"
+    ],
+    "seed": 155921,
+    "tag": "R2",
+    "bank": "155921/bank2",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "refine",
+    "native_seed": 4155921,
+    "dp": 130560,
+    "start": "155921/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "155921/P2": {
+    "id": "155921/P2",
+    "kind": "pool",
+    "parents": [
+      "155921/R2",
+      "155921/bank2",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "P2",
+    "bank": "155921/bank2",
+    "start": "155921/R2",
+    "label": "155921/sa",
+    "dp": 19584,
+    "native_seed": 6155921
+  },
+  "155921/bank3": {
+    "id": "155921/bank3",
+    "kind": "extend",
+    "parents": [
+      "155921/bank2",
+      "155921/R2"
+    ],
+    "seed": 155921,
+    "tag": "bank3",
+    "parent": "155921/bank2",
+    "start": "155921/R2",
+    "cap": 48,
+    "native_seed": 5155921
+  },
+  "155921/R3": {
+    "id": "155921/R3",
+    "kind": "route",
+    "parents": [
+      "155921/bank3",
+      "155921/sa",
+      "155921/R2"
+    ],
+    "seed": 155921,
+    "tag": "R3",
+    "bank": "155921/bank3",
+    "method": "sa",
+    "label": "155921/sa",
+    "mode": "refine",
+    "native_seed": 5155921,
+    "dp": 195840,
+    "start": "155921/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "155921/P3": {
+    "id": "155921/P3",
+    "kind": "pool",
+    "parents": [
+      "155921/R3",
+      "155921/bank3",
+      "155921/sa"
+    ],
+    "seed": 155921,
+    "tag": "P3",
+    "bank": "155921/bank3",
+    "start": "155921/R3",
+    "label": "155921/sa",
+    "dp": 32640,
+    "native_seed": 7155921
+  },
+  "155921/library": {
+    "id": "155921/library",
+    "kind": "library",
+    "parents": [
+      "155921/Z_C3",
+      "155921/D3",
+      "155921/R1",
+      "155921/R2",
+      "155921/R3",
+      "155921/P2",
+      "155921/P3"
+    ],
+    "seed": 155921,
+    "tag": "library",
+    "stages": [
+      "155921/Z_C3",
+      "155921/D3",
+      "155921/R1",
+      "155921/R2",
+      "155921/R3"
+    ],
+    "pools": [
+      "155921/P2",
+      "155921/P3"
+    ]
+  },
+  "155921/fresh": {
+    "id": "155921/fresh",
+    "kind": "select",
+    "parents": [
+      "155921/library"
+    ],
+    "seed": 155921,
+    "tag": "fresh",
+    "source": "155921/library",
+    "subset": false
+  },
+  "155921/geometric": {
+    "id": "155921/geometric",
+    "kind": "select",
+    "parents": [
+      "155921/library"
+    ],
+    "seed": 155921,
+    "tag": "geometric",
+    "source": "155921/library",
+    "subset": true
+  },
+  "181081/random": {
+    "id": "181081/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 181081,
+    "tag": "random",
+    "method": "random"
+  },
+  "181081/greedy": {
+    "id": "181081/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 181081,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "181081/sa": {
+    "id": "181081/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 181081,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "181081/raw": {
+    "id": "181081/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 181081,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 181081,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "181081/B0": {
+    "id": "181081/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 181081,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 181081,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "181081/Z_B0": {
+    "id": "181081/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 181081,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 181081,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "181081/X_B0": {
+    "id": "181081/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "181081/Z_B0"
+    ],
+    "seed": 181081,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "181081/Z_B0",
+    "first": 0
+  },
+  "181081/B1": {
+    "id": "181081/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/random"
+    ],
+    "seed": 181081,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "181081/random",
+    "mode": "allowed",
+    "native_seed": 181081,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "181081/Z_B1": {
+    "id": "181081/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/random"
+    ],
+    "seed": 181081,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "181081/random",
+    "mode": "zero",
+    "native_seed": 181081,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "181081/X_B1": {
+    "id": "181081/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/random",
+      "181081/Z_B1"
+    ],
+    "seed": 181081,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "181081/random",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "181081/Z_B1",
+    "first": 0
+  },
+  "181081/B2": {
+    "id": "181081/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/greedy"
+    ],
+    "seed": 181081,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "181081/greedy",
+    "mode": "allowed",
+    "native_seed": 181081,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "181081/Z_B2": {
+    "id": "181081/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/greedy"
+    ],
+    "seed": 181081,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "181081/greedy",
+    "mode": "zero",
+    "native_seed": 181081,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "181081/X_B2": {
+    "id": "181081/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/greedy",
+      "181081/Z_B2"
+    ],
+    "seed": 181081,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "181081/greedy",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "181081/Z_B2",
+    "first": 0
+  },
+  "181081/B3": {
+    "id": "181081/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "allowed",
+    "native_seed": 181081,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "181081/Z_B3": {
+    "id": "181081/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "zero",
+    "native_seed": 181081,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "181081/X_B3": {
+    "id": "181081/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "181081/sa",
+      "181081/Z_B3"
+    ],
+    "seed": 181081,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "181081/Z_B3",
+    "first": 0
+  },
+  "181081/C1": {
+    "id": "181081/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "allowed",
+    "native_seed": 181081,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "181081/Z_C1": {
+    "id": "181081/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "zero",
+    "native_seed": 181081,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "181081/X_C1": {
+    "id": "181081/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "181081/sa",
+      "181081/Z_C1"
+    ],
+    "seed": 181081,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "181081/Z_C1",
+    "first": 0
+  },
+  "181081/C2": {
+    "id": "181081/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "allowed",
+    "native_seed": 181081,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "181081/Z_C2": {
+    "id": "181081/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "zero",
+    "native_seed": 181081,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "181081/X_C2": {
+    "id": "181081/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "181081/sa",
+      "181081/Z_C2"
+    ],
+    "seed": 181081,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "181081/Z_C2",
+    "first": 0
+  },
+  "181081/C3": {
+    "id": "181081/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "allowed",
+    "native_seed": 181081,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "181081/Z_C3": {
+    "id": "181081/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "zero",
+    "native_seed": 181081,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "181081/D0": {
+    "id": "181081/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "181081/sa",
+      "181081/Z_C3"
+    ],
+    "seed": 181081,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "181081/Z_C3",
+    "first": 0
+  },
+  "181081/D1": {
+    "id": "181081/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "181081/sa",
+      "181081/Z_C3"
+    ],
+    "seed": 181081,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "181081/Z_C3",
+    "first": 0
+  },
+  "181081/D2": {
+    "id": "181081/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "181081/sa",
+      "181081/Z_C3"
+    ],
+    "seed": 181081,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "181081/Z_C3",
+    "first": 0
+  },
+  "181081/D3": {
+    "id": "181081/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "181081/sa",
+      "181081/Z_C3"
+    ],
+    "seed": 181081,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "factorial",
+    "native_seed": 1181081,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "181081/Z_C3",
+    "first": 0
+  },
+  "181081/L0": {
+    "id": "181081/L0",
+    "kind": "local",
+    "parents": [
+      "181081/Z_B3",
+      "shared/c0",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "181081/Z_B3",
+    "label": "181081/sa",
+    "dp": 19584,
+    "native_seed": 2181081
+  },
+  "181081/W0": {
+    "id": "181081/W0",
+    "kind": "windows",
+    "parents": [
+      "181081/Z_B3"
+    ],
+    "seed": 181081,
+    "tag": "W0",
+    "start": "181081/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "181081/L1": {
+    "id": "181081/L1",
+    "kind": "local",
+    "parents": [
+      "181081/Z_B3",
+      "shared/c1",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "181081/Z_B3",
+    "label": "181081/sa",
+    "dp": 19584,
+    "native_seed": 2181081
+  },
+  "181081/W1": {
+    "id": "181081/W1",
+    "kind": "windows",
+    "parents": [
+      "181081/Z_B3"
+    ],
+    "seed": 181081,
+    "tag": "W1",
+    "start": "181081/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "181081/L2": {
+    "id": "181081/L2",
+    "kind": "local",
+    "parents": [
+      "181081/Z_B3",
+      "shared/c2",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "181081/Z_B3",
+    "label": "181081/sa",
+    "dp": 19584,
+    "native_seed": 2181081
+  },
+  "181081/W2": {
+    "id": "181081/W2",
+    "kind": "windows",
+    "parents": [
+      "181081/Z_B3"
+    ],
+    "seed": 181081,
+    "tag": "W2",
+    "start": "181081/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "181081/L3": {
+    "id": "181081/L3",
+    "kind": "local",
+    "parents": [
+      "181081/Z_B3",
+      "shared/c3",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "181081/Z_B3",
+    "label": "181081/sa",
+    "dp": 19584,
+    "native_seed": 2181081
+  },
+  "181081/W3": {
+    "id": "181081/W3",
+    "kind": "windows",
+    "parents": [
+      "181081/Z_B3"
+    ],
+    "seed": 181081,
+    "tag": "W3",
+    "start": "181081/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "181081/R1": {
+    "id": "181081/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "181081/sa",
+      "181081/D3"
+    ],
+    "seed": 181081,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "refine",
+    "native_seed": 3181081,
+    "dp": 65280,
+    "start": "181081/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "181081/bank2": {
+    "id": "181081/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "181081/R1"
+    ],
+    "seed": 181081,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "181081/R1",
+    "cap": 48,
+    "native_seed": 4181081
+  },
+  "181081/R2": {
+    "id": "181081/R2",
+    "kind": "route",
+    "parents": [
+      "181081/bank2",
+      "181081/sa",
+      "181081/R1"
+    ],
+    "seed": 181081,
+    "tag": "R2",
+    "bank": "181081/bank2",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "refine",
+    "native_seed": 4181081,
+    "dp": 130560,
+    "start": "181081/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "181081/P2": {
+    "id": "181081/P2",
+    "kind": "pool",
+    "parents": [
+      "181081/R2",
+      "181081/bank2",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "P2",
+    "bank": "181081/bank2",
+    "start": "181081/R2",
+    "label": "181081/sa",
+    "dp": 19584,
+    "native_seed": 6181081
+  },
+  "181081/bank3": {
+    "id": "181081/bank3",
+    "kind": "extend",
+    "parents": [
+      "181081/bank2",
+      "181081/R2"
+    ],
+    "seed": 181081,
+    "tag": "bank3",
+    "parent": "181081/bank2",
+    "start": "181081/R2",
+    "cap": 48,
+    "native_seed": 5181081
+  },
+  "181081/R3": {
+    "id": "181081/R3",
+    "kind": "route",
+    "parents": [
+      "181081/bank3",
+      "181081/sa",
+      "181081/R2"
+    ],
+    "seed": 181081,
+    "tag": "R3",
+    "bank": "181081/bank3",
+    "method": "sa",
+    "label": "181081/sa",
+    "mode": "refine",
+    "native_seed": 5181081,
+    "dp": 195840,
+    "start": "181081/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "181081/P3": {
+    "id": "181081/P3",
+    "kind": "pool",
+    "parents": [
+      "181081/R3",
+      "181081/bank3",
+      "181081/sa"
+    ],
+    "seed": 181081,
+    "tag": "P3",
+    "bank": "181081/bank3",
+    "start": "181081/R3",
+    "label": "181081/sa",
+    "dp": 32640,
+    "native_seed": 7181081
+  },
+  "181081/library": {
+    "id": "181081/library",
+    "kind": "library",
+    "parents": [
+      "181081/Z_C3",
+      "181081/D3",
+      "181081/R1",
+      "181081/R2",
+      "181081/R3",
+      "181081/P2",
+      "181081/P3"
+    ],
+    "seed": 181081,
+    "tag": "library",
+    "stages": [
+      "181081/Z_C3",
+      "181081/D3",
+      "181081/R1",
+      "181081/R2",
+      "181081/R3"
+    ],
+    "pools": [
+      "181081/P2",
+      "181081/P3"
+    ]
+  },
+  "181081/fresh": {
+    "id": "181081/fresh",
+    "kind": "select",
+    "parents": [
+      "181081/library"
+    ],
+    "seed": 181081,
+    "tag": "fresh",
+    "source": "181081/library",
+    "subset": false
+  },
+  "181081/geometric": {
+    "id": "181081/geometric",
+    "kind": "select",
+    "parents": [
+      "181081/library"
+    ],
+    "seed": 181081,
+    "tag": "geometric",
+    "source": "181081/library",
+    "subset": true
+  },
+  "205019/random": {
+    "id": "205019/random",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 205019,
+    "tag": "random",
+    "method": "random"
+  },
+  "205019/greedy": {
+    "id": "205019/greedy",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 205019,
+    "tag": "greedy",
+    "method": "greedy"
+  },
+  "205019/sa": {
+    "id": "205019/sa",
+    "kind": "assignment",
+    "parents": [],
+    "seed": 205019,
+    "tag": "sa",
+    "method": "sa"
+  },
+  "205019/raw": {
+    "id": "205019/raw",
+    "kind": "route",
+    "parents": [
+      "shared/raw",
+      "shared/symmetric"
+    ],
+    "seed": 205019,
+    "tag": "raw",
+    "bank": "shared/raw",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "raw",
+    "first": 0,
+    "dp": 0,
+    "native_seed": 205019,
+    "allow": false,
+    "joint": false,
+    "move_xy": true
+  },
+  "205019/B0": {
+    "id": "205019/B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 205019,
+    "tag": "B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "allowed",
+    "native_seed": 205019,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "205019/Z_B0": {
+    "id": "205019/Z_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric"
+    ],
+    "seed": 205019,
+    "tag": "Z_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "zero",
+    "native_seed": 205019,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "205019/X_B0": {
+    "id": "205019/X_B0",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "shared/symmetric",
+      "205019/Z_B0"
+    ],
+    "seed": 205019,
+    "tag": "X_B0",
+    "bank": "shared/c0",
+    "method": "symmetric",
+    "label": "shared/symmetric",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "205019/Z_B0",
+    "first": 0
+  },
+  "205019/B1": {
+    "id": "205019/B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/random"
+    ],
+    "seed": 205019,
+    "tag": "B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "205019/random",
+    "mode": "allowed",
+    "native_seed": 205019,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "205019/Z_B1": {
+    "id": "205019/Z_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/random"
+    ],
+    "seed": 205019,
+    "tag": "Z_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "205019/random",
+    "mode": "zero",
+    "native_seed": 205019,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "205019/X_B1": {
+    "id": "205019/X_B1",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/random",
+      "205019/Z_B1"
+    ],
+    "seed": 205019,
+    "tag": "X_B1",
+    "bank": "shared/c0",
+    "method": "random",
+    "label": "205019/random",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "205019/Z_B1",
+    "first": 0
+  },
+  "205019/B2": {
+    "id": "205019/B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/greedy"
+    ],
+    "seed": 205019,
+    "tag": "B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "205019/greedy",
+    "mode": "allowed",
+    "native_seed": 205019,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "205019/Z_B2": {
+    "id": "205019/Z_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/greedy"
+    ],
+    "seed": 205019,
+    "tag": "Z_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "205019/greedy",
+    "mode": "zero",
+    "native_seed": 205019,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "205019/X_B2": {
+    "id": "205019/X_B2",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/greedy",
+      "205019/Z_B2"
+    ],
+    "seed": 205019,
+    "tag": "X_B2",
+    "bank": "shared/c0",
+    "method": "greedy",
+    "label": "205019/greedy",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "205019/Z_B2",
+    "first": 0
+  },
+  "205019/B3": {
+    "id": "205019/B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "allowed",
+    "native_seed": 205019,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "205019/Z_B3": {
+    "id": "205019/Z_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "Z_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "zero",
+    "native_seed": 205019,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "205019/X_B3": {
+    "id": "205019/X_B3",
+    "kind": "route",
+    "parents": [
+      "shared/c0",
+      "205019/sa",
+      "205019/Z_B3"
+    ],
+    "seed": 205019,
+    "tag": "X_B3",
+    "bank": "shared/c0",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "205019/Z_B3",
+    "first": 0
+  },
+  "205019/C1": {
+    "id": "205019/C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "allowed",
+    "native_seed": 205019,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "205019/Z_C1": {
+    "id": "205019/Z_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "Z_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "zero",
+    "native_seed": 205019,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "205019/X_C1": {
+    "id": "205019/X_C1",
+    "kind": "route",
+    "parents": [
+      "shared/c1",
+      "205019/sa",
+      "205019/Z_C1"
+    ],
+    "seed": 205019,
+    "tag": "X_C1",
+    "bank": "shared/c1",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "205019/Z_C1",
+    "first": 0
+  },
+  "205019/C2": {
+    "id": "205019/C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "allowed",
+    "native_seed": 205019,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "205019/Z_C2": {
+    "id": "205019/Z_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "Z_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "zero",
+    "native_seed": 205019,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "205019/X_C2": {
+    "id": "205019/X_C2",
+    "kind": "route",
+    "parents": [
+      "shared/c2",
+      "205019/sa",
+      "205019/Z_C2"
+    ],
+    "seed": 205019,
+    "tag": "X_C2",
+    "bank": "shared/c2",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "205019/Z_C2",
+    "first": 0
+  },
+  "205019/C3": {
+    "id": "205019/C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "allowed",
+    "native_seed": 205019,
+    "dp": 6528,
+    "allow": true,
+    "joint": false,
+    "move_xy": true,
+    "first": 3
+  },
+  "205019/Z_C3": {
+    "id": "205019/Z_C3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "Z_C3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "zero",
+    "native_seed": 205019,
+    "dp": 0,
+    "allow": false,
+    "joint": false,
+    "move_xy": true,
+    "first": 4
+  },
+  "205019/D0": {
+    "id": "205019/D0",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "205019/sa",
+      "205019/Z_C3"
+    ],
+    "seed": 205019,
+    "tag": "D0",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": false,
+    "start": "205019/Z_C3",
+    "first": 0
+  },
+  "205019/D1": {
+    "id": "205019/D1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "205019/sa",
+      "205019/Z_C3"
+    ],
+    "seed": 205019,
+    "tag": "D1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": false,
+    "joint": true,
+    "start": "205019/Z_C3",
+    "first": 0
+  },
+  "205019/D2": {
+    "id": "205019/D2",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "205019/sa",
+      "205019/Z_C3"
+    ],
+    "seed": 205019,
+    "tag": "D2",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": false,
+    "start": "205019/Z_C3",
+    "first": 0
+  },
+  "205019/D3": {
+    "id": "205019/D3",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "205019/sa",
+      "205019/Z_C3"
+    ],
+    "seed": 205019,
+    "tag": "D3",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "factorial",
+    "native_seed": 1205019,
+    "dp": 16320,
+    "allow": false,
+    "move_xy": true,
+    "joint": true,
+    "start": "205019/Z_C3",
+    "first": 0
+  },
+  "205019/L0": {
+    "id": "205019/L0",
+    "kind": "local",
+    "parents": [
+      "205019/Z_B3",
+      "shared/c0",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "L0",
+    "bank": "shared/c0",
+    "start": "205019/Z_B3",
+    "label": "205019/sa",
+    "dp": 19584,
+    "native_seed": 2205019
+  },
+  "205019/W0": {
+    "id": "205019/W0",
+    "kind": "windows",
+    "parents": [
+      "205019/Z_B3"
+    ],
+    "seed": 205019,
+    "tag": "W0",
+    "start": "205019/Z_B3",
+    "inc": false,
+    "through": false,
+    "slots": 48
+  },
+  "205019/L1": {
+    "id": "205019/L1",
+    "kind": "local",
+    "parents": [
+      "205019/Z_B3",
+      "shared/c1",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "L1",
+    "bank": "shared/c1",
+    "start": "205019/Z_B3",
+    "label": "205019/sa",
+    "dp": 19584,
+    "native_seed": 2205019
+  },
+  "205019/W1": {
+    "id": "205019/W1",
+    "kind": "windows",
+    "parents": [
+      "205019/Z_B3"
+    ],
+    "seed": 205019,
+    "tag": "W1",
+    "start": "205019/Z_B3",
+    "inc": true,
+    "through": false,
+    "slots": 48
+  },
+  "205019/L2": {
+    "id": "205019/L2",
+    "kind": "local",
+    "parents": [
+      "205019/Z_B3",
+      "shared/c2",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "L2",
+    "bank": "shared/c2",
+    "start": "205019/Z_B3",
+    "label": "205019/sa",
+    "dp": 19584,
+    "native_seed": 2205019
+  },
+  "205019/W2": {
+    "id": "205019/W2",
+    "kind": "windows",
+    "parents": [
+      "205019/Z_B3"
+    ],
+    "seed": 205019,
+    "tag": "W2",
+    "start": "205019/Z_B3",
+    "inc": false,
+    "through": true,
+    "slots": 48
+  },
+  "205019/L3": {
+    "id": "205019/L3",
+    "kind": "local",
+    "parents": [
+      "205019/Z_B3",
+      "shared/c3",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "L3",
+    "bank": "shared/c3",
+    "start": "205019/Z_B3",
+    "label": "205019/sa",
+    "dp": 19584,
+    "native_seed": 2205019
+  },
+  "205019/W3": {
+    "id": "205019/W3",
+    "kind": "windows",
+    "parents": [
+      "205019/Z_B3"
+    ],
+    "seed": 205019,
+    "tag": "W3",
+    "start": "205019/Z_B3",
+    "inc": true,
+    "through": true,
+    "slots": 48
+  },
+  "205019/R1": {
+    "id": "205019/R1",
+    "kind": "route",
+    "parents": [
+      "shared/c3",
+      "205019/sa",
+      "205019/D3"
+    ],
+    "seed": 205019,
+    "tag": "R1",
+    "bank": "shared/c3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "refine",
+    "native_seed": 3205019,
+    "dp": 65280,
+    "start": "205019/D3",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "205019/bank2": {
+    "id": "205019/bank2",
+    "kind": "extend",
+    "parents": [
+      "shared/c3",
+      "205019/R1"
+    ],
+    "seed": 205019,
+    "tag": "bank2",
+    "parent": "shared/c3",
+    "start": "205019/R1",
+    "cap": 48,
+    "native_seed": 4205019
+  },
+  "205019/R2": {
+    "id": "205019/R2",
+    "kind": "route",
+    "parents": [
+      "205019/bank2",
+      "205019/sa",
+      "205019/R1"
+    ],
+    "seed": 205019,
+    "tag": "R2",
+    "bank": "205019/bank2",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "refine",
+    "native_seed": 4205019,
+    "dp": 130560,
+    "start": "205019/R1",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "205019/P2": {
+    "id": "205019/P2",
+    "kind": "pool",
+    "parents": [
+      "205019/R2",
+      "205019/bank2",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "P2",
+    "bank": "205019/bank2",
+    "start": "205019/R2",
+    "label": "205019/sa",
+    "dp": 19584,
+    "native_seed": 6205019
+  },
+  "205019/bank3": {
+    "id": "205019/bank3",
+    "kind": "extend",
+    "parents": [
+      "205019/bank2",
+      "205019/R2"
+    ],
+    "seed": 205019,
+    "tag": "bank3",
+    "parent": "205019/bank2",
+    "start": "205019/R2",
+    "cap": 48,
+    "native_seed": 5205019
+  },
+  "205019/R3": {
+    "id": "205019/R3",
+    "kind": "route",
+    "parents": [
+      "205019/bank3",
+      "205019/sa",
+      "205019/R2"
+    ],
+    "seed": 205019,
+    "tag": "R3",
+    "bank": "205019/bank3",
+    "method": "sa",
+    "label": "205019/sa",
+    "mode": "refine",
+    "native_seed": 5205019,
+    "dp": 195840,
+    "start": "205019/R2",
+    "allow": false,
+    "joint": true,
+    "move_xy": true,
+    "first": 0
+  },
+  "205019/P3": {
+    "id": "205019/P3",
+    "kind": "pool",
+    "parents": [
+      "205019/R3",
+      "205019/bank3",
+      "205019/sa"
+    ],
+    "seed": 205019,
+    "tag": "P3",
+    "bank": "205019/bank3",
+    "start": "205019/R3",
+    "label": "205019/sa",
+    "dp": 32640,
+    "native_seed": 7205019
+  },
+  "205019/library": {
+    "id": "205019/library",
+    "kind": "library",
+    "parents": [
+      "205019/Z_C3",
+      "205019/D3",
+      "205019/R1",
+      "205019/R2",
+      "205019/R3",
+      "205019/P2",
+      "205019/P3"
+    ],
+    "seed": 205019,
+    "tag": "library",
+    "stages": [
+      "205019/Z_C3",
+      "205019/D3",
+      "205019/R1",
+      "205019/R2",
+      "205019/R3"
+    ],
+    "pools": [
+      "205019/P2",
+      "205019/P3"
+    ]
+  },
+  "205019/fresh": {
+    "id": "205019/fresh",
+    "kind": "select",
+    "parents": [
+      "205019/library"
+    ],
+    "seed": 205019,
+    "tag": "fresh",
+    "source": "205019/library",
+    "subset": false
+  },
+  "205019/geometric": {
+    "id": "205019/geometric",
+    "kind": "select",
+    "parents": [
+      "205019/library"
+    ],
+    "seed": 205019,
+    "tag": "geometric",
+    "source": "205019/library",
+    "subset": true
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "source": "OE_Paper\\Revision_03\\03_Supplementary\\Supporting_Data\\profile_costs.csv.gz",
+  "sha256": "6ce6dd87372a25d8fd7a54828de53338b67e87f7322316f383111bad04ace56c",
+  "rows": 9427,
+  "unchanged": true,
+  "nominal_checked": true,
+  "basis": "Existing route-level alternatives for the frozen domain only. Checked by route ID, full geometry digest and nominal value. No price enters construction or selection."
+}

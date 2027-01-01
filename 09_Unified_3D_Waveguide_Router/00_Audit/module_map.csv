@@ -1,0 +1,21 @@
+ID,Topic,Source,Entry,Integration,Use
+1,Ports,E/P0/raw.py,read_end,02_Router/netlist.py,rebuild_and_pin
+2,Symmetric,T/COLD_START_20_HEIGHT_1024/code_snapshot/coldstart20/run_initial.py,initial fanout,02_Router/layers.py,replace_manual_groups
+3,SA,N/non_c4_crossing_opt_1024/code/assign_opt.py,crossing_graph+partition_min_intra,02_Router/layers.py,load_preserving_swaps
+4,Planar,E/P0/code/direct_8204/tangents.py,tangent,03_Geometry/catalogue.py,adapt
+5,Planar S,F/fanout1024/layer2d.py,local_multi_arc_regions,03_Geometry/catalogue.py,independent_gating
+6,Radius,R/variable_bend_radius_1024/02_engine/vbr/router.py,MultiRadiusPolicy,03_Geometry/catalogue.py,separate_policy
+7,Longitudinal DP,E/P0/code/optimize_1024/search.cpp,propose,02_Router/kernel.cpp,extend
+8,Raw pack,E/P0/code/direct_8204/router.cpp,main,02_Router/kernel.cpp,replace_entry
+9,Rip-up,E/P1/factorial.cpp,transaction,02_Router/kernel.cpp,extend
+10,Inclined,E/P0/code/elegant_3d_1024/spatial/skew.py,spatial_pieces,03_Geometry/devices.py,registered_templates
+11,Through turn,H/optimize_1024/merge/merge.py,search,03_Geometry/devices.py,registered_templates
+12,Whole routes,H/optimize_1024/master/solve.py,library+clashes,04_Optimization/select_routes.py,rebuild
+13,Optics,S/device_library.csv.gz+crossing_nodes.csv,v3,05_Optical_Model/model.py,freeze
+14,Optical objective,R/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/scripts/opt_problem.py,load_costs,04_Optimization/select_routes.py,recost
+15,Verification,E/P0/check.py+F/d56/index.py+S/curve_metrics.py,ref+strict+intersections,06_Validation/verify.py,independent_replay
+16,Seeds,E/Alignment/run.py+E/P1/protocol.json+E/Turns/protocol.json,paired budgets,07_Experiments,redesign
+17,Early 3D,OpticalWaveguideRouterNative3D/src/native3d/search/astar.py,search,00_Audit,context_only
+18,Earlier stage,H/zero_crossing_1024/reproduce.py,search,00_Audit,historical_only
+19,Historical DII,E/Library/inputs.zip+E/Library/replay.py,archived domains,04_Optimization/frozen.py,regression_only
+20,Reference graph,work/autorouter-upload-20261019/OpticalWaveguideRouter2D/_reference/problem_graph.py,earlier 2D,00_Audit,context_only

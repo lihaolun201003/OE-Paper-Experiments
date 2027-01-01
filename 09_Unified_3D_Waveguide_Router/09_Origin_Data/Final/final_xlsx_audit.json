@@ -1,0 +1,70 @@
+{
+  "source": "b96fe89dede4f191d21cf5fd64982b83de2a9a32346c536a0bfe91c64b98679f",
+  "name": "Final_results.xlsx",
+  "sheets": [
+    {
+      "name": "A3_D6",
+      "rows": 10,
+      "columns": 31,
+      "errors": 0
+    },
+    {
+      "name": "A3_Statistics",
+      "rows": 33,
+      "columns": 9,
+      "errors": 0
+    },
+    {
+      "name": "D4_D7",
+      "rows": 10,
+      "columns": 36,
+      "errors": 0
+    },
+    {
+      "name": "D4_D7_By_seed",
+      "rows": 55,
+      "columns": 34,
+      "errors": 0
+    },
+    {
+      "name": "Paired",
+      "rows": 44,
+      "columns": 21,
+      "errors": 0
+    },
+    {
+      "name": "Channels",
+      "rows": 10240,
+      "columns": 17,
+      "errors": 0
+    }
+  ],
+  "origin": [
+    {
+      "table": "A3_D6_by_seed",
+      "rows": 10
+    },
+    {
+      "table": "A3_D6_summary",
+      "rows": 33
+    },
+    {
+      "table": "D4_D7_means",
+      "rows": 10
+    },
+    {
+      "table": "D4_D7_by_seed",
+      "rows": 55
+    },
+    {
+      "table": "D4_D7_paired",
+      "rows": 44
+    },
+    {
+      "table": "A3_D6_channels",
+      "rows": 10240
+    }
+  ],
+  "checked": 177980,
+  "inspect": "{\"kind\":\"region\",\"sheet\":\"A3_D6\",\"address\":\"A1:F5\",\"rows\":5,\"cols\":6,\"nonEmpty\":30,\"text\":30,\"maxTextLength\":18,\"preview\":[[\"seed\",\"routed\",\"success_rate\",\"crossings\",\"transitions\",\"vertical_mm\"],[\"8854\",\"1024\",\"1\",\"0\",\"1858\",\"298.9999999999988\"],[\"1144\",\"1024\",\"1\",\"0\",\"1835\",\"286.49999999999886\"],[\"261\",\"1024\",\"1\",\"0\",\"1827\",\"285.0999999999997\"],[\"11\",\"1024\",\"1\",\"0\",\"1844\",\"299.0999999999994\"]],\"previewAddress\":\"A1:F5\",\"previewRows\":5,\"previewCols\":6}"
+}

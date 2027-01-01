@@ -1,0 +1,136 @@
+{
+  "source": "b96fe89dede4f191d21cf5fd64982b83de2a9a32346c536a0bfe91c64b98679f",
+  "name": "Statistical_summary.xlsx",
+  "sheets": [
+    {
+      "name": "A_means",
+      "rows": 4,
+      "columns": 6,
+      "errors": 0
+    },
+    {
+      "name": "A_boards",
+      "rows": 40,
+      "columns": 7,
+      "errors": 0
+    },
+    {
+      "name": "Primary_effects",
+      "rows": 138,
+      "columns": 16,
+      "errors": 0
+    },
+    {
+      "name": "Groups",
+      "rows": 2656,
+      "columns": 12,
+      "errors": 0
+    },
+    {
+      "name": "Paired",
+      "rows": 1189,
+      "columns": 16,
+      "errors": 0
+    },
+    {
+      "name": "Effects_by_seed",
+      "rows": 877,
+      "columns": 8,
+      "errors": 0
+    },
+    {
+      "name": "D_sensitivity",
+      "rows": 315,
+      "columns": 11,
+      "errors": 0
+    },
+    {
+      "name": "Model_checks",
+      "rows": 754,
+      "columns": 9,
+      "errors": 0
+    },
+    {
+      "name": "Channel_changes",
+      "rows": 92,
+      "columns": 19,
+      "errors": 0
+    },
+    {
+      "name": "Libraries",
+      "rows": 21,
+      "columns": 11,
+      "errors": 0
+    },
+    {
+      "name": "Proxy_checks",
+      "rows": 20,
+      "columns": 7,
+      "errors": 0
+    },
+    {
+      "name": "Definitions",
+      "rows": 17,
+      "columns": 2,
+      "errors": 0
+    },
+    {
+      "name": "Failures",
+      "rows": 8,
+      "columns": 7,
+      "errors": 0
+    }
+  ],
+  "origin": [
+    {
+      "table": "Fig5a_runs",
+      "rows": 40
+    },
+    {
+      "table": "Fig5a_overall_comparison",
+      "rows": 4
+    },
+    {
+      "table": "Paired_summary",
+      "rows": 1189
+    },
+    {
+      "table": "Group_statistics",
+      "rows": 2656
+    },
+    {
+      "table": "Paired_summary",
+      "rows": 1189
+    },
+    {
+      "table": "Paired_runs",
+      "rows": 10233
+    },
+    {
+      "table": "Sensitivity_statistics",
+      "rows": 315
+    },
+    {
+      "table": "Model_scenarios",
+      "rows": 754
+    },
+    {
+      "table": "Selection_sensitivity",
+      "rows": 92
+    },
+    {
+      "table": "Library_checks",
+      "rows": 21
+    },
+    {
+      "table": "Proxy_correlations",
+      "rows": 20
+    },
+    {
+      "table": "Failures",
+      "rows": 8
+    }
+  ],
+  "checked": 70518,
+  "inspect": "{\"kind\":\"region\",\"sheet\":\"A_means\",\"address\":\"A1:F5\",\"rows\":5,\"cols\":6,\"nonEmpty\":30,\"text\":30,\"maxTextLength\":18,\"preview\":[[\"arm\",\"crossings\",\"transitions\",\"length_m\",\"mean_loss_db\",\"max_loss_db\"],[\"A0\",\"3248.9\",\"1805\",\"127.70137953490976\",\"1.21571036786967\",\"3.671160091725549\"],[\"A1\",\"1894.7\",\"1732.6\",\"127.44436476002912\",\"1.199160928984254\",\"3.5950094932833165\"],[\"A2\",\"2868\",\"1839.4\",\"128.83140642843802\",\"1.2463874247581541\",\"3.9171808778077946\"],[\"A3\",\"0\",\"1845.6\",\"126.3481319029024\",\"0.804066247023469\",\"1.4173363656840234\"]],\"previewAddress\":\"A1:F5\",\"previewRows\":5,\"previewCols\":6}"
+}

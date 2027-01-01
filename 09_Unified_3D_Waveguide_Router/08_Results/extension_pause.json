@@ -1,0 +1,26 @@
+{
+  "utc": "2026-12-31T08:53:15.786610+00:00",
+  "scope": "optional supplemental long-budget interventions only",
+  "main": "formal",
+  "retained_jobs": [
+    {
+      "pid": 23108,
+      "optional": "07_Experiments/extended.py",
+      "children": [
+        {
+          "pid": 5896,
+          "stage": "8854/C0/R3"
+        },
+        {
+          "pid": 19772,
+          "stage": "8854/C1/bank3"
+        }
+      ]
+    },
+    {
+      "pid": 12112,
+      "optional": "07_Experiments/complete_selection.py",
+      "children": []
+    }
+  ]
+}

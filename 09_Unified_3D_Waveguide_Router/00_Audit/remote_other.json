@@ -1,0 +1,92 @@
+[
+  {
+    "repo": "OpticalWaveguideRouterNative3D",
+    "path": "src/native3d/search/astar.py",
+    "revision": "7e8351c74c80823f608eb0c1f25747fc91b5d231",
+    "blob": "9c3aa5ee7d53ebad12853d12f7922b5413d28696",
+    "url": "https://github.com/lihaolun201003/OpticalWaveguideRouterNative3D/blob/7e8351c74c80823f608eb0c1f25747fc91b5d231/src/native3d/search/astar.py",
+    "chars": 22695,
+    "excerpt": "\"\"\"Phase 4: native 3D A* over the pose state space.\n\n    edge_cost = primitive_length + congestion_penalty      (congestion >= 0)\n    g         = sum of real edge costs along the node chain\n    f         = g + h\n\nHeuristic (admissible, consistent):\n    h(s) = max(0, |target_position - s.position| - eps_pos)\n\nAdmissibility argument: every legal path",
+    "error": null
+  },
+  {
+    "repo": "1217-report-materials",
+    "path": "experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/scripts/opt_problem.py",
+    "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+    "blob": "53d7ab7204afc1864aac29b4f3267fdbad6b83e7",
+    "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/RSoft_SPATIAL_BEND_LOSS_AND_OPTIMAL_ROUTING_1024/scripts/opt_problem.py",
+    "chars": 7029,
+    "excerpt": "\"\"\"Frozen 9,427-route optical master. No field solver or deck generation.\"\"\"\nfrom board import *\nfrom scipy import sparse\nfrom scipy.optimize import milp,linprog,Bounds,LinearConstraint\nimport scipy\nsys.path.insert(0,str(Z/'master'))\nfrom fast import maximal_groups\nfrom propagate import supports,propagate,narrow\n\nFROZEN='2085cb2507fa1202e3116ccbefe",
+    "error": null
+  },
+  {
+    "repo": "1217-report-materials",
+    "path": "experiments/ZERO_CROSSING_1024/master/solve.py",
+    "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+    "blob": "1c70fc11f241a3106e9a8380629116a84c0a9b5f",
+    "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/ZERO_CROSSING_1024/master/solve.py",
+    "chars": 17568,
+    "excerpt": "\"\"\"Exact whole-route assignment from multiple validated 1024-route archives.\n\npython -B solve.py OUT BOARD_DIR [BOARD_DIR ...]\npython -B solve.py OUT --verify\n\"\"\"\nimport argparse\nfrom collections import Counter, defaultdict\nfrom dataclasses import dataclass\nimport csv\nimport hashlib\nimport json\nimport math\nimport os\nfrom pathlib import Path\nimport ",
+    "error": null
+  },
+  {
+    "repo": "1217-report-materials",
+    "path": "experiments/INCLINED_TURNS_1024/ten_ideas_1024/ramp/ramp.py",
+    "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+    "blob": "4bb18feaa611d2ddd3a37f20e9c7eda2140ca6f9",
+    "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/INCLINED_TURNS_1024/ten_ideas_1024/ramp/ramp.py",
+    "chars": 7921,
+    "excerpt": "\"\"\"Replace consecutive collinear transitions by one circular–linear–circular ramp.\"\"\"\nimport sys,csv,time\nfrom pathlib import Path\nRAMP_DIR=Path(__file__).resolve().parent\nSPATIAL=RAMP_DIR.parents[1]/'elegant_3d_1024/spatial'\nsys.path.insert(0,str(SPATIAL))\nfrom audit import *\nSRC=SPATIAL/'hybrid_blong/routes_spatial.json'\n\n\ndef target():\n    impor",
+    "error": null
+  },
+  {
+    "repo": "1217-report-materials",
+    "path": "experiments/variable_bend_radius_1024/comparison.csv",
+    "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+    "blob": "4da83e678a3ce291edd9f462f7f8fafe280c7603",
+    "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/variable_bend_radius_1024/comparison.csv",
+    "chars": 27661,
+    "excerpt": "﻿experiment,arm,mode,policy,radius_mm,radii_mm,seed,routed_bodies,expected_bodies,failed_bodies,routed_all,crossings,crossing_pairs,routes_with_crossings,max_crossings_per_route,p95_crossings_per_route,mean_crossings_per_route,min_crossing_angle_deg,n_lt_15,n_lt_30,n_lt_45,n_lt_60,total_body_length_mm,mean_body_length_mm,p95_body_length_mm,max_body",
+    "error": null
+  },
+  {
+    "repo": "1217-report-materials",
+    "path": "experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/experiment_matrix.csv",
+    "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+    "blob": "c7e859651ffb62daf48baf7ca08a6e9a4421633b",
+    "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/RSoft_CROSSING_ANGLE_CONVERGENCE/experiment_matrix.csv",
+    "chars": 2146,
+    "excerpt": "case_id,phase,angle_deg,grid_um,queue_priority,status,reason,active_variant\na60_g0.24,P0,60.0,0.24,1,strict_history,,\na75_g0.24,P0,75.0,0.24,2,strict_history,,\na60_g0.18,P0,60.0,0.18,3,new_native,,\na75_g0.18,P0,75.0,0.18,4,new_native,,\na60_g0.15,P0,60.0,0.15,5,new_native,,\na75_g0.15,P0,75.0,0.15,6,new_native,,\na60_g0.12,P0,60.0,0.12,7,new_native,,\n",
+    "error": null
+  },
+  {
+    "repo": "1217-report-materials",
+    "path": "experiments/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv",
+    "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+    "blob": "00fd5c886874906a74a34eb0416c006d82a67451",
+    "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/RSoft_2026_GPU_COMPLETE_OPTICAL_VALIDATION_1024/EXPERIMENT_STATUS.csv",
+    "chars": 600188,
+    "excerpt": "﻿id,section,queue,solver,process,status,priority,started,ended,wall_s,return_code,version,compute,gpu_init_s,precision_requested,cpu_s,peak_mib,input_sha256,tmn_sha256,mon_sha256,exit_diagnostic,evidence,science_evidence,notes,retry_for,dependencies\nnum_port_basis,03_DIRECTIONAL_CROSSTALK,num,Independent,COMPLETED,COMPLETED,0.4,2026-12-19T16:53:14+",
+    "error": null
+  },
+  {
+    "repo": "11.9-second-report-all-work",
+    "path": "experiments/non_c4_crossing_opt_1024/code/assign_opt.py",
+    "revision": "0e927d891b9dadb8193dc5c3d9e0d6d0c9fbb562",
+    "blob": "d26032464b5e0723beeed249a52bf1f2daf3eb21",
+    "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/blob/0e927d891b9dadb8193dc5c3d9e0d6d0c9fbb562/experiments/non_c4_crossing_opt_1024/code/assign_opt.py",
+    "chars": 14215,
+    "excerpt": "# -*- coding: utf-8 -*-\n\"\"\"C4-free layer-assignment optimisation (crossing-aware partitioning).\n\nEmpirical fact established by E0/E1 (and the frozen baseline):\n\n    the number of real same-layer crossing events of a layer is essentially the\n    number of *crossing chord pairs* of the routes assigned to that layer\n\nbecause the R15 body router - shor",
+    "error": null
+  },
+  {
+    "repo": "OE_Paper",
+    "path": "02_Figures/code/curves.py",
+    "revision": "85376430c7a2fa43a2e255ad602501670921b76e",
+    "blob": "3ec50de495172d4f315516e598061cde9aedb926",
+    "url": "https://github.com/lihaolun201003/OE_Paper/blob/85376430c7a2fa43a2e255ad602501670921b76e/02_Figures/code/curves.py",
+    "chars": 2675,
+    "excerpt": "\"\"\"Geometry for plots. Lengths are analytic, not polyline sums. Units are mm.\"\"\"\nimport math, numpy as np\ndef tangent(q, end):\n    if q['kind']=='line':\n        v=np.subtract(q['p1'],q['p0'])\n        return v/np.linalg.norm(v)\n    t=q['start_angle']+(q['sweep'] if end else 0)\n    return np.sign(q['sweep'])*np.array([-np.sin(t),np.cos(t)])\ndef arc2(",
+    "error": null
+  }
+]

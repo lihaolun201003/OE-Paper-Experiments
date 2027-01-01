@@ -1,0 +1,7 @@
+{
+  "id": "155921/geometric",
+  "utc": "2026-12-31T09:02:42.840441+00:00",
+  "elapsed_s": 10.837896600000022,
+  "error": "ValueError('infeasible common budget')",
+  "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 145, in main\n    result=run(root,job,config)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 132, in run\n    v=s.run()\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 150, in run\n    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\select_routes.py\", line 114, in publish\n    require(sel is not None,'infeasible common budget')\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: infeasible common budget\n"
+}

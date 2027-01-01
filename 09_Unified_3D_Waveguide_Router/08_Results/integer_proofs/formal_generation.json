@@ -1,0 +1,20 @@
+{
+  "libraries": 8,
+  "proofs": 40,
+  "problems": [],
+  "missing": [
+    "08_Results/formal/8854/geometric",
+    "08_Results/formal/1144/geometric",
+    "08_Results/formal/261/geometric",
+    "08_Results/formal/11/geometric",
+    "08_Results/formal/51/geometric",
+    "08_Results/formal/104729/geometric",
+    "08_Results/formal/130363/fresh",
+    "08_Results/formal/130363/geometric",
+    "08_Results/formal/155921/geometric",
+    "08_Results/formal/181081/fresh",
+    "08_Results/formal/181081/geometric",
+    "08_Results/formal/205019/fresh",
+    "08_Results/formal/205019/geometric"
+  ]
+}

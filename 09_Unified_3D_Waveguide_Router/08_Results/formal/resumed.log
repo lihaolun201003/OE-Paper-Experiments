@@ -1,0 +1,268 @@
+QUEUE formal tasks 467 skip 279 workers 5
+[280/467] ok 261/X_B3 38.84 
+[281/467] ok 261/X_B2 40.44 
+[282/467] ok 261/X_B1 43.04 
+[283/467] ok 261/Z_C1 14.03 
+[284/467] ok 261/Z_C2 14.03 
+[285/467] ok 261/C1 18.31 
+[286/467] ok 261/C2 19.02 
+[287/467] ok 261/W0 15.22 
+[288/467] ok 261/W1 14.71 
+[289/467] ok 261/X_C1 39.53 
+[290/467] ok 261/X_C2 41.95 
+[291/467] ok 261/L0 57.35 
+[292/467] ok 261/L1 50.23 
+[293/467] ok 261/W2 17.39 
+[294/467] ok 261/W3 17.49 
+[295/467] ok 11/Z_B0 15.47 
+[296/467] ok 11/B1 18.47 
+[297/467] ok 261/L2 42.34 
+[298/467] ok 261/L3 35.36 
+[299/467] ok 11/Z_B1 14.01 
+[300/467] ok 11/Z_B2 12.16 
+[301/467] ok 11/B2 15.44 
+[302/467] ok 11/C1 15.56 
+[303/467] ok 11/X_B0 43.61 
+[304/467] ok 11/X_B3 36.02 
+[305/467] ok 11/Z_C1 11.59 
+[306/467] ok 11/X_B1 42.07 
+[307/467] ok 11/X_B2 36.65 
+[308/467] ok 11/Z_C2 11.42 
+[309/467] ok 11/C2 15.93 
+[310/467] ok 11/W0 15.05 
+[311/467] ok 11/W1 14.27 
+[312/467] ok 11/X_C1 39.87 
+[313/467] ok 11/X_C2 39.09 
+[314/467] ok 11/L0 52.76 
+[315/467] ok 11/W2 16.37 
+[316/467] ok 11/L1 46.8 
+[317/467] ok 51/Z_B0 12.63 
+[318/467] ok 11/W3 15.51 
+[319/467] ok 11/L2 36.9 
+[320/467] ok 51/B1 15.2 
+[321/467] ok 11/L3 30.62 
+[322/467] ok 51/Z_B1 12.52 
+[323/467] ok 51/Z_B2 12.14 
+[324/467] ok 51/B2 14.49 
+[325/467] ok 51/C1 14.59 
+[326/467] ok 51/X_B0 39.41 
+[327/467] ok 51/X_B3 32.16 
+[328/467] ok 51/Z_C1 11.18 
+[329/467] ok 51/Z_C2 11.8 
+[330/467] ok 51/X_B2 36.09 
+[331/467] ok 51/X_B1 40.74 
+[332/467] ok 51/C2 16.73 
+[333/467] ok 51/W0 15.68 
+[334/467] ok 51/X_C1 37.0 
+[335/467] ok 51/W1 15.04 
+[336/467] ok 51/X_C2 38.29 
+[337/467] ok 51/W2 17.29 
+[338/467] ok 51/L1 50.87 
+[339/467] ok 51/L0 57.05 
+[340/467] ok 104729/Z_B0 14.46 
+[341/467] ok 51/W3 18.24 
+[342/467] ok 51/L2 41.42 
+[343/467] ok 51/L3 33.91 
+[344/467] ok 104729/B1 17.4 
+[345/467] ok 104729/Z_B1 12.28 
+[346/467] ok 104729/Z_B2 11.88 
+[347/467] ok 104729/B2 14.47 
+[348/467] ok 104729/C1 14.48 
+[349/467] ok 104729/X_B0 39.39 
+[350/467] ok 104729/X_B3 33.69 
+[351/467] ok 104729/Z_C1 9.98 
+[352/467] ok 104729/X_B2 33.25 
+[353/467] ok 104729/X_B1 36.8 
+[354/467] ok 104729/Z_C2 10.3 
+[355/467] ok 104729/C2 13.82 
+[356/467] ok 104729/W0 13.07 
+[357/467] ok 104729/X_C1 32.1 
+[358/467] ok 104729/W1 12.53 
+[359/467] ok 104729/X_C2 32.08 
+[360/467] ok 104729/W2 14.74 
+[361/467] ok 104729/L1 38.24 
+[362/467] ok 104729/L0 43.0 
+[363/467] ok 130363/Z_B0 11.08 
+[364/467] ok 104729/W3 14.5 
+[365/467] ok 104729/L2 31.89 
+[366/467] ok 130363/B1 13.71 
+[367/467] ok 104729/L3 26.76 
+[368/467] ok 130363/Z_B1 10.41 
+[369/467] ok 130363/Z_B2 10.21 
+[370/467] ok 130363/B2 12.41 
+[371/467] ok 130363/C1 12.4 
+[372/467] ok 130363/X_B0 34.14 
+[373/467] ok 130363/Z_C1 9.66 
+[374/467] ok 130363/X_B3 31.71 
+[375/467] ok 130363/X_B2 30.38 
+[376/467] ok 130363/X_B1 33.75 
+[377/467] ok 130363/C2 14.3 
+[378/467] ok 130363/Z_C2 10.41 
+[379/467] ok 130363/W0 14.34 
+[380/467] ok 130363/W1 12.85 
+[381/467] ok 130363/X_C1 37.02 
+[382/467] ok 130363/X_C2 35.25 
+[383/467] ok 130363/W2 13.57 
+[384/467] ok 130363/L1 44.23 
+[385/467] ok 130363/L0 49.67 
+[386/467] ok 130363/W3 12.88 
+[387/467] ok 155921/Z_B0 10.73 
+[388/467] ok 130363/L2 32.42 
+[389/467] ok 155921/B1 13.25 
+[390/467] ok 155921/Z_B1 10.66 
+[391/467] ok 130363/L3 26.79 
+[392/467] ok 155921/Z_B2 10.07 
+[393/467] ok 155921/B2 12.59 
+[394/467] ok 155921/C1 12.53 
+[395/467] ok 155921/X_B0 33.96 
+[396/467] ok 155921/Z_C1 9.95 
+[397/467] ok 155921/X_B3 31.88 
+[398/467] ok 155921/X_B1 34.02 
+[399/467] ok 155921/X_B2 32.78 
+[400/467] ok 155921/C2 13.47 
+[401/467] ok 155921/Z_C2 9.45 
+[402/467] ok 155921/W0 11.86 
+[403/467] ok 155921/X_C1 30.38 
+[404/467] ok 155921/W1 11.59 
+[404/467] failed 155921/L0 37.77 oject\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 71, in run
+    cols,edges,ev=fresh.make(dest,flags,{'start':start},[('local',dest,reader)])
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\fresh.py", line 105, in make
+    edges=conflict_graph(dest,cols,membership,relax)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\fresh.py", line 98, in conflict_graph
+    require(relax,('undecided pairs',len(pending)))
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: ('undecided pairs', 1)
+
+[405/467] ok 155921/X_C2 30.96 
+[406/467] ok 155921/W2 13.34 
+[407/467] ok 155921/L1 35.64 
+[408/467] ok 181081/Z_B0 9.74 
+[409/467] ok 155921/W3 12.95 
+[410/467] ok 181081/B1 12.46 
+[411/467] ok 155921/L2 29.65 
+[412/467] ok 181081/Z_B1 9.74 
+[413/467] ok 155921/L3 25.57 
+[414/467] ok 181081/B2 12.28 
+[415/467] ok 181081/Z_B2 10.44 
+[416/467] ok 181081/C1 12.3 
+[417/467] ok 181081/X_B0 30.9 
+[418/467] ok 181081/Z_C1 8.79 
+[419/467] ok 181081/X_B1 30.5 
+[420/467] ok 181081/X_B3 28.5 
+[421/467] ok 181081/C2 12.72 
+[422/467] ok 181081/X_B2 30.46 
+[423/467] ok 181081/Z_C2 9.11 
+[424/467] ok 181081/W0 10.9 
+[425/467] ok 181081/W1 10.79 
+[426/467] ok 181081/X_C1 29.15 
+[427/467] ok 181081/W2 12.78 
+[428/467] ok 181081/X_C2 30.26 
+[429/467] ok 181081/L0 40.99 
+[430/467] ok 181081/L1 36.58 
+[431/467] ok 205019/Z_B0 9.99 
+[432/467] ok 181081/W3 12.29 
+[433/467] ok 205019/B1 12.55 
+[434/467] ok 181081/L2 29.82 
+[435/467] ok 205019/Z_B1 9.95 
+[436/467] ok 181081/L3 25.22 
+[437/467] ok 205019/Z_B2 9.73 
+[438/467] ok 205019/B2 12.01 
+[439/467] ok 205019/C1 12.18 
+[440/467] ok 205019/X_B0 32.34 
+[441/467] ok 205019/Z_C1 9.28 
+[442/467] ok 205019/X_B3 29.63 
+[443/467] ok 205019/X_B1 32.57 
+[444/467] ok 205019/X_B2 30.27 
+[445/467] ok 205019/C2 13.1 
+[446/467] ok 205019/Z_C2 9.89 
+[447/467] ok 205019/W0 11.69 
+[448/467] ok 205019/W1 10.83 
+[449/467] ok 205019/X_C1 31.84 
+[450/467] ok 205019/W2 13.27 
+[451/467] ok 205019/X_C2 31.83 
+[452/467] ok 205019/L1 38.25 
+[453/467] ok 205019/L0 43.0 
+[454/467] ok 205019/W3 11.68 
+[455/467] ok 205019/L2 31.2 
+[456/467] ok 205019/L3 24.53 
+[456/467] failed 8854/geometric 25.08 ", line 1, in <module>
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 145, in main
+    result=run(root,job,config)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 132, in run
+    v=s.run()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 168, in run
+    require(abs(out['D7']['max_loss_db']-peak)<1e-9,'peak result mismatch')
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: peak result mismatch
+
+[457/467] ok 1144/geometric 22.82 
+[458/467] failed 155921/L0 35.76 oject\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 71, in run
+    cols,edges,ev=fresh.make(dest,flags,{'start':start},[('local',dest,reader)])
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\fresh.py", line 105, in make
+    edges=conflict_graph(dest,cols,membership,relax)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\fresh.py", line 98, in conflict_graph
+    require(relax,('undecided pairs',len(pending)))
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: ('undecided pairs', 1)
+
+[459/467] ok 261/geometric 24.62 
+[460/467] ok 11/geometric 22.2 
+[461/467] ok 51/geometric 15.49 
+[462/467] ok 104729/geometric 20.56 
+[462/467] failed 155921/geometric 11.25 Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 132, in run
+    v=s.run()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 150, in run
+    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 114, in publish
+    require(sel is not None,'infeasible common budget')
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: infeasible common budget
+
+[463/467] ok 130363/geometric 20.72 
+[463/467] failed 205019/geometric 12.71 Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 132, in run
+    v=s.run()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 150, in run
+    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 114, in publish
+    require(sel is not None,'infeasible common budget')
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: infeasible common budget
+
+[464/467] ok 181081/geometric 23.67 
+[465/467] failed 155921/geometric 11.26 Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 132, in run
+    v=s.run()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 150, in run
+    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 114, in publish
+    require(sel is not None,'infeasible common budget')
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: infeasible common budget
+
+[466/467] failed 8854/geometric 23.2 ", line 1, in <module>
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 145, in main
+    result=run(root,job,config)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 132, in run
+    v=s.run()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 168, in run
+    require(abs(out['D7']['max_loss_db']-peak)<1e-9,'peak result mismatch')
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: peak result mismatch
+
+[467/467] failed 205019/geometric 11.62 Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\worker.py", line 132, in run
+    v=s.run()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 150, in run
+    out[arm]=self.publish(arm,sel,[q],time.perf_counter()-t,unit=unit)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\04_Optimization\select_routes.py", line 114, in publish
+    require(sel is not None,'infeasible common budget')
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 18, in require
+    if not ok:raise ValueError(str(msg))
+ValueError: infeasible common budget
+
+{"scope": 467, "skip": 279, "states": {"ok": 463, "failed": 4}, "runtime_s": 977.3521641999996}

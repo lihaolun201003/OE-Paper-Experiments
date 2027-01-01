@@ -1,0 +1,39 @@
+{
+  "protocol": "b96fe89dede4f191d21cf5fd64982b83de2a9a32346c536a0bfe91c64b98679f",
+  "source": "08_Results/formal",
+  "seeds": [
+    8854,
+    1144,
+    261,
+    11,
+    51,
+    104729,
+    130363,
+    155921,
+    181081,
+    205019
+  ],
+  "paired_A": [
+    8854,
+    1144,
+    261,
+    11,
+    51,
+    104729,
+    130363,
+    155921,
+    181081,
+    205019
+  ],
+  "channels": 10240,
+  "boards": 10,
+  "utc": "2026-12-31T08:51:15.050491+00:00",
+  "files": {
+    "A3_D6_by_seed.csv": "823a8b4ed8ce5f2a93aeadcb722ea8742b2862f8dae3fdb91146e8e8a4c8556d",
+    "A3_D6_channels.csv": "0828564b3da33fe108e75d20c80cbe75fecfbce502a236aa618775d2a3b8a59d",
+    "A3_D6_summary.csv": "46f2705eb2f70a473b00199a49eee37730d486e7657e760bbfa2434d8c956542",
+    "D4_D7_by_seed.csv": "0bc0ac86c13af36f2b2a4d1bf7d368f40cbbb65a81486be07acfef72a87ba3a2",
+    "D4_D7_means.csv": "1664ab88630126ae69a66d10a5484c7f1835a5dd6ce18a50ab2cd866880fe67a",
+    "D4_D7_paired.csv": "364b747e91832c9010b4a9e674f106105b0b0a395405e1b5058e126a7dcf3d9c"
+  }
+}

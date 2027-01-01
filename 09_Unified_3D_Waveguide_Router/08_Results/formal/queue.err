@@ -1,0 +1,16 @@
+Traceback (most recent call last):
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\run.py", line 49, in <module>
+    if __name__=='__main__':main()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\run.py", line 33, in main
+    ok=campaign.run(args.campaign,group,seeds,args.workers)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\campaign.py", line 112, in run
+    try:return execute(root,q,settings,workers)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\campaign.py", line 159, in execute
+    update()
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\07_Experiments\campaign.py", line 128, in update
+    write(root/'progress.json',dict(utc=timestamp(),scope=len(q),complete=Counter(finished.values()),active=list(running.values()),pending=len(pending),elapsed_s=time.perf_counter()-t0))
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 47, in write
+    atomic(p,gzip.compress(b,compresslevel=4,mtime=0) if p.suffix=='.gz' else b)
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\wg.py", line 38, in atomic
+    tmp.write_bytes(b);os.replace(tmp,p)
+PermissionError: [WinError 5] 拒绝访问。: 'C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\08_Results\\formal\\progress.json.tmp19416' -> 'C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\08_Results\\formal\\progress.json'

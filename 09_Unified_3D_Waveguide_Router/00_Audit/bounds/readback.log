@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\00_Audit\bounds\check_bounds.py", line 11, in <module>
+    from certificate_audit import endpoint_bounds, endpoints, alternating, check
+  File "C:\Users\lihao\Desktop\Graduation Project\Unified_3D_Waveguide_Router\00_Audit\bounds\certificate_audit.py", line 12, in <module>
+    from curve_metrics import check
+ModuleNotFoundError: No module named 'curve_metrics'

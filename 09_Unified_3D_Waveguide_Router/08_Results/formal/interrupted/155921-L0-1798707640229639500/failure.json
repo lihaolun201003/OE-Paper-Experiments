@@ -1,0 +1,7 @@
+{
+  "id": "155921/L0",
+  "utc": "2026-12-31T08:57:31.204635+00:00",
+  "elapsed_s": 37.23029560000032,
+  "error": "ValueError(\"('undecided pairs', 1)\")",
+  "trace": "Traceback (most recent call last):\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 145, in main\n    result=run(root,job,config)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\07_Experiments\\worker.py\", line 71, in run\n    cols,edges,ev=fresh.make(dest,flags,{'start':start},[('local',dest,reader)])\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\fresh.py\", line 105, in make\n    edges=conflict_graph(dest,cols,membership,relax)\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\04_Optimization\\fresh.py\", line 98, in conflict_graph\n    require(relax,('undecided pairs',len(pending)))\n  File \"C:\\Users\\lihao\\Desktop\\Graduation Project\\Unified_3D_Waveguide_Router\\wg.py\", line 18, in require\n    if not ok:raise ValueError(str(msg))\nValueError: ('undecided pairs', 1)\n"
+}

@@ -1,0 +1,5 @@
+Direct subset of the variable-radius reference (geometry label V2): 92 flat routes, 165 observed events, 143 forced pairs and at least 41 routes to change.
+Port relaxation: 1616 transitions. With corner exclusion: 1618 transitions.
+Holding the Z8204 height extrema fixed: 6280 runs and at least 6416 transitions.
+Reduced certificate: 1708 cross-net exclusions and 77 priced cliques. 18570000000 minus 790000000 at scale 10000000 gives 1778 transitions.
+Geometry is a premise here. See geometry_verification.log for the separate full replay.

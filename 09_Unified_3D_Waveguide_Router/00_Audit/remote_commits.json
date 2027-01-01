@@ -1,0 +1,314 @@
+[
+  {
+    "name": "AutoRouter-decompiled",
+    "commits": [
+      {
+        "sha": "49350c352c45c6577690dd7815184cfcc8661283",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/49350c352c45c6577690dd7815184cfcc8661283",
+        "subject": "Add independent mixed C2/C4 verification for hybrid routing H/V"
+      },
+      {
+        "sha": "ec9809c4d9bf51a444d73d5ddd6596bc1320fb40",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/ec9809c4d9bf51a444d73d5ddd6596bc1320fb40",
+        "subject": "Add hybrid C2/C4 directional layer routing (H/V, Manual-C4)"
+      },
+      {
+        "sha": "6ef0679568b5088913bce20343e1270fd9ada275",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/6ef0679568b5088913bce20343e1270fd9ada275",
+        "subject": "Add structured layer routing A/B: independent verification report + detailed failure reasons"
+      },
+      {
+        "sha": "223c06bc67fb4bcec55ed166705ba33961a2c9d7",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/223c06bc67fb4bcec55ed166705ba33961a2c9d7",
+        "subject": "Add structured layer routing experiment A/B (Manual-C4)"
+      },
+      {
+        "sha": "61491c846503213b6d2f66f1161c64d0a48d5435",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/61491c846503213b6d2f66f1161c64d0a48d5435",
+        "subject": "Add spatial grouped U-bundle 3D routing optimization (Manual-C4)"
+      },
+      {
+        "sha": "8bc3d69d9614cfbf5bcc58de1ea9739818ce9316",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/8bc3d69d9614cfbf5bcc58de1ea9739818ce9316",
+        "subject": "Add z1 (row1) per-layer 3D visualization; generalize layer-plot script"
+      },
+      {
+        "sha": "eb3a35fb41313bdd5a476bf2883bbdb67fb5d43e",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/eb3a35fb41313bdd5a476bf2883bbdb67fb5d43e",
+        "subject": "Add z2 per-layer 3D visualization of Manual-C4 dynamic V2 result"
+      },
+      {
+        "sha": "fbc8f1168cdcc4a213e677fe047e2b3560adc3f7",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/fbc8f1168cdcc4a213e677fe047e2b3560adc3f7",
+        "subject": "Add MANUAL-C4 1024-channel C4 2D/3D routing round (new manual connectivity)"
+      },
+      {
+        "sha": "7e7c0ca23b394a138e6d470a0275432b21b8d517",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/7e7c0ca23b394a138e6d470a0275432b21b8d517",
+        "subject": "Publish layer-height ablation and dynamic-layer optimization results"
+      },
+      {
+        "sha": "5b59e6f93a6d42e5b2bb8908e0e40f398a52e70a",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/5b59e6f93a6d42e5b2bb8908e0e40f398a52e70a",
+        "subject": "Publish V4-C4 crossing-lift results with counting notes"
+      },
+      {
+        "sha": "8cbd21ab3bd65c0c6433f89ed272958359d9d2e8",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/8cbd21ab3bd65c0c6433f89ed272958359d9d2e8",
+        "subject": "Publish V4-C4 same-side re-pairing results"
+      },
+      {
+        "sha": "fee2fb7ed66b698d0b168cd3b919a8bb05f9123e",
+        "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/commit/fee2fb7ed66b698d0b168cd3b919a8bb05f9123e",
+        "subject": "Publish V3-C4 routing results and reproducibility files"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "OpticalWaveguideRouterNative3D",
+    "commits": [
+      {
+        "sha": "7e8351c74c80823f608eb0c1f25747fc91b5d231",
+        "url": "https://github.com/lihaolun201003/OpticalWaveguideRouterNative3D/commit/7e8351c74c80823f608eb0c1f25747fc91b5d231",
+        "subject": "Add standalone installation and publication verification"
+      },
+      {
+        "sha": "f06d01515ecdd5faf5724da8e54ae2a115b009f4",
+        "url": "https://github.com/lihaolun201003/OpticalWaveguideRouterNative3D/commit/f06d01515ecdd5faf5724da8e54ae2a115b009f4",
+        "subject": "Publish Native3D v0.2 multichannel routing baseline"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "11.9-second-report-all-work",
+    "commits": [
+      {
+        "sha": "833a009b411c75e327088ee02056f670851d1664",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/833a009b411c75e327088ee02056f670851d1664",
+        "subject": "G4 实验归档：人工U动态重分组与大邻域XY+Z联合三维重布（1024）"
+      },
+      {
+        "sha": "0e927d891b9dadb8193dc5c3d9e0d6d0c9fbb562",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/0e927d891b9dadb8193dc5c3d9e0d6d0c9fbb562",
+        "subject": "Add 1024-channel near-zero-crossing experiments (C4-free, Native 3D Phase-1/2)"
+      },
+      {
+        "sha": "2899485dea045fab6558926aae2d900b68679e01",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/2899485dea045fab6558926aae2d900b68679e01",
+        "subject": "Add 21-routing-height rebalanced 1024 experiment (21 heights: 19 body + 2 interface-body; 1024/1024, 1848 transitions, 100 direct routes, 11890 crossings vs 18108 baseline, strict 0.05 mm world pass, 0 violations)"
+      },
+      {
+        "sha": "6517cc2c333cdd382f48e383f4f3d604ad5d6ad3",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/6517cc2c333cdd382f48e383f4f3d604ad5d6ad3",
+        "subject": "Add 21-routing-height rebalanced 1024 experiment (21 heights: 19 body + 2 interface-body; 1024/1024, 1848 transitions, 100 direct routes, 11890 crossings vs 18108 baseline, strict 0.05 mm world pass, 0 violations)"
+      },
+      {
+        "sha": "3190dae322a37bf3d48b07703770c39f68be6aee",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/3190dae322a37bf3d48b07703770c39f68be6aee",
+        "subject": "Add 21-routing-height rebalanced 1024 experiment (21 heights: 19 body + 2 interface-body; 1024/1024, 1848 transitions, 100 direct routes, 11890 crossings vs 18108 baseline, strict 0.05 mm world pass, 0 violations)"
+      },
+      {
+        "sha": "4451206a340008bc7d59c020eff7fdb5a6f1c085",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/4451206a340008bc7d59c020eff7fdb5a6f1c085",
+        "subject": "Add fanout-first Z2-manual-verified 1024 experiment"
+      },
+      {
+        "sha": "a679ea09158ce37817c6329fec0410b3ab5ee154",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/a679ea09158ce37817c6329fec0410b3ab5ee154",
+        "subject": "Add fanout-first Z2-manual-verified 1024 experiment"
+      },
+      {
+        "sha": "7daf5a88d590ffe42c42e22489cdcfc41bf0ef54",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/7daf5a88d590ffe42c42e22489cdcfc41bf0ef54",
+        "subject": "Add fanout-first Z2-manual-verified 1024 experiment"
+      },
+      {
+        "sha": "3a4a6e489ef1a41a0e6efe5c7ed62c12bfd7282c",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/3a4a6e489ef1a41a0e6efe5c7ed62c12bfd7282c",
+        "subject": "Add round-2 bidirectional target-first 1024 experiment (A/B 12-layer invalid, C 801/1024 legal)"
+      },
+      {
+        "sha": "95d167e8124f88b21b23b6773b852b8ba30d1dfa",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/95d167e8124f88b21b23b6773b852b8ba30d1dfa",
+        "subject": "Add round-2 bidirectional target-first 1024 experiment (A/B 12-layer invalid, C 801/1024 legal)"
+      },
+      {
+        "sha": "4f6a92f687d91fe395e683fcb785925ba0f8563f",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/4f6a92f687d91fe395e683fcb785925ba0f8563f",
+        "subject": "Add round-2 bidirectional target-first 1024 experiment (A/B 12-layer invalid, C 801/1024 legal)"
+      },
+      {
+        "sha": "a4259d4cb2a028884ae7749e22ee9b884f57e102",
+        "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/commit/a4259d4cb2a028884ae7749e22ee9b884f57e102",
+        "subject": "Add bidirectional 1 mm glass 1024-channel 3D routing experiment (735/1024, Z2 305/512, 0 violations)"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "1130-report-materials",
+    "commits": [
+      {
+        "sha": "8c753955674958172792ae50ba9fdd66ea056739",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/8c753955674958172792ae50ba9fdd66ea056739",
+        "subject": "Audit R15 radiation and mode conversion in 1024-channel waveguides"
+      },
+      {
+        "sha": "dbac22898ed4fda1a3c98b8621c0be3508dbfa60",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/dbac22898ed4fda1a3c98b8621c0be3508dbfa60",
+        "subject": "Plot 1024-channel waveguide propagation loss"
+      },
+      {
+        "sha": "dbc45238c647e4bda6661352e5e6885dc30294fa",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/dbc45238c647e4bda6661352e5e6885dc30294fa",
+        "subject": "Audit engineering feasibility of the two 1024-channel layouts"
+      },
+      {
+        "sha": "c4d7f45aab5cc0d7b9c15506a94359bf4e6a27c8",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/c4d7f45aab5cc0d7b9c15506a94359bf4e6a27c8",
+        "subject": "Add OPCB research presentation"
+      },
+      {
+        "sha": "d3d419b18850c757854195671e1020fe17dc247c",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/d3d419b18850c757854195671e1020fe17dc247c",
+        "subject": "Rewrite report materials README and repair navigation"
+      },
+      {
+        "sha": "efef2403fc0052ad583830c79a34b3190c49c90c",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/efef2403fc0052ad583830c79a34b3190c49c90c",
+        "subject": "Update 32×32 and 1024-channel research materials"
+      },
+      {
+        "sha": "65af0faecb62cf1f057a9a509f5c58f100843c35",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/65af0faecb62cf1f057a9a509f5c58f100843c35",
+        "subject": "G7 report: fix arm counts and directory listing"
+      },
+      {
+        "sha": "e51b27d0b95a93ea3371208eb00372afc78f8512",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/e51b27d0b95a93ea3371208eb00372afc78f8512",
+        "subject": "G7 report: record the data/algorithm commit hash in G7_REPORT.md"
+      },
+      {
+        "sha": "4cf5b3e71268255edc33f7cd74099c5075204ccd",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/4cf5b3e71268255edc33f7cd74099c5075204ccd",
+        "subject": "G7: fixed-layer MultiArc crossing minimization on the G6 solution"
+      },
+      {
+        "sha": "b2b5ff1b1be4abe71b6dcb59aabeee28f8d04412",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/b2b5ff1b1be4abe71b6dcb59aabeee28f8d04412",
+        "subject": "G5 round 3: refresh the batch test matrix against the final geometry (10/10)"
+      },
+      {
+        "sha": "bdc6af0e6311db22647ca83c9af234b549d5e4e8",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/bdc6af0e6311db22647ca83c9af234b549d5e4e8",
+        "subject": "G6: per-layer geometry figure + refreshed code snapshot (plots.fig_per_layer_geometry)"
+      },
+      {
+        "sha": "beb8a163d1c8567b896961cfedb82555a2b76f8b",
+        "url": "https://github.com/lihaolun201003/1130-report-materials/commit/beb8a163d1c8567b896961cfedb82555a2b76f8b",
+        "subject": "G6: angle-aware MultiArc simulated annealing for 1024-channel 20-height waveguide routing"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "1217-report-materials",
+    "commits": [
+      {
+        "sha": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/3f4c4e452def017de3a3838ef64b0483bc7527fc",
+        "subject": "Add 1024-channel waveguide crosstalk report, data, masks, figures and analysis code"
+      },
+      {
+        "sha": "630e0e2a0f3cb31669257efb2d310fe21aee7362",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/630e0e2a0f3cb31669257efb2d310fe21aee7362",
+        "subject": "Publish paused RSoft 2026 optical results, 11 directed matrices and v4 evidence database"
+      },
+      {
+        "sha": "3c2d36fecb16256551153d5794ffccb49dfe456f",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/3c2d36fecb16256551153d5794ffccb49dfe456f",
+        "subject": "Publish frozen v3 optical budgets and certified 1024-route loss optimization"
+      },
+      {
+        "sha": "c37f8409a7f8e0e10df1ace85540351eb6646eff",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/c37f8409a7f8e0e10df1ace85540351eb6646eff",
+        "subject": "Publish the 8,204 to 2,177 cold-start routing study and inclined-turn controls"
+      },
+      {
+        "sha": "ece93b76edf05d598dc85df6778dd0f4850f630a",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/ece93b76edf05d598dc85df6778dd0f4850f630a",
+        "subject": "Publish 1024-route zero-crossing layout with 1,778 height transitions"
+      },
+      {
+        "sha": "6050810cc09ae8539ccb898127b852f3484c266b",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/6050810cc09ae8539ccb898127b852f3484c266b",
+        "subject": "Publish unpacked research sources and analysis-ready CSV tables"
+      },
+      {
+        "sha": "60837cd3ae289735ec54ad15465e5a63c532bf69",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/60837cd3ae289735ec54ad15465e5a63c532bf69",
+        "subject": "Archive validated 1024-channel loss-aware native 3D routing study"
+      },
+      {
+        "sha": "a1577233c8feed4131821c05c5550399ae3e0b95",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/a1577233c8feed4131821c05c5550399ae3e0b95",
+        "subject": "Archive RSoft waveguide crossing-angle closeout"
+      },
+      {
+        "sha": "922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/922eb87d3aa174afe2ff72b4132c88d77dbf3cf3",
+        "subject": "Add validated Chapter 2 thesis figures"
+      },
+      {
+        "sha": "59e30412fbfdf730a8437e83feb40879c1111c1c",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/59e30412fbfdf730a8437e83feb40879c1111c1c",
+        "subject": "Finalize RSoft optical database and 1024-channel research archive"
+      },
+      {
+        "sha": "dc79a23e8e169a40a6bcdd56e8f8a370a1ce0e72",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/dc79a23e8e169a40a6bcdd56e8f8a370a1ce0e72",
+        "subject": "Deliver RSoft Phase 4 directional crosstalk and optical engineering budgets"
+      },
+      {
+        "sha": "bf64cb69f541ba3f602c322b0c00fcf11c4bca04",
+        "url": "https://github.com/lihaolun201003/1217-report-materials/commit/bf64cb69f541ba3f602c322b0c00fcf11c4bca04",
+        "subject": "Finalize Phase 3 optical evidence and 1024-route engineering budgets"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "OE_Paper",
+    "commits": [
+      {
+        "sha": "befc287b787a6c5f997136c4f384ca670322d0c2",
+        "url": "https://github.com/lihaolun201003/OE_Paper/commit/befc287b787a6c5f997136c4f384ca670322d0c2",
+        "subject": "Update the eight OE figures and add the 133 mm caption proof"
+      },
+      {
+        "sha": "85376430c7a2fa43a2e255ad602501670921b76e",
+        "url": "https://github.com/lihaolun201003/OE_Paper/commit/85376430c7a2fa43a2e255ad602501670921b76e",
+        "subject": "Add updated OE figures 1–8 in PDF, PNG and SVG formats"
+      },
+      {
+        "sha": "a47010ba1f142b56838637ab8a06333c1c8b149d",
+        "url": "https://github.com/lihaolun201003/OE_Paper/commit/a47010ba1f142b56838637ab8a06333c1c8b149d",
+        "subject": "Add OE research drafts, revisions, figures, supporting data and verification scripts"
+      }
+    ],
+    "error": null
+  },
+  {
+    "name": "OE-Paper-Experiments",
+    "commits": [
+      {
+        "sha": "254458e390ab013dce484926c6c85908c86e51b9",
+        "url": "https://github.com/lihaolun201003/OE-Paper-Experiments/commit/254458e390ab013dce484926c6c85908c86e51b9",
+        "subject": "提交 OE 论文实验体系重构、双语实验映射及补充实验完整产物"
+      }
+    ],
+    "error": null
+  }
+]

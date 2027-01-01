@@ -1,0 +1,12 @@
+{
+  "conventional": true,
+  "short_s": true,
+  "inclined": true,
+  "through": true,
+  "variable_radius": false,
+  "calibrated": true,
+  "regular_slots": 32,
+  "short_slots": 10,
+  "turn_slots": 12,
+  "vertical": true
+}

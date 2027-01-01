@@ -1,0 +1,28 @@
+{
+  "stage": "cap01",
+  "seconds": 5.742137200000798,
+  "status": 0,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "optimal": true,
+  "budget": 1778,
+  "length_score": null,
+  "cap_db": 1.3944207920416585,
+  "options": {
+    "mip_rel_gap": 0.0,
+    "presolve": true,
+    "threads": 1,
+    "random_seed": 0,
+    "time_limit": 1800.0
+  },
+  "objective_offset": 0.0,
+  "reduced_objective": 0.0,
+  "dual_reduced": 0.0,
+  "gap": 0.0,
+  "nodes": 1.0,
+  "dual_full": 0.0,
+  "primal_full": 0.0,
+  "integer_reduced": 0,
+  "rounding_residual": 0.0,
+  "max_binary_error": 0.0,
+  "integer_bound_distance": 0.0
+}

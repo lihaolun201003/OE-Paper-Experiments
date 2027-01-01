@@ -1,0 +1,176 @@
+{
+  "source": "b96fe89dede4f191d21cf5fd64982b83de2a9a32346c536a0bfe91c64b98679f",
+  "name": "Fig5_Origin_Data.xlsx",
+  "sheets": [
+    {
+      "name": "Fig5a",
+      "rows": 4,
+      "columns": 6,
+      "errors": 0
+    },
+    {
+      "name": "A_runs",
+      "rows": 40,
+      "columns": 23,
+      "errors": 0
+    },
+    {
+      "name": "B_assignment",
+      "rows": 40,
+      "columns": 28,
+      "errors": 0
+    },
+    {
+      "name": "B_history500",
+      "rows": 1210,
+      "columns": 11,
+      "errors": 0
+    },
+    {
+      "name": "B_transfer",
+      "rows": 80,
+      "columns": 17,
+      "errors": 0
+    },
+    {
+      "name": "C_geometry",
+      "rows": 200,
+      "columns": 30,
+      "errors": 0
+    },
+    {
+      "name": "D_joint",
+      "rows": 40,
+      "columns": 22,
+      "errors": 0
+    },
+    {
+      "name": "D_objectives",
+      "rows": 105,
+      "columns": 29,
+      "errors": 0
+    },
+    {
+      "name": "D_components",
+      "rows": 105,
+      "columns": 9,
+      "errors": 0
+    },
+    {
+      "name": "Pipeline",
+      "rows": 60,
+      "columns": 19,
+      "errors": 0
+    },
+    {
+      "name": "Raw_only",
+      "rows": 10,
+      "columns": 13,
+      "errors": 0
+    },
+    {
+      "name": "Crossing_pairs",
+      "rows": 140,
+      "columns": 16,
+      "errors": 0
+    },
+    {
+      "name": "Angles",
+      "rows": 140,
+      "columns": 14,
+      "errors": 0
+    },
+    {
+      "name": "Selection_origin",
+      "rows": 50,
+      "columns": 7,
+      "errors": 0
+    },
+    {
+      "name": "Proposal_effect",
+      "rows": 42,
+      "columns": 15,
+      "errors": 0
+    },
+    {
+      "name": "Sources",
+      "rows": 6,
+      "columns": 3,
+      "errors": 0
+    },
+    {
+      "name": "Failures",
+      "rows": 8,
+      "columns": 7,
+      "errors": 0
+    }
+  ],
+  "origin": [
+    {
+      "table": "Fig5a_overall_comparison",
+      "rows": 4
+    },
+    {
+      "table": "Fig5a_runs",
+      "rows": 40
+    },
+    {
+      "table": "Fig5b_layer_assignment",
+      "rows": 40
+    },
+    {
+      "table": "Annealing_500_steps",
+      "rows": 1210
+    },
+    {
+      "table": "Layer_transfer",
+      "rows": 80
+    },
+    {
+      "table": "Fig5c_geometry_ablation",
+      "rows": 200
+    },
+    {
+      "table": "Fig5d_joint_rerouting",
+      "rows": 40
+    },
+    {
+      "table": "Fig5d_loss_objective_ablation",
+      "rows": 105
+    },
+    {
+      "table": "Fig5d_loss_objective_ablation",
+      "rows": 105
+    },
+    {
+      "table": "Pipeline_stages",
+      "rows": 60
+    },
+    {
+      "table": "Raw_construction",
+      "rows": 10
+    },
+    {
+      "table": "Topology_realization",
+      "rows": 140
+    },
+    {
+      "table": "Crossing_angle",
+      "rows": 140
+    },
+    {
+      "table": "Selection_origin",
+      "rows": 50
+    },
+    {
+      "table": "Proposal_effect",
+      "rows": 42
+    },
+    {
+      "table": "Failures",
+      "rows": 8
+    }
+  ],
+  "checked": 33548,
+  "inspect": "{\"kind\":\"region\",\"sheet\":\"Fig5a\",\"address\":\"A1:F5\",\"rows\":5,\"cols\":6,\"nonEmpty\":30,\"text\":30,\"maxTextLength\":31,\"preview\":[[\"Routing strategy\",\"Crossings\",\"Transitions\",\"Total length (m)\",\"Mean loss (dB)\",\"Maximum loss (dB)\"],[\"Baseline\",\"3248.9\",\"1805\",\"127.70137953490976\",\"1.21571036786967\",\"3.6711600917255485\"],[\"Topology-aware layer assignment\",\"1894.7\",\"1732.6\",\"127.4443647600291\",\"1.199160928984254\",\"3.5950094932833165\"],[\"3D geometric routing\",\"2868\",\"1839.4\",\"128.83140642843802\",\"1.2463874247581541\",\"3.917180877807795\"],[\"Loss-aware joint 3D routing\",\"0\",\"1845.6\",\"126.34813190290238\",\"0.804066247023469\",\"1.417336365684023\"]],\"previewAddress\":\"A1:F5\",\"previewRows\":5,\"previewCols\":6}"
+}

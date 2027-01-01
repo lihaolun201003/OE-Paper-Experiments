@@ -1,0 +1,2 @@
+﻿domain,arm,requested,accepted,routed,unpriced_routes,crossings,transitions,vertical_mm,length_m,mean_propagation_db,mean_vertical_db,mean_spatial_db,mean_crossing_db,short_s,inclined,through,min_clearance_um,min_radius_mm,violations,unresolved
+new,raw,10,10,1024.0,554.0,0.0,3026.7,507.05999999999966,128.2569543544789,0.626254659933979,0.2192916111162294,0.0,0.0,0.0,0.0,0.0,50.0,15.0,0.0,0.0

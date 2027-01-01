@@ -1,0 +1,138 @@
+[
+  {
+    "repo": "AutoRouter-decompiled",
+    "path": "OpticalWaveguideRouter2D/_reference/problem_graph.py",
+    "revision": "49350c352c45c6577690dd7815184cfcc8661283",
+    "blob": "c5f48c43a9b045774513fef0ef55d0cef139bfcd",
+    "url": "https://github.com/lihaolun201003/AutoRouter-decompiled/blob/49350c352c45c6577690dd7815184cfcc8661283/OpticalWaveguideRouter2D/_reference/problem_graph.py",
+    "chars": 8129,
+    "excerpt": "# decompyle3 version 3.9.3\n# Python bytecode version base 3.8.0 (3413)\n# Decompiled from: Python 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]\n# Embedded file name: problem_graph.py\nimport pandas as pd, numpy as np\nfrom itertools import tee\nimport sys\n\ndef create_sim_space(file_name: str='./fiberBoard896.xls', s",
+    "error": null
+  },
+  {
+    "repo": "OpticalWaveguideRouterNative3D",
+    "path": "src/native3d/multinet/reroute.py",
+    "revision": "7e8351c74c80823f608eb0c1f25747fc91b5d231",
+    "error": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-repository-content\",\"status\":\"404\"}"
+  },
+  {
+    "repo": "11.9-second-report-all-work",
+    "path": "experiments/non_c4_crossing_opt_1024/code/assign_opt.py",
+    "revision": "833a009b411c75e327088ee02056f670851d1664",
+    "blob": "d26032464b5e0723beeed249a52bf1f2daf3eb21",
+    "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/blob/833a009b411c75e327088ee02056f670851d1664/experiments/non_c4_crossing_opt_1024/code/assign_opt.py",
+    "chars": 14215,
+    "excerpt": "# -*- coding: utf-8 -*-\n\"\"\"C4-free layer-assignment optimisation (crossing-aware partitioning).\n\nEmpirical fact established by E0/E1 (and the frozen baseline):\n\n    the number of real same-layer crossing events of a layer is essentially the\n    number of *crossing chord pairs* of the routes assigned to that layer\n\nbecause the R15 body router - shor",
+    "error": null
+  },
+  {
+    "repo": "11.9-second-report-all-work",
+    "path": "experiments/native_3d_joint_opt_1024/code/joint_reroute.py",
+    "revision": "833a009b411c75e327088ee02056f670851d1664",
+    "blob": "b42d54054d73bd9a4c2589b6cfa926b6d019514d",
+    "url": "https://github.com/lihaolun201003/11.9-second-report-all-work/blob/833a009b411c75e327088ee02056f670851d1664/experiments/native_3d_joint_opt_1024/code/joint_reroute.py",
+    "chars": 14988,
+    "excerpt": "# -*- coding: utf-8 -*-\n\"\"\"Experiment D: multi-route joint reroute / make-way for high-gain excursions.\n\nMechanism\n---------\n1. Build the target route's candidate mid-body excursion.\n2. Find the **true-3D blockers** iteratively: check the candidate against the\n   routes that can possibly matter (a local world built from every route whose\n   2D boun",
+    "error": null
+  },
+  {
+    "repo": "1130-report-materials",
+    "path": "experiments/COLD_START_20_HEIGHT_1024/code_snapshot/coldstart20/run_nonc4.py",
+    "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+    "blob": "686b739ad8a9a7772095da8170ae3a53704e7c36",
+    "url": "https://github.com/lihaolun201003/1130-report-materials/blob/8c753955674958172792ae50ba9fdd66ea056739/experiments/COLD_START_20_HEIGHT_1024/code_snapshot/coldstart20/run_nonc4.py",
+    "chars": 23470,
+    "excerpt": "﻿# -*- coding: utf-8 -*-\n\"\"\"Stage 04 -- from-scratch layer assignment + simulated annealing + joint repair.\n\nThis is the 20-height equivalent of the frozen C4-free (``nonc4``) campaign that\ntook the 21-height fanout-first baseline (11890 crossings) down to the accepted\nE5 legal solution (2606 crossings).  The historical E3/E5 drivers were ad-hoc\nsc",
+    "error": null
+  },
+  {
+    "repo": "1130-report-materials",
+    "path": "experiments/COLD_START_20_HEIGHT_1024/02_annealing/selection.json",
+    "revision": "8c753955674958172792ae50ba9fdd66ea056739",
+    "blob": "4a1d0b889253fe5c8b387cf4ede85f4d6f6874ee",
+    "url": "https://github.com/lihaolun201003/1130-report-materials/blob/8c753955674958172792ae50ba9fdd66ea056739/experiments/COLD_START_20_HEIGHT_1024/02_annealing/selection.json",
+    "chars": 2912,
+    "excerpt": "{\n \"schema\": \"coldstart20_nonc4_selection_v1\",\n \"profile\": \"20_height_raised\",\n \"min_routed\": 1024,\n \"candidates\": [\n  {\n   \"name\": \"E3_family_pure_sa_seed11\",\n   \"exp_dir\": \"C:\\\\Users\\\\lihao\\\\Desktop\\\\Graduation Project\\\\OpticalWaveguideRouter2D\\\\experiments\\\\COLD_START_20_HEIGHT_1024\\\\04_initial_3d_and_e5_repair\\\\nonc4_programme\\\\E3_family_pure_s",
+    "error": null
+  },
+  {
+    "repo": "1217-report-materials",
+    "path": "experiments/LOSS_AWARE_NATIVE_3D_ROUTING_1024/study.py",
+    "revision": "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+    "blob": "a3e308f3803188d3792a33c8b1d2976540fca4ea",
+    "url": "https://github.com/lihaolun201003/1217-report-materials/blob/3f4c4e452def017de3a3838ef64b0483bc7527fc/experiments/LOSS_AWARE_NATIVE_3D_ROUTING_1024/study.py",
+    "chars": 6079,
+    "excerpt": "\"\"\"Shared I/O, pinned source locations and candidate optical evaluator.\"\"\"\nfrom pathlib import Path\nimport csv, gzip, hashlib, json, math, os, sys\nfrom collections import Counter\nfrom functools import lru_cache\nimport numpy as np\n\nROOT = Path(__file__).resolve().parent\nPROJECT = Path(os.environ.get('LOSS_AWARE_PROJECT', ROOT.parent))\nREPO = Path(os",
+    "error": null
+  },
+  {
+    "repo": "OE_Paper",
+    "path": "02_Figures/code/curves.py",
+    "revision": "befc287b787a6c5f997136c4f384ca670322d0c2",
+    "blob": "3ec50de495172d4f315516e598061cde9aedb926",
+    "url": "https://github.com/lihaolun201003/OE_Paper/blob/befc287b787a6c5f997136c4f384ca670322d0c2/02_Figures/code/curves.py",
+    "chars": 2675,
+    "excerpt": "\"\"\"Geometry for plots. Lengths are analytic, not polyline sums. Units are mm.\"\"\"\nimport math, numpy as np\ndef tangent(q, end):\n    if q['kind']=='line':\n        v=np.subtract(q['p1'],q['p0'])\n        return v/np.linalg.norm(v)\n    t=q['start_angle']+(q['sweep'] if end else 0)\n    return np.sign(q['sweep'])*np.array([-np.sin(t),np.cos(t)])\ndef arc2(",
+    "error": null
+  },
+  {
+    "repo": "OE-Paper-Experiments",
+    "path": "08_补充实验与核验/P0/raw.py",
+    "revision": "254458e390ab013dce484926c6c85908c86e51b9",
+    "blob": "3e4a81f2e1ef0f068d4ca9a8f9e8f15bdb5193db",
+    "url": "https://github.com/lihaolun201003/OE-Paper-Experiments/blob/254458e390ab013dce484926c6c85908c86e51b9/08_%E8%A1%A5%E5%85%85%E5%AE%9E%E9%AA%8C%E4%B8%8E%E6%A0%B8%E9%AA%8C/P0/raw.py",
+    "chars": 4812,
+    "excerpt": "\"\"\"Compile no routing data into the code. Generate candidates from endpoint labels and process rules only.\"\"\"\nfrom pathlib import Path\nimport json,csv,math,hashlib,sys,copy,gzip,shutil\nHERE=Path(__file__).resolve().parent\nsys.path.insert(0,str(HERE/'code/direct_8204'))\nimport board as b\nfrom paths import simple,length,line\nfrom tangents import INWA",
+    "error": null
+  },
+  {
+    "repo": "OE-Paper-Experiments",
+    "path": "08_补充实验与核验/P0/input/connectivity_1024.csv",
+    "revision": "254458e390ab013dce484926c6c85908c86e51b9",
+    "blob": "5cbcff47dc0d502533d4a42e6c229bc80a2e5a1f",
+    "url": "https://github.com/lihaolun201003/OE-Paper-Experiments/blob/254458e390ab013dce484926c6c85908c86e51b9/08_%E8%A1%A5%E5%85%85%E5%AE%9E%E9%AA%8C%E4%B8%8E%E6%A0%B8%E9%AA%8C/P0/input/connectivity_1024.csv",
+    "chars": 38856,
+    "excerpt": "route_id,source_side,source_connector,source_row,source_column,source_channel,target_side,target_connector,target_row,target_column,target_channel,relation\n1,N,N01,1,1,1,S,S01,1,1,1,opposite\n2,N,N01,1,2,2,S,S02,1,1,1,opposite\n3,N,N01,1,3,3,S,S03,1,1,1,opposite\n4,S,S04,1,1,1,N,N01,1,4,4,opposite\n5,N,N01,1,5,5,S,S05,1,1,1,opposite\n6,S,S06,1,1,1,N,N01",
+    "error": null
+  },
+  {
+    "repo": "OE-Paper-Experiments",
+    "path": "08_补充实验与核验/P1/factorial.cpp",
+    "revision": "254458e390ab013dce484926c6c85908c86e51b9",
+    "blob": "1435c769b6a5e1e0bb344e32328132fb025de824",
+    "url": "https://github.com/lihaolun201003/OE-Paper-Experiments/blob/254458e390ab013dce484926c6c85908c86e51b9/08_%E8%A1%A5%E5%85%85%E5%AE%9E%E9%AA%8C%E4%B8%8E%E6%A0%B8%E9%AA%8C/P1/factorial.cpp",
+    "chars": 4841,
+    "excerpt": "// Two-factor equal-DP-budget control. This driver only reads primitive lists and schedules.\n#define CHAIN_LIBRARY\n#include \"../P0/code/optimize_1024/chain.cpp\"\n#include <sstream>\n#include <tuple>\nint calls=0,capDP,moveXY,grouped;\nbool pinned[N+1];\nofstream ledger;\nvoid load(const string&start){\n    int m;\n    ifstream f(\"work/locks.in\");f>>m;\n    ",
+    "error": null
+  },
+  {
+    "repo": "OE-Paper-Experiments",
+    "path": "08_补充实验与核验/Library/replay.py",
+    "revision": "254458e390ab013dce484926c6c85908c86e51b9",
+    "blob": "091f099d79c49d074958da2a427b6281f34564d6",
+    "url": "https://github.com/lihaolun201003/OE-Paper-Experiments/blob/254458e390ab013dce484926c6c85908c86e51b9/08_%E8%A1%A5%E5%85%85%E5%AE%9E%E9%AA%8C%E4%B8%8E%E6%A0%B8%E9%AA%8C/Library/replay.py",
+    "chars": 5601,
+    "excerpt": "\"\"\"Independent MILP construction from pairwise conflict witnesses. One column is disabled in C.\nRead-only inputs. Run with --out pointing at a fresh folder. No warm starts or objective cutoffs.\"\"\"\nfrom verify import here,canonical,digest,j,unpack,dump,csvout,launch\nfrom pathlib import Path\nimport json,datetime,time,os,sys,argparse,tempfile,zipfile,",
+    "error": null
+  },
+  {
+    "repo": "OE-Paper-Experiments",
+    "path": "08_补充实验与核验/Alignment/run.py",
+    "revision": "254458e390ab013dce484926c6c85908c86e51b9",
+    "blob": "e0a80b954ea61417cb90b14c8c1b8331e5977cdf",
+    "url": "https://github.com/lihaolun201003/OE-Paper-Experiments/blob/254458e390ab013dce484926c6c85908c86e51b9/08_%E8%A1%A5%E5%85%85%E5%AE%9E%E9%AA%8C%E4%B8%8E%E6%A0%B8%E9%AA%8C/Alignment/run.py",
+    "chars": 4266,
+    "excerpt": "\"\"\"Matched null that retains the loading of every family and every height.\"\"\"\nfrom pathlib import Path as P\nimport os,sys,random,hashlib,json,subprocess,concurrent.futures,zipfile,time,shutil\nD=P(__file__).resolve().parent;backend=D.parent/'Topology/frozen_backend.zip'\nsys.path.insert(0,str(D.parent/'scripts'))\nfrom oe_data import *\nrule=j(D/'proto",
+    "error": null
+  },
+  {
+    "repo": "OE-Paper-Experiments",
+    "path": "08_补充实验与核验/P0/cold/runs.csv",
+    "revision": "254458e390ab013dce484926c6c85908c86e51b9",
+    "blob": "69d076f87f93efb68359443d5bc1114eb6a4387a",
+    "url": "https://github.com/lihaolun201003/OE-Paper-Experiments/blob/254458e390ab013dce484926c6c85908c86e51b9/08_%E8%A1%A5%E5%85%85%E5%AE%9E%E9%AA%8C%E4%B8%8E%E6%A0%B8%E9%AA%8C/P0/cold/runs.csv",
+    "chars": 1194,
+    "excerpt": "﻿run,heights,seed,search_s,returncode,check_s,passed,routed,missing,crossings,violations,unresolved,lifts,length_mm,total_abs_dz_mm,max_height_change_um,min_3d_radius_mm,flat_routes,max_lifts,geometry_sha256\nH20_s8854,20,8854,7.278387899976224,0,1.5324152000248432,True,1024,0,0,0,0,2781,127791.71816760408,439.0999999999997,450.0,15.0,208,10,fd20f4e",
+    "error": null
+  }
+]

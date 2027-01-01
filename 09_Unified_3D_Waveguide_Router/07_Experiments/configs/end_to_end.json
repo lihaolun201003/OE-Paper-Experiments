@@ -1,0 +1,22 @@
+{
+  "seed": 8854,
+  "mode": "zero",
+  "assignment": "sa",
+  "geometry": {
+    "calibrated": true,
+    "conventional": true,
+    "short_s": true,
+    "vertical": true,
+    "inclined": true,
+    "through": true,
+    "variable_radius": false
+  },
+  "move_xy": true,
+  "joint": true,
+  "post_dp": 16320,
+  "refine_dp": 65280,
+  "loss_aware": true,
+  "pool_slots": 24,
+  "objective": "D6",
+  "milp_seconds": 1800
+}

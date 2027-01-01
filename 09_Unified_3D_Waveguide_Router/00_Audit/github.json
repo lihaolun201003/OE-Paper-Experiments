@@ -1,0 +1,87 @@
+[
+  {
+    "name": "AutoRouter-decompiled",
+    "commits": [
+      "49350c352c45c6577690dd7815184cfcc8661283",
+      "ec9809c4d9bf51a444d73d5ddd6596bc1320fb40",
+      "6ef0679568b5088913bce20343e1270fd9ada275",
+      "223c06bc67fb4bcec55ed166705ba33961a2c9d7",
+      "61491c846503213b6d2f66f1161c64d0a48d5435",
+      "8bc3d69d9614cfbf5bcc58de1ea9739818ce9316"
+    ],
+    "path": "OpticalWaveguideRouter2D/_reference/problem_graph.py",
+    "sha": "c5f48c43a9b045774513fef0ef55d0cef139bfcd",
+    "header": "# decompyle3 version 3.9.3\n# Python bytecode version base 3.8.0 (3413)\n# Decompiled from: Python 3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]\n# Embedded file name: problem_graph.py\nimport pandas as pd, numpy as np\nfrom itertools import tee\nimport sys"
+  },
+  {
+    "name": "OpticalWaveguideRouterNative3D",
+    "commits": [
+      "7e8351c74c80823f608eb0c1f25747fc91b5d231",
+      "f06d01515ecdd5faf5724da8e54ae2a115b009f4"
+    ],
+    "path": "pyproject.toml",
+    "sha": "6ce2ebab4af75eca9f60c903950055ed04b76e0a",
+    "header": "[build-system]\nrequires = [\"setuptools>=61\", \"wheel\"]\nbuild-backend = \"setuptools.build_meta\"\n\n[project]\nname = \"native3d\"\nversion = \"0.2.0\""
+  },
+  {
+    "name": "11.9-second-report-all-work",
+    "commits": [
+      "833a009b411c75e327088ee02056f670851d1664",
+      "0e927d891b9dadb8193dc5c3d9e0d6d0c9fbb562",
+      "2899485dea045fab6558926aae2d900b68679e01",
+      "6517cc2c333cdd382f48e383f4f3d604ad5d6ad3",
+      "3190dae322a37bf3d48b07703770c39f68be6aee",
+      "4451206a340008bc7d59c020eff7fdb5a6f1c085"
+    ],
+    "path": "experiments/non_c4_crossing_opt_1024/code/assign_opt.py",
+    "sha": "d26032464b5e0723beeed249a52bf1f2daf3eb21",
+    "header": "# -*- coding: utf-8 -*-\n\"\"\"C4-free layer-assignment optimisation (crossing-aware partitioning).\n\nEmpirical fact established by E0/E1 (and the frozen baseline):\n\n    the number of real same-layer crossing events of a layer is essentially the\n    number of *crossing chord pairs* of the routes assigned to that layer"
+  },
+  {
+    "name": "1130-report-materials",
+    "commits": [
+      "8c753955674958172792ae50ba9fdd66ea056739",
+      "dbac22898ed4fda1a3c98b8621c0be3508dbfa60",
+      "dbc45238c647e4bda6661352e5e6885dc30294fa",
+      "c4d7f45aab5cc0d7b9c15506a94359bf4e6a27c8",
+      "d3d419b18850c757854195671e1020fe17dc247c",
+      "efef2403fc0052ad583830c79a34b3190c49c90c"
+    ],
+    "path": "experiments/COLD_START_20_HEIGHT_1024/README.md",
+    "sha": "511a0184c590c5d06dce8087a0c9f7691da73f09",
+    "header": "# COLD_START_20_HEIGHT_1024 -- 20-height cold-start rebuild (report materials)\n\nComplete, independently validated rebuild of the 1024-channel 3D optical\nwaveguide router on a **20-height** physical model, generated from scratch\n(no 21-height assignment, geometry or checkpoint was inherited).\n\n## Physical change vs the frozen 21-height model"
+  },
+  {
+    "name": "1217-report-materials",
+    "commits": [
+      "3f4c4e452def017de3a3838ef64b0483bc7527fc",
+      "630e0e2a0f3cb31669257efb2d310fe21aee7362",
+      "3c2d36fecb16256551153d5794ffccb49dfe456f",
+      "c37f8409a7f8e0e10df1ace85540351eb6646eff",
+      "ece93b76edf05d598dc85df6778dd0f4850f630a",
+      "6050810cc09ae8539ccb898127b852f3484c266b"
+    ],
+    "path": "experiments/LOSS_AWARE_NATIVE_3D_ROUTING_1024/study.py",
+    "sha": "a3e308f3803188d3792a33c8b1d2976540fca4ea",
+    "header": "\"\"\"Shared I/O, pinned source locations and candidate optical evaluator.\"\"\"\nfrom pathlib import Path\nimport csv, gzip, hashlib, json, math, os, sys\nfrom collections import Counter\nfrom functools import lru_cache\nimport numpy as np\n"
+  },
+  {
+    "name": "OE_Paper",
+    "commits": [
+      "befc287b787a6c5f997136c4f384ca670322d0c2",
+      "85376430c7a2fa43a2e255ad602501670921b76e",
+      "a47010ba1f142b56838637ab8a06333c1c8b149d"
+    ],
+    "path": "Revision_03/03_Supplementary/Supporting_Data/curve_metrics.py",
+    "header": "GitHub API error 404: {\"message\":\"Not Found\",\"documentation_url\":\"https://docs.github.com/rest/repos/contents#get-reposi"
+  },
+  {
+    "name": "OE-Paper-Experiments",
+    "commits": [
+      "254458e390ab013dce484926c6c85908c86e51b9"
+    ],
+    "path": "08_补充实验与核验/P0/raw.py",
+    "sha": "3e4a81f2e1ef0f068d4ca9a8f9e8f15bdb5193db",
+    "header": "\"\"\"Compile no routing data into the code. Generate candidates from endpoint labels and process rules only.\"\"\"\nfrom pathlib import Path\nimport json,csv,math,hashlib,sys,copy,gzip,shutil\nHERE=Path(__file__).resolve().parent\nsys.path.insert(0,str(HERE/'code/direct_8204'))\nimport board as b\nfrom paths import simple,length,line"
+  }
+]
