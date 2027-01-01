@@ -1,0 +1,265 @@
+{
+  "geometry_sha256": "c3ac73071cf9f5649a11a6a90f6873e6a40212e0aea0e872e689e2dd8802fa16",
+  "validation_sha256": "ee7abac8f8555eed8ea4f2a94bbad64073996b3bd707d2dc3b063110ff7da583",
+  "scope": "complete",
+  "passed": true,
+  "geometry_valid": true,
+  "groups": {
+    "all": {
+      "routed": 1024,
+      "crossing_events_incident": 14099,
+      "min_radius_mm": 15.0,
+      "radius_witness": {
+        "route": 1,
+        "part": 1,
+        "primitive": 0,
+        "kind": "transition",
+        "radius_mm": 15.0,
+        "derived_radius_mm": 15.000000000000357
+      },
+      "min_clearance_um": 50,
+      "clearance_witness": {
+        "lines": [
+          [
+            10,
+            2,
+            0
+          ],
+          [
+            179,
+            2,
+            4
+          ]
+        ],
+        "parameters_exact": [
+          "672790484986945/3289413549536002",
+          "368360054389672/522657974999695"
+        ],
+        "xy_mm": [
+          144.125,
+          131.875
+        ],
+        "z_um": [
+          -325,
+          -275
+        ]
+      },
+      "global_min_including_crossings_um": 0,
+      "raw_witness": {
+        "primitives": [
+          [
+            10,
+            2,
+            0
+          ],
+          [
+            144,
+            2,
+            0
+          ]
+        ],
+        "z_um": [
+          -325,
+          -325
+        ],
+        "xy_mm": [
+          144.125,
+          143.875
+        ]
+      },
+      "clearance_status": "attained"
+    },
+    "opposite": {
+      "routed": 256,
+      "crossing_events_incident": 4752,
+      "min_radius_mm": 15.0,
+      "radius_witness": {
+        "route": 1,
+        "part": 1,
+        "primitive": 0,
+        "kind": "transition",
+        "radius_mm": 15.0,
+        "derived_radius_mm": 15.000000000000357
+      },
+      "min_clearance_um": 50,
+      "clearance_witness": {
+        "lines": [
+          [
+            10,
+            2,
+            0
+          ],
+          [
+            179,
+            2,
+            4
+          ]
+        ],
+        "parameters_exact": [
+          "672790484986945/3289413549536002",
+          "368360054389672/522657974999695"
+        ],
+        "xy_mm": [
+          144.125,
+          131.875
+        ],
+        "z_um": [
+          -325,
+          -275
+        ]
+      },
+      "global_min_including_crossings_um": 0,
+      "raw_witness": {
+        "primitives": [
+          [
+            10,
+            2,
+            0
+          ],
+          [
+            144,
+            2,
+            0
+          ]
+        ],
+        "z_um": [
+          -325,
+          -325
+        ],
+        "xy_mm": [
+          144.125,
+          143.875
+        ]
+      },
+      "clearance_status": "attained"
+    },
+    "adjacent": {
+      "routed": 400,
+      "crossing_events_incident": 7898,
+      "min_radius_mm": 15.0,
+      "radius_witness": {
+        "route": 513,
+        "part": 1,
+        "primitive": 0,
+        "kind": "transition",
+        "radius_mm": 15.0,
+        "derived_radius_mm": 15.000000000000083
+      },
+      "min_clearance_um": 50,
+      "clearance_witness": {
+        "lines": [
+          [
+            17,
+            0,
+            2
+          ],
+          [
+            524,
+            2,
+            4
+          ]
+        ],
+        "parameters_exact": [
+          "3303262908667/5419921875000",
+          "139691417341264/463706469090701"
+        ],
+        "xy_mm": [
+          84.11311827712512,
+          129.35530103498874
+        ],
+        "z_um": [
+          25,
+          75
+        ]
+      },
+      "global_min_including_crossings_um": 0,
+      "raw_witness": {
+        "primitives": [
+          [
+            1,
+            2,
+            0
+          ],
+          [
+            524,
+            2,
+            6
+          ]
+        ],
+        "z_um": [
+          75,
+          75
+        ],
+        "xy_mm": [
+          5.625,
+          107.875
+        ]
+      },
+      "clearance_status": "attained"
+    },
+    "same": {
+      "routed": 368,
+      "crossing_events_incident": 5041,
+      "min_radius_mm": 15.0,
+      "radius_witness": {
+        "route": 17,
+        "part": 0,
+        "primitive": 1,
+        "kind": "arc",
+        "radius_mm": 15.0,
+        "derived_radius_mm": 15.0
+      },
+      "min_clearance_um": 50,
+      "clearance_witness": {
+        "lines": [
+          [
+            10,
+            2,
+            0
+          ],
+          [
+            179,
+            2,
+            4
+          ]
+        ],
+        "parameters_exact": [
+          "672790484986945/3289413549536002",
+          "368360054389672/522657974999695"
+        ],
+        "xy_mm": [
+          144.125,
+          131.875
+        ],
+        "z_um": [
+          -325,
+          -275
+        ]
+      },
+      "global_min_including_crossings_um": 0,
+      "raw_witness": {
+        "primitives": [
+          [
+            10,
+            2,
+            5
+          ],
+          [
+            358,
+            2,
+            2
+          ]
+        ],
+        "z_um": [
+          -325,
+          -325
+        ],
+        "xy_mm": [
+          113.27348990388013,
+          23.774666106914587
+        ]
+      },
+      "clearance_status": "attained"
+    }
+  }
+}

@@ -1,0 +1,5 @@
+# Python 3.10.11 64-bit, Python-only B3/C1 branch and post hoc validator.
+numpy==2.2.6
+scipy==1.15.3
+shapely==2.1.2
+psutil==7.2.2

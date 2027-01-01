@@ -1,0 +1,10 @@
+{
+  "02_Router/kernel.cpp": "66602ded31b4f0f36b89f3e9a6d099e215e99041c0cfaab9716f16ce7fea5cff",
+  "02_Router/advanced.hpp": "0a8d822aa13731e389bd9ce737957cfa7e465c671145c912bebf6269acc24769",
+  "02_Router/primitives.hpp": "8f583c1b5eddfd268928724849253c57cd5aeeda0459b32f7b3338c0bd3756a2",
+  "02_Router/permitted.py": "711fe00591e919e98488e9a7add6ded9e12bb598eaed60639e4993dde87e57b1",
+  "02_Router/build/kernel.exe": "4d84002f457128306da526f834c0b3241bc849ce56d441d3ed6ab3ef836cc2ec",
+  "06_Validation/verify.py": "1ff3fec97f542a69c7c5a95537ef2f7b354106cdf9d82b40fb65e3db246422d8",
+  "05_Optical_Model/model.py": "97ed441bcbe0b8ff87042fbe5fe29d121b236962048d18106c802e5396197e6a",
+  "01_Inputs/connections.csv": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1"
+}

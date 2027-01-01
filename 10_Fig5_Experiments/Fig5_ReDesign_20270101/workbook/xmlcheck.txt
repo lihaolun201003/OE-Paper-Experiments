@@ -1,0 +1,14 @@
+Sheet 1 实验总览 formulas=104 pane=--
+Sheet 2 几何分型 formulas=400 pane=--
+Sheet 3 配对统计 formulas=4428 pane=F9
+Sheet 4 逐种子差值 formulas=5270 pane=F8
+Sheet 5 数据核对 formulas=21 pane=--
+Sheet 6 A主实验 formulas=0 pane=C2
+Sheet 7 B分层 formulas=0 pane=C2
+Sheet 8 C几何 formulas=0 pane=D2
+Sheet 9 D重布线 formulas=0 pane=C2
+Sheet 10 B分层负载 formulas=0 pane=C2
+Sheet 11 B退火记录 formulas=0 pane=C2
+Sheet 12 验证索引 formulas=0 pane=C2
+Sheet 13 C固定障碍 formulas=0 pane=D2
+Sheet 14 次要分析_缺线优先 formulas=0 pane=C2

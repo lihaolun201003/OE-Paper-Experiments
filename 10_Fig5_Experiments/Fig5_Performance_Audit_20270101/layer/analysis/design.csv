@@ -1,0 +1,13 @@
+﻿arm,role,assignment,projection,seed_count,proposal_budget,body_label_domain,U_fixed_targets,U_fixed_geometry,candidate_bank,per_board_trials,pack_requests,adjacent_L_first,opposite_fewer_arcs,control,isolated_change
+B0,previous,symmetric,boundary,10,0,10+10,0,0,T,10240,6144,0,0,,
+B1,previous,random,boundary,10,0,10+10,0,0,T,10240,6144,0,0,B0,assignment
+B2,previous,greedy,boundary,10,0,10+10,0,0,T,10240,6144,0,0,B1,assignment
+B3,previous,SA,boundary,10,60000,10+10,0,0,T,10240,6144,0,0,B1,annealing
+C1,previous,SA,boundary,10,60000,10+10,0,0,S,10240,6144,0,0,B3,S options within fixed budget
+G,current,greedy,XY,10,0,10+10,0,0,T,10240,6144,0,0,B2,conflict objective
+X,current,SA,XY,10,60000,10+10,0,0,T,10240,6144,0,0,B3,conflict objective
+K0,current,family_random,boundary,10,0,9+11,368,0,T,10240,6144,0,0,,family domain and capacity change
+K,current,family_SA,boundary,10,60000,9+11,368,0,T,10240,6144,0,0,K0,annealing
+US,parallel_current,family_SA,boundary,10,60000,9+11,368,0,US,10240,6144,0,0,,nested U plus S
+Q,current,family_SA,boundary,10,60000,9+11,368,0,US,10240,6144,1,0,US,adjacent priority
+QO,exploratory,family_SA,boundary,10,60000,9+11,368,0,US,10240,6144,1,1,Q,opposite priority

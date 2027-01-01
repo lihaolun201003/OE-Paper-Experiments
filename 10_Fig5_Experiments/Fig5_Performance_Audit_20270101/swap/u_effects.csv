@@ -1,0 +1,5 @@
+﻿arm,requested,valid,min_changed,max_changed,before_crossings,after_crossings,events_removed,length_delta_m
+E5_T,10,0,351,368,,,,
+E5_S,10,6,367,368,5963.5,4635.833333333333,1327.6666666666667,1.0937795374492794
+COLD_T,10,0,359,368,,,,
+COLD_S,10,0,359,368,,,,

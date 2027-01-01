@@ -1,0 +1,69 @@
+{
+  "historical": {
+    "E5": {
+      "historical_file": "OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/04_initial_3d_and_e5_repair/nonc4_programme/E5_joint_repair_final/routes_l3d.json",
+      "sha256": "9da7924caaf61bcef0e63b0d40428882fe43763ef8a010c8869d16cd8956c877",
+      "experiment": "E3_family_pure_sa_seed11",
+      "label_sha256": "cf4083c55496d9f746da45eb4fbdbb662313663427486327bdef3e0f7b4a9db2"
+    },
+    "COLD": {
+      "historical_file": "OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/03_fanout_and_xy/run_initial_20h/routes_l3d.json",
+      "sha256": "2eb3a14cc208b6681c876e5aaf849db435228ed1ad20d5daa689bf02c15d0a7c",
+      "experiment": "FANOUT_FIRST_21_HEIGHT_REBALANCED_1024",
+      "label_sha256": "6ad8818c349aa53915fc4f5aa79ff807b862f69df16c57b920b3ebfc33f23e15"
+    },
+    "OFF": {
+      "historical_file": "OpticalWaveguideRouter2D/experiments/COLD_START_20_HEIGHT_1024/09_multi_arc_ablation/cold_start_off/routes_l3d.json",
+      "sha256": "2d04a7e630ba10c2c81e7a683eedd0ac1bd92288f928bb8ebd22816a888e52e7",
+      "experiment": "FANOUT_FIRST_21_HEIGHT_REBALANCED_1024",
+      "label_sha256": "6ad8818c349aa53915fc4f5aa79ff807b862f69df16c57b920b3ebfc33f23e15"
+    }
+  },
+  "net_sha256": "a4c9333742e46dbd3531b35ede0aa411c493515a2e57c33f8c30af06224f5dd1",
+  "code": {
+    "02_Router/advanced.hpp": "0a8d822aa13731e389bd9ce737957cfa7e465c671145c912bebf6269acc24769",
+    "02_Router/engine.py": "dac3457c6fe6b666457eb54910d38680f09f50e2eaf9d62d67d839dc0798480a",
+    "02_Router/kernel.cpp": "66602ded31b4f0f36b89f3e9a6d099e215e99041c0cfaab9716f16ce7fea5cff",
+    "02_Router/layers.py": "adc46c2d3ba565ce05d238d9a0d24d1c0b559acc8db2879acebca1c265bd7729",
+    "02_Router/netlist.py": "2f49946ca9079cf744b25d9fc5997f0322542ad3025d4682d30f2d1279f37f95",
+    "02_Router/permitted.py": "711fe00591e919e98488e9a7add6ded9e12bb598eaed60639e4993dde87e57b1",
+    "02_Router/primitives.hpp": "8f583c1b5eddfd268928724849253c57cd5aeeda0459b32f7b3338c0bd3756a2",
+    "02_Router/returns.py": "30d71e5ab3890c1e52a1906792fc0f85bbe673b4baaac64a4f51d8ca558c188e",
+    "03_Geometry/catalogue.py": "b1931dc9470887ecbc950a1032f565e2a5593a13af0993030de6f04bd6e5e790",
+    "03_Geometry/devices.py": "57088036ecd3fe0313091ad984ac6f60fb373ca8bec4177b141589c366210b34",
+    "03_Geometry/enrich.py": "cf213cc5dfac3ff7b8a772f69ed36268023e6b60c3f78834cac989d75300d06f",
+    "03_Geometry/free_shapes.py": "247b400553a8fd7d70882d1767f1cbaeab31c67df5a6c1172b3c91225a39fb5c",
+    "03_Geometry/free_windows.py": "1803ca30c4a03fbf9fc96444ab1dc98c36b2870118fe187d3f9b6ecb3e7ea32f",
+    "03_Geometry/orthogonal.py": "917eaad9ee3ff3a4b0fdd418ead67972c6705e46244b75bfe214e08da907919a",
+    "03_Geometry/primitives.py": "87d2d97cbc7b460e0c1ba88bd99409cf8976786fb53cd2b1aace6e80a182eeb9",
+    "03_Geometry/tangents.py": "0dbb44c8c6782e9d1f3d0a1df590d383f09dcb90d62ab73c519ecaf767989bc0",
+    "05_Optical_Model/model.py": "97ed441bcbe0b8ff87042fbe5fe29d121b236962048d18106c802e5396197e6a",
+    "06_Validation/continuous.py": "cd000283228a2286882cdfe422473a86adbe09ade48494a8edf59e7c05051e42",
+    "06_Validation/count_bound.py": "3bc9cce2b7387a414fdde65381eeafe1d627beeadfdb7980c1bd54f4abcdaedc",
+    "06_Validation/curve_metrics.py": "ee85357cdae8bdbb4077f6b85f58852e540332dab9e7b2caff02ca2e0392ce57",
+    "06_Validation/grazing.py": "4f94de9e3f3bca0eeaf81bc33451a652a383139afef78201e087b3557db99089",
+    "06_Validation/nominal.py": "aa2d08b510500e529e953e189409fa53884cb812f3bd78886c6124365701a736",
+    "06_Validation/strict/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "06_Validation/strict/conflicts.py": "914943e1b6985b99a791fdd3bff5c67c76f622b86c6b207331c092cb70d75d08",
+    "06_Validation/strict/d56/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "06_Validation/strict/d56/index.py": "c65e1c28bf4b8ca064267537ca10bcdd0014f1987ddc886ab1c5968876a8b304",
+    "06_Validation/verify.py": "1ff3fec97f542a69c7c5a95537ef2f7b354106cdf9d82b40fb65e3db246422d8",
+    "06_Validation/verify_counts.py": "80ec15e4796197872aa6da7f639c56f44119e6e1dbcbc2cbe1afc250b5ceab4e",
+    "06_Validation/verify_extended.py": "4ef1aa45cfb106b5738e700693a4df73cb06312674c5bf3ee6ce47e371dc851c",
+    "analyze.py": "a043a8f3f22796b78296706ea4fcf58acca4a19fc53c3cb784b862dd228209f3",
+    "archive_test.py": "ec495f4787c67a3869fe726eac9df445259655d6e8ccb15308dd3d8ed6b50bdc",
+    "intervene.py": "bfa2a5c4d7357afaff588de5a3102db0e9d08b8a476c229c37ece0a3cc18d64f",
+    "package_source.py": "7dd4ae90b01693a5312d2658b289127c721615be57c7b0c1b63cf09d0c505c74",
+    "port_u.py": "187e6fdfd3527c247e1c60b7521bd7679393555c46b516fe5f59d338d7b1e3e5",
+    "replay.py": "6c1c0f5e0c55a65d438fbbac8f599e5b945e81e313c0e7024585714cdba5f17b",
+    "report.py": "ed072a0e365ac7b5f53e7b5be82adc165a154678663143c6c326a6634a918180",
+    "study.py": "4dbdddb4935039566ee4e8460ea6e02bc28cee1defe05baf0c608718777e234b",
+    "u_conflicts.py": "041981e4b2dd47c0c80979fd1333fb08fdffc2401ba6b61063895485fd5fa811",
+    "wg.py": "58a298eb542326b9efd47b82aad3e20f918ddfd722082fc93d4a1f2acc94108b"
+  },
+  "config_sha256": "e7823ce3690953f08e559901f82a2036c6db7167a5e3794fca718cd6f008e8fa",
+  "catalogues": {
+    "T": "77df00dad2b048b77092162f5eabab199b15e229c39f0f1638e7a1888b11c950",
+    "S": "3727f4ef7dfac4eab946465056e72a8bba3c99700742702184bcdc97ab5d2693"
+  }
+}

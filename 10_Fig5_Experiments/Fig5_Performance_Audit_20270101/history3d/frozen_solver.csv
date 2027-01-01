@@ -1,0 +1,5 @@
+﻿arm,turn,straight,options,allowed,covered,n_edges,n_cliques,scipy,threads,per_milp_s,count_seconds,status,lifts,count_mip_gap,bound,dual_integer_lb,length_seconds,length_status,length_mip_gap
+both,1,1,9427,9427,1024,62871,15438,1.15.3,1,180,1.2084171772003174,Optimization terminated successfully. (HiGHS Status 7: Optimal),1778,0.0,1778.0,1778,1.1470606327056885,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0
+turn_only,1,0,9427,9404,1024,62871,15438,1.15.3,1,180,1.363199234008789,Optimization terminated successfully. (HiGHS Status 7: Optimal),1780,0.0,1780.0,1780,1.2279322147369385,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0
+straight_only,0,1,9427,9367,1024,62871,15438,1.15.3,1,180,0.8610587120056152,Optimization terminated successfully. (HiGHS Status 7: Optimal),1786,0.0,1786.0,1786,3.3562510013580322,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0
+neither,0,0,9427,9344,1024,62871,15438,1.15.3,1,180,0.6090595722198486,Optimization terminated successfully. (HiGHS Status 7: Optimal),1790,0.0,1790.0,1790,1.3069369792938232,Optimization terminated successfully. (HiGHS Status 7: Optimal),0.0
